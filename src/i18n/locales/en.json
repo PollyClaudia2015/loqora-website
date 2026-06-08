@@ -1,0 +1,3270 @@
+{
+  "nav": {
+    "clinics": "Clinics",
+    "hospitality": "Restaurants",
+    "realEstate": "Real Estate",
+    "how": "How it works",
+    "pricing": "Private Operational Review",
+    "faq": "FAQ",
+    "seeLiveDemo": "See the System",
+    "bookStrategy": "Private Operational Review",
+    "contactUs": "Contact Us"
+  },
+  "midCta": {
+    "eyebrow": "Operational review",
+    "title": "If this already maps to how you operate, let's talk.",
+    "description": "A short, consultative conversation about your current coordination — where structure would naturally improve. No pitch, no pressure.",
+    "button": "Let's Talk"
+  },
+  "hero": {
+    "label": "The coordination layer",
+    "headline": "Operational clarity for clinics, restaurants and real estate.",
+    "subtitle": "LOQORA® connects communication, scheduling and client flow into a single coordinated layer — so your team runs the day, not the inbox.",
+    "benefits": [
+      "Synchronized communication",
+      "Coordinated scheduling",
+      "Workflow continuity",
+      "Operational visibility",
+      "Calm daily operations"
+    ],
+    "ctaPrimary": "Let's Talk",
+    "ctaSecondary": "See how it works",
+    "trusted": "Connecting people, systems and everyday operations.",
+    "panel": {
+      "title": "Today · Operations",
+      "live": "Live",
+      "appointments": "Appointments",
+      "confirmed": "confirmed",
+      "pending": "pending",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "channel": "WhatsApp confirmed",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "channel": "Reminder sent · awaiting reply",
+          "status": "pending"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "channel": "Rescheduled automatically",
+          "status": "reschedule"
+        },
+        {
+          "time": "16:30",
+          "name": "Marco Rossi",
+          "channel": "WhatsApp confirmed · CRM synced",
+          "status": "confirmed"
+        }
+      ],
+      "sync": "CRM synced",
+      "channels": "WhatsApp · Calendar · CRM"
+    },
+    "industries": "For clinics · real estate · hospitality",
+    "intro": "Built for",
+    "pillars": {
+      "clinics": {
+        "title": "Clinics",
+        "desc": "Appointments, reminders and patient communication, synchronized."
+      },
+      "restaurants": {
+        "title": "Restaurants",
+        "desc": "Reservations, confirmations and guest flow without the noise."
+      },
+      "realEstate": {
+        "title": "Real Estate",
+        "desc": "Leads, visits and follow-ups coordinated across every channel."
+      }
+    },
+    "exploreCta": "Explore",
+    "impact": "Less manual coordination. Fewer missed appointments. More time for your customers."
+  },
+  "flows": {
+    "eyebrow": "Industries",
+    "title": "Tailored for appointment-driven businesses",
+    "subtitle": "Each LOQORA® workflow is adapted to the operational reality of your industry.",
+    "cards": {
+      "clinics": {
+        "title": "Clinics & Healthcare",
+        "tags": [
+          "Confirmations",
+          "Reminders",
+          "Rescheduling",
+          "No-show reduction",
+          "Reception workflows",
+          "Patient communication"
+        ],
+        "desc": "Reduce missed appointments and improve patient coordination without adding administrative pressure."
+      },
+      "hospitality": {
+        "title": "Hospitality & Guest Management",
+        "tags": [
+          "Reservation coordination",
+          "Guest communication",
+          "Booking confirmations",
+          "Schedule organization",
+          "Guest experience",
+          "Operational efficiency"
+        ],
+        "desc": "Keep reservations, guest communication and operational coordination running smoothly."
+      },
+      "realEstate": {
+        "title": "Real Estate & Property Visits",
+        "tags": [
+          "Visit scheduling",
+          "Lead follow-up",
+          "Buyer confirmations",
+          "Automated reminders",
+          "Visit coordination",
+          "Less manual work"
+        ],
+        "desc": "Automate property visit coordination and reduce lost opportunities caused by manual follow-up."
+      }
+    }
+  },
+  "system": {
+    "title": "One coordinated customer journey.",
+    "subtitle": "Not disconnected tools.",
+    "footer": "From first contact to long-term customer relationships — connected, automated and measurable.",
+    "steps": {
+      "Discovery": "Discovery",
+      "Contact": "Contact",
+      "Confirmation": "Confirmation",
+      "Visit": "Visit",
+      "Followup": "Follow-up",
+      "Retention": "Retention"
+    }
+  },
+  "problem": {
+    "eyebrow": "The hidden problem",
+    "title": "The Hidden Operational Problem",
+    "p1": "Most businesses do not lose opportunities because of quality or pricing. They lose them through communication gaps, scheduling friction, delayed responses and fragmented workflows.",
+    "p2": "These invisible friction points quietly erode revenue, damage client trust and drain team energy — long before anyone realizes what went wrong.",
+    "p3": "LOQORA® eliminates those operational gaps by connecting communication, scheduling, automation and customer follow-up into one intelligent system.",
+    "trust": "A professional aspect creates trust with your clients.",
+    "items": [
+      {
+        "title": "Missed appointments and no-shows",
+        "desc": "Every missed appointment means lost time, lost revenue and operational inefficiency."
+      },
+      {
+        "title": "Manual confirmations and repetitive communication",
+        "desc": "Your team wastes valuable hours repeating the same confirmations, reminders and follow-up messages instead of focusing on clients and growth."
+      },
+      {
+        "title": "Qualified leads losing interest",
+        "desc": "Potential clients often disappear because responses, follow-up or scheduling did not happen quickly enough."
+      },
+      {
+        "title": "Disorganized schedules and last-minute changes",
+        "desc": "Double bookings, cancellations and fragmented calendars create unnecessary stress and reduce operational control."
+      },
+      {
+        "title": "Delayed response opportunities",
+        "desc": "Businesses lose valuable opportunities simply because another company responded faster and more consistently."
+      },
+      {
+        "title": "Communication and data scattered across platforms",
+        "desc": "Website forms, WhatsApp, email, social media and booking platforms often operate separately, creating confusion and disconnected customer management."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Operational flow",
+    "title": "How LOQORA® Works",
+    "subtitle": "From incoming requests to confirmed appointments, automated follow-ups and operational clarity.",
+    "step": "STEP",
+    "steps": [
+      {
+        "title": "Incoming Request",
+        "desc": "Website, WhatsApp, Instagram, email or phone inquiry enters the system."
+      },
+      {
+        "title": "Smart Qualification",
+        "desc": "LOQORA® organizes, prioritizes and routes every request automatically."
+      },
+      {
+        "title": "Client Communication",
+        "desc": "Automatic confirmations, reminders and follow-ups without manual work."
+      },
+      {
+        "title": "Calendar & Team Sync",
+        "desc": "Appointments, schedules and internal coordination stay synchronized."
+      },
+      {
+        "title": "Operational Visibility",
+        "desc": "Your business runs with fewer bottlenecks, fewer no-shows and a better client experience."
+      }
+    ],
+    "kpis": [
+      {
+        "value": "−68%",
+        "label": "Manual coordination"
+      },
+      {
+        "value": "3.4×",
+        "label": "Faster response times"
+      },
+      {
+        "value": "+27%",
+        "label": "More confirmed appointments"
+      }
+    ]
+  },
+  "demo": {
+    "eyebrow": "Live Demo VisitFlow",
+    "title": "Designed for agents. Loved on day one.",
+    "subtitle": "WhatsApp, calls, maps and CRM in a single tap. Built so any agent — junior or senior — masters it in minutes.",
+    "tabs": {
+      "today": "Today's visits",
+      "upcoming": "Upcoming",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "reschedule": "Reschedule",
+      "collaboration": "Collaboration"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "reschedule": "Reschedule",
+      "collaboration": "Collaboration"
+    },
+    "empty": "No visits in this view.",
+    "connected": "Connected:"
+  },
+  "workflow": {
+    "eyebrow": "Live workflow",
+    "title": "See LOQORA® in action",
+    "subtitle": "Real operational workflows designed to reduce missed appointments, automate communication and simplify coordination.",
+    "states": {
+      "pending": "Appointment",
+      "reminder": "Reminder",
+      "waiting": "Awaiting",
+      "confirmed": "Confirmed"
+    },
+    "dashboard": {
+      "today": "Today · Operations",
+      "title": "Appointments",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "activity": "Activity",
+      "synced": "Synced",
+      "row1desc": "09:30 · Checkup · WhatsApp confirmed",
+      "row2desc": "11:00 · Consultation · awaiting reply",
+      "row3desc": "13:15 · Rescheduled automatically",
+      "row4desc": "16:30 · CRM synced",
+      "live": "Live"
+    },
+    "activity": {
+      "confirmation": "Confirmation sent",
+      "reminder": "Reminder sent",
+      "calendar": "Calendar updated",
+      "crm": "CRM synchronized"
+    },
+    "phone": {
+      "label": "Client experience · WhatsApp"
+    },
+    "micro": {
+      "confirmation": "Confirmation sent",
+      "reminder": "Reminder automated",
+      "sync": "Schedule synchronized",
+      "crm": "CRM updated",
+      "confirmed": "Appointment confirmed"
+    },
+    "badge": {
+      "live": "Live",
+      "confirmed": "Confirmed",
+      "updating": "Updating",
+      "reminderSent": "Reminder sent",
+      "pending": "Pending",
+      "new": "New"
+    },
+    "feed": {
+      "reminder": "Reminder sent to Marta García",
+      "confirmed": "Marta García confirmed",
+      "updated": "Appointment status updated"
+    },
+    "chat": {
+      "today": "TODAY",
+      "encryption": "🔒 Messages are end-to-end encrypted.",
+      "online": "online",
+      "botName": "Clínica Barcelona",
+      "greetingPre": "Hello Marta 👋 We remind you of your appointment today at ",
+      "greetingPost": ".",
+      "replyHelp": "Reply below to confirm or reschedule.",
+      "confirm": "Confirm",
+      "reschedule": "Reschedule",
+      "cancel": "Cancel",
+      "userReply": "Confirm ✅",
+      "confirmedTitle": "Confirmed appointment",
+      "confirmedDesc": "We look forward to seeing you today at 09:30.",
+      "placeholder": "Message"
+    }
+  },
+  "stack": {
+    "eyebrow": "Automation stack",
+    "title": "Intelligent systems. Built for modern businesses.",
+    "subtitle": "LOQORA® develops future-oriented automation systems built on modern technologies and leading digital platforms — continuously evolving with the way businesses communicate, organize and grow.",
+    "items": {
+      "Database": "Database",
+      "Automation": "Automation",
+      "CRM": "CRM",
+      "Schedule": "Schedule",
+      "Messaging": "Messaging",
+      "AI": "AI"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Operational tiers",
+    "title": "Operational Systems Built Around Your Business",
+    "subtitle": "Every LOQORA® implementation is adapted to the operational reality of your company.",
+    "mostChosen": "Most chosen",
+    "tiers": [
+      {
+        "name": "Essential Operations",
+        "audienceLabel": "Designed for",
+        "audience": "Small teams and growing businesses",
+        "summary": "Bring calm structure to appointments and client communication.",
+        "focus": [
+          "Appointment automation",
+          "Automatic confirmations and reminders",
+          "Operational organization",
+          "Reduced manual coordination"
+        ],
+        "cta": "Discuss this tier"
+      },
+      {
+        "name": "Coordinated Growth",
+        "audienceLabel": "Designed for",
+        "audience": "Businesses managing larger operational flows",
+        "summary": "Coordinate channels, teams and workflows in one operational layer.",
+        "focus": [
+          "Multi-channel communication",
+          "CRM synchronization",
+          "Internal team coordination",
+          "Workflow visibility",
+          "Structured team organization"
+        ],
+        "cta": "Discuss this tier"
+      },
+      {
+        "name": "Full Operational Layer",
+        "audienceLabel": "Designed for",
+        "audience": "High-end clinics, agencies and modern service businesses",
+        "summary": "A fully connected operational ecosystem, tailored to your business.",
+        "focus": [
+          "Fully connected operational ecosystem",
+          "Advanced workflow automation",
+          "Analytics and operational visibility",
+          "Scalable operational infrastructure",
+          "Continuous operational optimization"
+        ],
+        "cta": "Talk to the team"
+      }
+    ],
+    "comparison": {
+      "label": "Operational outcomes",
+      "items": [
+        "Faster response times",
+        "Fewer no-shows",
+        "Reduced coordination workload",
+        "Better client experience",
+        "Operational visibility",
+        "Scalable workflows"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Consultative onboarding",
+      "title": "Let's Talk",
+      "subtitle": "We analyze your current operational flow and identify where LOQORA® creates the highest impact.",
+      "button": "Let's Talk",
+      "note": "Tailored implementation · No long-term lock-in"
+    }
+  },
+  "ecosystemTransition": {
+    "title": "One operational flow. Multiple connected systems.",
+    "subtitle": "LOQORA® synchronizes communication, scheduling and operational coordination across the tools your business already uses."
+  },
+  "roi": {
+    "eyebrow": "Operational results",
+    "title": "Operational efficiency that teams actually feel",
+    "subtitle": "LOQORA® is designed to reduce manual coordination, improve communication workflows and recover operational time across appointment-driven businesses.",
+    "blocks": [
+      {
+        "title": "Recover operational hours",
+        "desc": "Reduce repetitive manual coordination related to confirmations, reminders and scheduling updates.",
+        "impact": "Less time spent on repetitive coordination."
+      },
+      {
+        "title": "Reduce missed appointments",
+        "desc": "Automated reminders and confirmations help businesses improve appointment reliability and scheduling consistency.",
+        "impact": "Fewer no-shows and smoother scheduling."
+      },
+      {
+        "title": "Improve client experience",
+        "desc": "Clients receive timely communication, confirmations and updates automatically.",
+        "impact": "More professional and consistent communication."
+      },
+      {
+        "title": "Reduce operational stress",
+        "desc": "LOQORA® helps teams manage appointments, communication and scheduling workflows with greater visibility and less friction.",
+        "impact": "More clarity across daily operations."
+      }
+    ],
+    "compare": {
+      "title": "Before and after LOQORA®",
+      "subtitle": "A clearer picture of how operational workflows evolve.",
+      "withoutLabel": "Without LOQORA®",
+      "withLabel": "With LOQORA®",
+      "without": [
+        "Manual reminders",
+        "Missed confirmations",
+        "Scheduling confusion",
+        "Inconsistent follow-up",
+        "Fragmented communication"
+      ],
+      "with": [
+        "Automated coordination",
+        "Synchronized scheduling",
+        "Centralized visibility",
+        "Smoother communication",
+        "Operational clarity"
+      ],
+      "footer": "Designed around real business workflows — not abstract software promises."
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Trusted by leading agencies",
+    "title": "The choice of agencies that don't have time to lose.",
+    "subtitle": "From boutique brokers to multi-office groups — Visit Flow is the quiet edge behind their best months.",
+    "items": [
+      {
+        "name": "Laura Fernández",
+        "role": "Founder · Casa Premium Barcelona",
+        "quote": "We cut no-shows by more than half in the first month. Our agents finally walk into visits prepared, on time and with the right client."
+      },
+      {
+        "name": "Marco Bianchi",
+        "role": "Senior Agent · Milano Living",
+        "quote": "It feels like having a silent assistant behind every agent. My pipeline is finally under control and I close more visits than ever."
+      },
+      {
+        "name": "Sophie Laurent",
+        "role": "Director · Paris Real Estate Group",
+        "quote": "Visit Flow is the first system that actually understands how an agency works. We stopped losing seller valuations to slow follow-ups."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Book your private demo",
+    "title": "See exactly how Visit Flow fits your agency.",
+    "subtitle": "A founder-led session, tailored to your portfolio, your portals and the way your agents already work — no generic pitch.",
+    "bullets": [
+      "30-minute private session with our team",
+      "A live walkthrough mapped to your agency",
+      "Personalized ROI projection for your visit volume",
+      "No slide decks, no pressure — just clarity"
+    ],
+    "integration": "Calendly + Airtable + Make integration ready — your form submission triggers the full follow-up workflow.",
+    "successTitle": "You're in good hands.",
+    "successBody": "Our team will reach out personally on WhatsApp and email within 24 hours to schedule your private demo.",
+    "fields": {
+      "name": "Name",
+      "namePh": "Your full name",
+      "agency": "Agency",
+      "agencyPh": "Your agency",
+      "email": "Email",
+      "emailPh": "you@agency.com",
+      "phone": "Phone",
+      "phonePh": "+34 ...",
+      "volume": "Monthly visits volume",
+      "volumePh": "Select volume"
+    },
+    "volumes": {
+      "lt50": "Under 50 / month",
+      "50_200": "50 – 200 / month",
+      "200_500": "200 – 500 / month",
+      "gt500": "500+ / month"
+    },
+    "submit": "Book Demo",
+    "sending": "Sending...",
+    "talkSales": "Talk to Sales",
+    "consent": "By submitting, you agree to be contacted via email, WhatsApp or phone.",
+    "toastSuccess": "Thanks — our team will be in touch within 24h.",
+    "toastError": "Please check the form"
+  },
+  "finalCta": {
+    "eyebrow": "Operational coordination",
+    "title": "Every Modern Business Depends On Operational Coordination",
+    "subtitle": "LOQORA® helps structure communication, scheduling and workflows into one connected operational layer.",
+    "visualEyebrow": "Connected operational layer",
+    "visualSubtitle": "Communication · Scheduling · Workflows",
+    "visualStatus": "Synchronized",
+    "liveStates": [
+      "Appointment confirmed",
+      "Reminder delivered",
+      "Workflow synchronized",
+      "Client responded",
+      "Agenda updated"
+    ],
+    "ctaEyebrow": "Private Operational Review",
+    "ctaTitle": "If this already feels familiar, let's talk.",
+    "ctaBody": "A short, consultative conversation about your current operations — and where better coordination could create immediate improvements.",
+    "ctaPrimary": "Let's Talk",
+    "ctaSecondary": "Explore Operational Scenarios",
+    "ctaSmallLine": "No pitch. No pressure.",
+    "trustTitle": "What happens after you book",
+    "trustSteps": [
+      {
+        "title": "Operational analysis.",
+        "desc": "We map your current communication, scheduling and workflow points."
+      },
+      {
+        "title": "Workflow evaluation.",
+        "desc": "We identify where coordination breaks and where time is being lost."
+      },
+      {
+        "title": "Implementation guidance.",
+        "desc": "A structured plan tailored to your operation — no obligation."
+      }
+    ],
+    "trustFooter": "Consultative · Confidential · No sales pressure",
+    "closing": "LOQORA® — the operational coordination layer for modern service businesses. Quiet infrastructure for communication, scheduling and workflow continuity."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions businesses usually ask",
+    "subtitle": "LOQORA® is designed to simplify operational coordination — not add complexity.",
+    "items": [
+      {
+        "q": "How difficult is LOQORA® to implement?",
+        "a": "LOQORA® is designed to fit around existing operations. We do not ask businesses to rebuild the way they work. Instead, LOQORA® creates operational bridges between communication, scheduling and daily workflows, helping teams stay coordinated with less friction and greater clarity."
+      },
+      {
+        "q": "Does LOQORA® replace our current tools?",
+        "a": "Usually not. LOQORA® connects the tools businesses already use and helps them work together more effectively. The goal is better coordination, not replacing systems that already work."
+      },
+      {
+        "q": "Can clients communicate through their preferred channel?",
+        "a": "Yes. LOQORA® helps businesses coordinate communication across channels such as WhatsApp, SMS and email while maintaining operational visibility in one place."
+      },
+      {
+        "q": "Which businesses is LOQORA® designed for?",
+        "a": "LOQORA® is designed for businesses where appointments, communication and follow-up directly impact customer experience and operational performance. This includes clinics, restaurants, real estate agencies and other service-based businesses."
+      },
+      {
+        "q": "Will this reduce manual coordination for my team?",
+        "a": "That is exactly the goal. LOQORA® reduces repetitive coordination work so teams spend less time chasing confirmations and more time focusing on customers and daily operations."
+      },
+      {
+        "q": "How quickly can workflows become operational?",
+        "a": "Every business is different, but operational improvements are often visible quickly once communication, scheduling and follow-up workflows begin working together in a coordinated way."
+      },
+      {
+        "q": "What results do businesses typically notice first?",
+        "a": "Most businesses first notice faster response times, fewer missed appointments, reduced manual coordination and a more consistent client experience. As communication and scheduling become better coordinated, teams gain greater operational clarity and control."
+      },
+      {
+        "q": "Why not simply hire another employee?",
+        "a": "Hiring more people often increases coordination complexity. LOQORA® helps existing teams operate more efficiently before additional staff becomes necessary."
+      }
+    ],
+    "trust": {
+      "title": "Built around real operational challenges",
+      "desc": "LOQORA® is designed around real operational challenges faced by modern businesses — reducing friction, improving communication and helping teams work with greater clarity."
+    }
+  },
+  "footer": {
+    "statement": "The operational coordination layer for modern service businesses.",
+    "rights": "All rights reserved.",
+    "tagline": "Operational coordination, quietly improving how modern businesses operate.",
+    "getStarted": "Get started",
+    "whatsapp": "Chat on WhatsApp",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "col": {
+      "industriesTitle": "Industries",
+      "platformTitle": "Platform",
+      "companyTitle": "Company"
+    }
+  },
+  "industrySwitch": {
+    "eyebrow": "Built for your sector",
+    "title": "One platform. Adapted to how your business actually operates.",
+    "subtitle": "Switch between sectors to see how LOQORA® adapts dashboards, communication and scheduling to real operational workflows.",
+    "tabs": {
+      "clinics": "Clinics",
+      "hospitality": "Hospitality",
+      "realEstate": "Real Estate"
+    },
+    "live": "Live",
+    "synced": "Synced",
+    "viaWhatsapp": "Automated · WhatsApp",
+    "delivered": "Delivered",
+    "routed": "Routed to reception",
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "reschedule": "Rescheduled"
+    },
+    "clinics": {
+      "dashboardEyebrow": "Today · Patient operations",
+      "dashboardTitle": "Patient appointments",
+      "phoneLabel": "Patient · Anna Müller",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "detail": "Checkup · confirmed via WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "10:15",
+          "name": "Pedro García",
+          "detail": "Follow-up · reminder sent",
+          "status": "pending"
+        },
+        {
+          "time": "11:45",
+          "name": "Sophie Laurent",
+          "detail": "Rescheduled to 16:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "14:00",
+          "name": "Marco Rossi",
+          "detail": "Consultation · CRM synced",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hi Anna, this is your reminder for your appointment tomorrow at 09:30. Reply 1 to confirm or 2 to reschedule."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Confirmed. We'll see you tomorrow at 09:30. Thank you."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−42%",
+          "label": "No-shows",
+          "sub": "last 30 days"
+        },
+        {
+          "value": "6.2h",
+          "label": "Recovered",
+          "sub": "per week"
+        },
+        {
+          "value": "98%",
+          "label": "Confirmed",
+          "sub": "auto reminders"
+        }
+      ]
+    },
+    "hospitality": {
+      "dashboardEyebrow": "Today · Guest operations",
+      "dashboardTitle": "Reservations",
+      "phoneLabel": "Guest · Laura Bianchi",
+      "rows": [
+        {
+          "time": "12:30",
+          "name": "Laura Bianchi · table for 4",
+          "detail": "Confirmed · arrival window sent",
+          "status": "confirmed"
+        },
+        {
+          "time": "13:15",
+          "name": "Henrik Olsen · suite check-in",
+          "detail": "Pre-arrival message sent",
+          "status": "pending"
+        },
+        {
+          "time": "19:00",
+          "name": "Carla Mendes · table for 2",
+          "detail": "Moved to 19:30 · guest notified",
+          "status": "reschedule"
+        },
+        {
+          "time": "20:45",
+          "name": "James Carter · table for 6",
+          "detail": "Confirmed · special request logged",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hi Laura, your table for 4 is confirmed today at 12:30. Reply 1 to confirm or 2 to change."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Thank you. Your table is ready. See you shortly."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−38%",
+          "label": "No-shows",
+          "sub": "dining & rooms"
+        },
+        {
+          "value": "4.8h",
+          "label": "Recovered",
+          "sub": "per week"
+        },
+        {
+          "value": "95%",
+          "label": "Confirmed",
+          "sub": "before arrival"
+        }
+      ]
+    },
+    "realEstate": {
+      "dashboardEyebrow": "Today · Visits",
+      "dashboardTitle": "Property viewings",
+      "phoneLabel": "Buyer · Daniel Martín",
+      "rows": [
+        {
+          "time": "10:00",
+          "name": "Daniel Martín · Calle Aragó 280",
+          "detail": "Visit confirmed via WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:30",
+          "name": "Emma Schneider · Av. Diagonal 411",
+          "detail": "Reminder sent · awaiting reply",
+          "status": "pending"
+        },
+        {
+          "time": "13:00",
+          "name": "Luca Romano · Passeig de Gràcia 78",
+          "detail": "Rescheduled to Thursday 17:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "17:30",
+          "name": "Sara Johansson · Carrer Balmes 145",
+          "detail": "Visit confirmed · agent assigned",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hi Daniel, your viewing at Calle Aragó 280 is today at 10:00. Reply 1 to confirm or 2 to reschedule."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Confirmed. Your agent Marc will meet you at the entrance."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−45%",
+          "label": "No-shows",
+          "sub": "on viewings"
+        },
+        {
+          "value": "7.4h",
+          "label": "Recovered",
+          "sub": "per agent / week"
+        },
+        {
+          "value": "+31%",
+          "label": "Follow-up",
+          "sub": "completion rate"
+        }
+      ]
+    }
+  },
+  "trust": {
+    "eyebrow": "Trust",
+    "title": "Built around real operational challenges",
+    "subtitle": "LOQORA® is designed to simplify coordination, reduce friction and support the daily operational reality of modern businesses.",
+    "principles": [
+      {
+        "title": "Designed for operational clarity",
+        "desc": "LOQORA® helps businesses organize confirmations, reminders and scheduling workflows in a more structured and visible way."
+      },
+      {
+        "title": "Built to reduce friction",
+        "desc": "Automated communication and workflow coordination reduce repetitive operational tasks and unnecessary manual follow-up."
+      },
+      {
+        "title": "Focused on real usability",
+        "desc": "LOQORA® is designed around practical operational workflows businesses already understand and use daily."
+      },
+      {
+        "title": "Human-centered automation",
+        "desc": "Automation should improve communication and operational clarity — not remove the human experience."
+      }
+    ],
+    "microLabel": "Our philosophy",
+    "microText": "LOQORA® is not designed as futuristic software. It is designed as a practical operational layer businesses can realistically use every day."
+  },
+  "daily": {
+    "eyebrow": "Inside the daily workflow",
+    "title": "A smoother operational day",
+    "subtitle": "LOQORA® helps businesses coordinate appointments, communication and scheduling workflows with less friction and more operational clarity.",
+    "footer": "A calmer day, organized around what actually matters — your clients and your team.",
+    "moments": {
+      "morning": {
+        "label": "Morning",
+        "title": "Appointments already confirmed",
+        "desc": "Clients automatically receive confirmations and reminders before the day begins.",
+        "feeling": "An organized start of the day."
+      },
+      "midday": {
+        "label": "Midday",
+        "title": "Communication stays coordinated",
+        "desc": "Schedule updates, reminders and follow-up communication continue automatically throughout the day.",
+        "feeling": "Less interruption and less manual coordination."
+      },
+      "afternoon": {
+        "label": "Afternoon",
+        "title": "Fewer operational bottlenecks",
+        "desc": "Teams spend less time chasing confirmations and managing repetitive scheduling tasks.",
+        "feeling": "Calmer operations and better workflow continuity."
+      },
+      "evening": {
+        "label": "End of day",
+        "title": "More clarity across operations",
+        "desc": "Appointments, communication and workflow activity remain visible and organized from one operational overview.",
+        "feeling": "Control, visibility and reduced stress."
+      }
+    },
+    "morning": {
+      "eyebrow": "Today · Operations",
+      "dashboardTitle": "Morning schedule",
+      "confirmed": "confirmed",
+      "pending": "pending",
+      "synced": "Calendar synced overnight",
+      "ready": "Ready for the day",
+      "r1": "Checkup · WhatsApp confirmed",
+      "r2": "Consultation · reminder delivered",
+      "r3": "Follow-up · awaiting reply",
+      "r4": "Consultation · CRM synced"
+    },
+    "midday": {
+      "client": "Sophie Laurent",
+      "via": "Automated · WhatsApp",
+      "activity": "Live activity",
+      "b1": "Hi Sophie, your appointment is today at 14:00. Reply 1 to confirm or 2 to reschedule.",
+      "b2": "2 — could we move it to 16:00?",
+      "b3": "Done. Moved to 16:00 — see you then.",
+      "a1": "Confirmation delivered",
+      "a2": "Schedule updated · 16:00",
+      "a3": "Reminder queued · 1h before"
+    },
+    "afternoon": {
+      "s1": "Completed",
+      "s1sub": "this afternoon",
+      "s2": "Pending",
+      "s2sub": "awaiting reply",
+      "s3": "Confirmation",
+      "s3sub": "rate today",
+      "chart": "Pending tasks · hour by hour",
+      "trend": "trending down",
+      "note": "Repetitive coordination quietly decreases as the day progresses."
+    },
+    "evening": {
+      "title": "End of day · Operational summary",
+      "logs": "Today's activity",
+      "k1": "Scheduled",
+      "k2": "Completed",
+      "k3": "Confirmed",
+      "k4": "Recovered",
+      "l1": "All appointments closed",
+      "l2": "Tomorrow's calendar synced",
+      "l3": "Follow-up messages queued"
+    }
+  },
+  "transform": {
+    "eyebrow": "Operational transformation",
+    "title": "From operational chaos to operational flow",
+    "subtitle": "LOQORA® helps businesses reduce friction across appointments, communication and scheduling workflows.",
+    "before": {
+      "label": "Before",
+      "tag": "Fragmented",
+      "title": "Without coordinated workflows",
+      "description": "Operations rely on manual follow-up, scattered messages and reactive coordination across the team.",
+      "items": {
+        "b1": {
+          "title": "Manual reminders",
+          "note": "Sent one by one, often forgotten."
+        },
+        "b2": {
+          "title": "Missed confirmations",
+          "note": "No clear status across the calendar."
+        },
+        "b3": {
+          "title": "Fragmented communication",
+          "note": "Threads spread across phone, email and chat."
+        },
+        "b4": {
+          "title": "Repetitive follow-up",
+          "note": "Staff chasing the same replies daily."
+        },
+        "b5": {
+          "title": "Operational interruptions",
+          "note": "Schedule changes break the workflow."
+        }
+      },
+      "stats": {
+        "pending": {
+          "value": "32%",
+          "label": "Pending actions"
+        },
+        "missed": {
+          "value": "1 in 5",
+          "label": "Missed confirmations"
+        },
+        "delays": {
+          "value": "+18m",
+          "label": "Daily coordination"
+        }
+      }
+    },
+    "after": {
+      "label": "With LOQORA®",
+      "tag": "Synchronized",
+      "title": "With coordinated operations",
+      "description": "Confirmations, reminders and updates flow automatically — your team works with clarity, not pressure.",
+      "items": {
+        "a1": {
+          "title": "Automated confirmations",
+          "note": "Sent on time, tracked in one view."
+        },
+        "a2": {
+          "title": "Centralized communication",
+          "note": "Every conversation in one operational thread."
+        },
+        "a3": {
+          "title": "Synchronized scheduling",
+          "note": "Calendars and reminders stay aligned."
+        },
+        "a4": {
+          "title": "Clear workflow status",
+          "note": "Every appointment, visible and current."
+        },
+        "a5": {
+          "title": "Calmer coordination",
+          "note": "Fewer interruptions, smoother operations."
+        }
+      },
+      "stats": {
+        "confirmed": {
+          "value": "94%",
+          "label": "Confirmed on time"
+        },
+        "saved": {
+          "value": "−7h",
+          "label": "Weekly coordination"
+        },
+        "clarity": {
+          "value": "100%",
+          "label": "Operational clarity"
+        }
+      }
+    },
+    "moments": {
+      "m1": "Confirmation automatically sent at 09:12",
+      "m2": "Appointment updated across the team instantly",
+      "m3": "Reminder delivered on time — no manual action",
+      "m4": "Calendar synchronized — fewer pending actions"
+    }
+  },
+  "why": {
+    "eyebrow": "Why LOQORA®",
+    "title": "Why LOQORA® feels different",
+    "subtitle": "Designed around operational clarity, smoother coordination and real business workflows.",
+    "principles": {
+      "operations": {
+        "eyebrow": "Operational reality",
+        "title": "Built around real operations",
+        "description": "LOQORA® is designed around the daily coordination challenges businesses actually deal with — appointments, reminders, communication and scheduling continuity."
+      },
+      "clarity": {
+        "eyebrow": "Less complexity",
+        "title": "Operational clarity over complexity",
+        "description": "Instead of adding more software noise, LOQORA® helps businesses organize communication and coordination in a simpler and more visible way."
+      },
+      "human": {
+        "eyebrow": "Human tone",
+        "title": "Automation that feels human",
+        "description": "Communication workflows remain clear, natural and client-friendly while reducing repetitive operational pressure for teams."
+      },
+      "longterm": {
+        "eyebrow": "Sustainable flow",
+        "title": "Designed for long-term operational flow",
+        "description": "LOQORA® focuses on sustainable operational coordination instead of temporary automation hype."
+      }
+    },
+    "micro": {
+      "eyebrow": "Less noise, more flow",
+      "statement": "LOQORA® is designed to reduce operational noise so businesses can focus on coordination, service and daily workflow continuity.",
+      "tags": {
+        "a": "Operational clarity",
+        "b": "Smoother coordination",
+        "c": "Long-term continuity"
+      }
+    }
+  },
+  "os": {
+    "eyebrow": "Operational layer",
+    "title": "The operational layer behind smoother businesses",
+    "subtitle": "LOQORA® helps businesses coordinate appointments, communication and operational workflows through one connected operational system.",
+    "hub": {
+      "label": "Operational core",
+      "status": "Synchronized"
+    },
+    "nodes": {
+      "appointments": "Appointments",
+      "reminders": "Reminders",
+      "confirmations": "Confirmations",
+      "whatsapp": "WhatsApp",
+      "crm": "CRM sync",
+      "scheduling": "Scheduling",
+      "visibility": "Visibility",
+      "team": "Team"
+    },
+    "principles": {
+      "connected": {
+        "title": "Connected operational workflows",
+        "description": "Appointments, communication and scheduling workflows remain coordinated through one operational structure."
+      },
+      "fragmentation": {
+        "title": "Less operational fragmentation",
+        "description": "LOQORA® helps businesses reduce disconnected communication and repetitive coordination tasks."
+      },
+      "visibility": {
+        "title": "Continuous workflow visibility",
+        "description": "Operational activity remains visible and organized across appointments, reminders and scheduling workflows."
+      },
+      "continuity": {
+        "title": "Designed for operational continuity",
+        "description": "LOQORA® supports smoother daily operations through synchronized communication and workflow coordination."
+      }
+    },
+    "micro": "LOQORA® is designed to quietly coordinate operational workflows so businesses can focus on service, communication and daily operations."
+  },
+  "regain": {
+    "eyebrow": "Operational gains",
+    "title": "What businesses regain with LOQORA®",
+    "subtitle": "Better coordination creates calmer operations, clearer workflows and more consistent business rhythm.",
+    "blocks": {
+      "time": {
+        "title": "Recovered operational time",
+        "description": "Reduce repetitive coordination tasks related to confirmations, reminders and scheduling updates.",
+        "feeling": "Less time lost on repetitive coordination."
+      },
+      "communication": {
+        "title": "Clearer communication",
+        "description": "Clients stay informed automatically through coordinated reminders, confirmations and scheduling updates.",
+        "feeling": "Less communication friction."
+      },
+      "visibility": {
+        "title": "More operational visibility",
+        "description": "Appointments, workflow activity and communication remain visible through one operational overview.",
+        "feeling": "Greater control and clarity."
+      },
+      "bottlenecks": {
+        "title": "Fewer daily bottlenecks",
+        "description": "LOQORA® helps reduce scheduling interruptions and fragmented workflow coordination.",
+        "feeling": "Less operational pressure."
+      },
+      "rhythm": {
+        "title": "Calmer business rhythm",
+        "description": "More coordinated workflows create smoother daily operations for teams, clients and scheduling systems.",
+        "feeling": "A calmer and more organized operational day."
+      }
+    },
+    "micro": {
+      "eyebrow": "The feeling",
+      "statement": "When operational workflows become clearer, businesses regain time, visibility and operational calm."
+    }
+  },
+  "hidden": {
+    "eyebrow": "Operational transformation",
+    "title": "From operational friction to operational clarity",
+    "subtitle": "LOQORA® doesn't add another tool.\nIt connects communication, scheduling and customer interactions into one coordinated operational flow.",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "cards": {
+      "c1": {
+        "before": "Teams spend hours chasing confirmations.",
+        "after": "Automatic confirmations and reminders keep customers informed without manual follow-up.",
+        "result": "More time for customers"
+      },
+      "c2": {
+        "before": "Last-minute changes create daily disruption.",
+        "after": "Updates and schedule changes are communicated automatically to the right people.",
+        "result": "Less operational stress"
+      },
+      "c3": {
+        "before": "Customer information is scattered across channels.",
+        "after": "Appointments, messages and customer interactions remain connected in one workflow.",
+        "result": "Better customer experience"
+      },
+      "c4": {
+        "before": "Problems become visible too late.",
+        "after": "Operational activity becomes visible through one coordinated system.",
+        "result": "Better operational control"
+      }
+    }
+  },
+  "rhythm": {
+    "eyebrow": "Operational rhythm",
+    "title": "Designed for smoother business rhythm",
+    "subtitle": "LOQORA® helps businesses create more coordinated operational flow through synchronized communication, scheduling and workflow continuity.",
+    "flow": {
+      "label": "Operational flow",
+      "title": "A coordinated day, end to end",
+      "live": "Live"
+    },
+    "beats": {
+      "b1": "Appointments opened",
+      "b2": "Reminders sent",
+      "b3": "Client coordination",
+      "b4": "Confirmations completed",
+      "b5": "Schedule updated",
+      "b6": "Day closed cleanly"
+    },
+    "stats": {
+      "synced": {
+        "label": "Synchronized",
+        "value": "100%"
+      },
+      "confirmed": {
+        "label": "Confirmed",
+        "value": "94%"
+      },
+      "pending": {
+        "label": "Pending",
+        "value": "3"
+      },
+      "load": {
+        "label": "Operational load",
+        "value": "Calm"
+      }
+    },
+    "principles": {
+      "interruptions": {
+        "tag": "Less friction",
+        "title": "Fewer interruptions",
+        "description": "Automated coordination reduces repetitive operational interruptions across scheduling and communication workflows.",
+        "feeling": "Less daily friction."
+      },
+      "flow": {
+        "tag": "More clarity",
+        "title": "Clearer operational flow",
+        "description": "Appointments, confirmations and scheduling updates remain visible and synchronized across operations.",
+        "feeling": "Greater clarity and structure."
+      },
+      "communication": {
+        "tag": "Coordinated",
+        "title": "More coordinated communication",
+        "description": "Clients receive timely reminders, confirmations and updates through smoother operational communication flows.",
+        "feeling": "Less communication pressure."
+      },
+      "tempo": {
+        "tag": "Calm tempo",
+        "title": "Calmer operational tempo",
+        "description": "LOQORA® helps businesses maintain smoother operational rhythm throughout the day.",
+        "feeling": "Reduced operational stress and improved rhythm."
+      }
+    },
+    "micro": "When operational workflows become synchronized, businesses regain clarity, rhythm and continuity."
+  },
+  "control": {
+    "eyebrow": "Operational overview",
+    "title": "One operational overview",
+    "subtitle": "LOQORA® helps businesses coordinate appointments, communication and workflow activity through one centralized operational system.",
+    "chrome": {
+      "search": "Search appointments, clients, workflows…",
+      "live": "Live"
+    },
+    "sidebar": {
+      "appointments": "Appointments",
+      "messages": "Messages",
+      "reminders": "Reminders",
+      "workflows": "Workflows",
+      "sync": "CRM sync"
+    },
+    "side": {
+      "confirmed": {
+        "label": "Confirmed",
+        "value": "47"
+      },
+      "pending": {
+        "label": "Pending",
+        "value": "3"
+      },
+      "load": {
+        "label": "Load",
+        "value": "Calm"
+      }
+    },
+    "kpi": {
+      "scheduled": {
+        "label": "Scheduled today",
+        "value": "52",
+        "delta": "+4"
+      },
+      "confirmed": {
+        "label": "Confirmed",
+        "value": "94%",
+        "delta": "+6%"
+      },
+      "reminders": {
+        "label": "Reminders sent",
+        "value": "128",
+        "delta": "auto"
+      },
+      "pending": {
+        "label": "Pending actions",
+        "value": "3",
+        "delta": "−12"
+      }
+    },
+    "table": {
+      "title": "Today's appointments",
+      "today": "Today"
+    },
+    "status": {
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "reschedule": "Rescheduled"
+    },
+    "chat": {
+      "title": "Client coordination",
+      "m1": "Hi Anna, confirming your appointment for Thursday 11:00.",
+      "m2": "Confirmed ✓",
+      "m3": "Thanks — we'll send a reminder the day before."
+    },
+    "activity": {
+      "title": "Operational activity",
+      "a1": "Confirmation completed — Anna Müller",
+      "a2": "WhatsApp thread updated — Pedro García",
+      "a3": "Reminder sent — 14:00 appointment",
+      "a4": "Schedule synced with CRM",
+      "a5": "Rescheduling confirmed — Sophie Laurent"
+    },
+    "blocks": {
+      "visibility": {
+        "title": "Centralized operational visibility",
+        "description": "Appointments, reminders and communication activity remain visible through one coordinated operational overview."
+      },
+      "scheduling": {
+        "title": "Synchronized scheduling workflows",
+        "description": "Scheduling updates, confirmations and rescheduling remain coordinated automatically across operations."
+      },
+      "realtime": {
+        "title": "Real-time workflow coordination",
+        "description": "Operational activity updates continuously through synchronized communication and workflow movement."
+      },
+      "fragmentation": {
+        "title": "Reduced operational fragmentation",
+        "description": "LOQORA® helps businesses reduce disconnected communication and scattered scheduling coordination."
+      }
+    },
+    "micro": {
+      "eyebrow": "Calm control",
+      "statement": "When workflows remain coordinated and visible, businesses operate with greater calm, continuity and control."
+    }
+  },
+  "future": {
+    "eyebrow": "The future of operations",
+    "title": "The future of smoother operations",
+    "subtitle": "Modern businesses increasingly rely on coordinated workflows, synchronized communication and operational clarity to reduce friction and improve continuity.",
+    "core": {
+      "label": "Operational core"
+    },
+    "layers": {
+      "l1": "Appointments",
+      "l2": "Communication",
+      "l3": "Reminders",
+      "l4": "Confirmations"
+    },
+    "caption": "Coordinated · Synchronized · Calm",
+    "principles": {
+      "continuity": {
+        "title": "Operational continuity",
+        "description": "Modern businesses increasingly depend on smoother workflow continuity across scheduling, communication and appointments."
+      },
+      "coordination": {
+        "title": "Smarter coordination",
+        "description": "Clearer operational coordination reduces interruptions, repetitive follow-up and fragmented communication."
+      },
+      "calm": {
+        "title": "Calmer operational environments",
+        "description": "More organized workflows create better rhythm for teams, communication and client coordination."
+      },
+      "human": {
+        "title": "Operational systems that support people",
+        "description": "Modern workflow coordination should reduce friction and support better operational experience for both teams and clients."
+      }
+    },
+    "vision": {
+      "eyebrow": "Our vision",
+      "line1": "The future of business operations is not more complexity.",
+      "line2": "It is clearer coordination, smoother communication and calmer operational rhythm."
+    }
+  },
+  "teams": {
+    "eyebrow": "Built for real teams",
+    "title": "Designed to support real teams",
+    "subtitle": "LOQORA® helps businesses reduce repetitive operational pressure so teams can focus on communication, service and daily coordination.",
+    "panel": {
+      "title": "Team operational view",
+      "subtitle": "Today · live coordination",
+      "status": "All in sync",
+      "footer": {
+        "left": "Repetitive tasks reduced",
+        "right": "Coordinated by LOQORA®"
+      }
+    },
+    "members": {
+      "m1": {
+        "name": "Anna Reyes",
+        "activity": "With a client — consultation in progress",
+        "tag": "In session"
+      },
+      "m2": {
+        "name": "Marc Caldera",
+        "activity": "Replying to client messages",
+        "tag": "Communication"
+      },
+      "m3": {
+        "name": "Julia Linden",
+        "activity": "Preparing afternoon appointments",
+        "tag": "Front desk"
+      },
+      "m4": {
+        "name": "Sergi Pons",
+        "activity": "Following up with two clients",
+        "tag": "Follow-up"
+      }
+    },
+    "side": {
+      "eyebrow": "Running quietly in background",
+      "title": "Handled by LOQORA®",
+      "handled": "Auto",
+      "caption": "So teams can focus on people",
+      "ops": {
+        "op1": {
+          "label": "Appointment confirmations",
+          "detail": "Sent to 12 clients this morning"
+        },
+        "op2": {
+          "label": "Client message routing",
+          "detail": "Organized across channels"
+        },
+        "op3": {
+          "label": "Reminders & notifications",
+          "detail": "Scheduled and delivered"
+        },
+        "op4": {
+          "label": "Daily coordination checks",
+          "detail": "Continuously synchronized"
+        }
+      }
+    },
+    "principles": {
+      "less": {
+        "title": "Less repetitive coordination",
+        "description": "Teams spend less time manually confirming appointments, chasing updates and repeating operational communication."
+      },
+      "focus": {
+        "title": "More focus on people",
+        "description": "When communication and scheduling become more coordinated, teams can focus more on service and client interaction."
+      },
+      "clarity": {
+        "title": "Clearer daily coordination",
+        "description": "Appointments, reminders and operational activity remain more visible and organized throughout the day."
+      },
+      "continuity": {
+        "title": "Better operational continuity",
+        "description": "LOQORA® helps businesses reduce interruptions and maintain smoother coordination across daily workflows."
+      }
+    },
+    "micro": {
+      "eyebrow": "Human workflow",
+      "line1": "Good operational systems should support people — not overwhelm them.",
+      "line2": "LOQORA® quietly handles repetitive coordination so your team can focus on what truly matters: clients, service and the human side of the business."
+    }
+  },
+  "presence": {
+    "eyebrow": "Operational presence",
+    "title": "The feeling of smoother operations",
+    "subtitle": "LOQORA® helps businesses create calmer coordination, clearer communication and more stable operational rhythm throughout the day.",
+    "atmos": {
+      "title": "Operational atmosphere",
+      "subtitle": "Daily coordination pulse",
+      "metrics": {
+        "calm": "Calm flow",
+        "sync": "Synchronized",
+        "load": "Stable load"
+      },
+      "footer": {
+        "left": "Steady throughout the day",
+        "right": "Coordinated by LOQORA®"
+      }
+    },
+    "day": {
+      "morning": {
+        "label": "Morning",
+        "note": "Opening rhythm"
+      },
+      "midday": {
+        "label": "Midday",
+        "note": "Steady coordination"
+      },
+      "afternoon": {
+        "label": "Afternoon",
+        "note": "Smooth handover"
+      },
+      "evening": {
+        "label": "Evening",
+        "note": "Calm close"
+      }
+    },
+    "principles": {
+      "stress": {
+        "title": "Less invisible operational stress",
+        "description": "Coordinated workflows help reduce the constant small interruptions that slowly create operational pressure throughout the day."
+      },
+      "rhythm": {
+        "title": "More natural workflow rhythm",
+        "description": "Appointments, reminders and communication remain synchronized in a way that feels smooth and operationally natural."
+      },
+      "coordination": {
+        "title": "Clearer business coordination",
+        "description": "Operational visibility improves when communication and scheduling systems remain connected and organized."
+      },
+      "continuity": {
+        "title": "Professional operational continuity",
+        "description": "Clients experience smoother confirmations, reminders and communication throughout the operational journey."
+      }
+    },
+    "micro": {
+      "eyebrow": "The atmosphere of calm operations",
+      "line1": "When operational coordination becomes smoother, businesses feel calmer, clearer and more in control.",
+      "line2": "It is not only what changes inside the workflow — it is the atmosphere it creates around the entire business."
+    }
+  },
+  "confidence": {
+    "eyebrow": "Operational confidence",
+    "title": "Operational confidence through clearer coordination",
+    "subtitle": "LOQORA® helps businesses create more reliable operational rhythm through synchronized communication, scheduling and workflow continuity.",
+    "core": {
+      "eyebrow": "Operational reliability",
+      "title": "Coordination index",
+      "metric": "Reliability",
+      "status": "Stable",
+      "caption": "A composite signal of synchronized workflows, on-time communication and consistent operational continuity."
+    },
+    "metrics": {
+      "title": "Operational signals",
+      "subtitle": "Last 24 hours",
+      "footer": "All systems coordinated",
+      "uptime": {
+        "label": "Service continuity",
+        "note": "Stable across the day"
+      },
+      "sync": {
+        "label": "Workflow sync",
+        "note": "Continuously coordinated"
+      },
+      "delivery": {
+        "label": "Reminder delivery",
+        "note": "Sent within schedule"
+      },
+      "errors": {
+        "label": "Coordination issues",
+        "note": "No interruptions detected"
+      }
+    },
+    "stability": {
+      "title": "Stability across the week",
+      "range": "Last 5 days",
+      "days": {
+        "d1": "Mon",
+        "d2": "Tue",
+        "d3": "Wed",
+        "d4": "Thu",
+        "d5": "Fri"
+      },
+      "footerLeft": "Operational continuity verified",
+      "footerRight": "Coordinated by LOQORA®"
+    },
+    "principles": {
+      "reliable": {
+        "title": "Reliable workflow continuity",
+        "description": "Appointments, reminders and communication remain coordinated across daily operational activity."
+      },
+      "visibility": {
+        "title": "Clear operational visibility",
+        "description": "Business teams maintain clearer visibility across scheduling, workflow activity and communication coordination."
+      },
+      "communication": {
+        "title": "More dependable communication",
+        "description": "Clients receive confirmations, reminders and scheduling updates through smoother communication coordination."
+      },
+      "structure": {
+        "title": "Calmer operational structure",
+        "description": "Coordinated workflows reduce operational fragmentation and create smoother business continuity."
+      }
+    },
+    "micro": {
+      "eyebrow": "Operating with confidence",
+      "line1": "When workflows become more coordinated, businesses operate with greater clarity, continuity and confidence.",
+      "line2": "Reliability is not a feature — it is the quiet outcome of consistently coordinated operations."
+    }
+  },
+  "infrastructure": {
+    "eyebrow": "Operational infrastructure",
+    "title": "Built as operational infrastructure",
+    "subtitle": "LOQORA® helps businesses coordinate communication, scheduling and workflow continuity through one connected operational layer.",
+    "layer": {
+      "title": "Operational layer",
+      "subtitle": "Connected systems",
+      "core": "LOQORA® Operational Layer",
+      "status": "Synchronized",
+      "caption": "Coordinating workflows continuously",
+      "footerLeft": "Infrastructure running quietly",
+      "footerRight": "Coordinated by LOQORA®",
+      "nodes": {
+        "appointments": "Appointments",
+        "communication": "Communication",
+        "reminders": "Reminders",
+        "scheduling": "Scheduling"
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Connected operational systems",
+        "description": "Appointments, reminders and communication workflows remain coordinated through one connected operational structure."
+      },
+      "continuous": {
+        "title": "Continuous workflow coordination",
+        "description": "Operational workflows remain synchronized throughout the day without fragmented communication or disconnected scheduling."
+      },
+      "visibility": {
+        "title": "Reliable operational visibility",
+        "description": "Business teams maintain visibility across appointments, workflow activity and communication coordination from one operational overview."
+      },
+      "sustainable": {
+        "title": "Designed for sustainable operations",
+        "description": "LOQORA® supports long-term operational continuity through calmer workflow structure and coordinated communication systems."
+      }
+    },
+    "micro": {
+      "eyebrow": "Infrastructure that supports",
+      "line1": "The strongest operational systems are often the ones quietly creating continuity in the background.",
+      "line2": "LOQORA® is designed to feel like stable infrastructure — calm, coordinated and continuously reliable."
+    }
+  },
+  "evolution": {
+    "eyebrow": "Operational evolution",
+    "title": "A new standard for operational coordination",
+    "subtitle": "Modern businesses increasingly rely on synchronized communication, clearer scheduling and connected workflows to reduce operational friction.",
+    "standard": {
+      "title": "Operational standard",
+      "subtitle": "Evolution of coordination",
+      "status": {
+        "connected": "Connected",
+        "coordinated": "Coordinated",
+        "continuous": "Continuous"
+      },
+      "footerLeft": "Smoother operational standard",
+      "footerRight": "Coordinated by LOQORA®",
+      "stages": {
+        "scheduling": {
+          "label": "Scheduling",
+          "note": "Synchronized"
+        },
+        "reminders": {
+          "label": "Reminders",
+          "note": "Automated"
+        },
+        "communication": {
+          "label": "Communication",
+          "note": "Coordinated"
+        },
+        "visibility": {
+          "label": "Visibility",
+          "note": "Unified"
+        }
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Connected operational workflows",
+        "description": "Appointments, reminders and communication increasingly operate through connected and coordinated workflow systems."
+      },
+      "communication": {
+        "title": "Clearer communication coordination",
+        "description": "Modern businesses increasingly depend on smoother communication timing and synchronized operational updates."
+      },
+      "visibility": {
+        "title": "Operational visibility as standard",
+        "description": "Scheduling activity, workflow updates and operational coordination increasingly require centralized visibility."
+      },
+      "rhythm": {
+        "title": "Sustainable operational rhythm",
+        "description": "More coordinated workflows help businesses create calmer and more sustainable daily operations."
+      }
+    },
+    "micro": {
+      "eyebrow": "The direction of operations",
+      "line1": "The future of operations is not more complexity — but smoother coordination, clearer communication and calmer workflow continuity.",
+      "line2": "LOQORA® represents a calmer, more connected operational standard for modern businesses ready to evolve."
+    }
+  },
+  "continuity": {
+    "eyebrow": "Operational continuity",
+    "title": "Built for operational continuity",
+    "subtitle": "LOQORA® helps businesses maintain smoother coordination across appointments, communication and scheduling workflows every day.",
+    "loop": {
+      "title": "Continuity loop",
+      "subtitle": "Daily operational cycle",
+      "core": "Operational Core",
+      "coreStatus": "Continuous",
+      "status": {
+        "stable": "Stable",
+        "continuous": "Continuous",
+        "coordinated": "Coordinated"
+      },
+      "footerLeft": "Running reliably throughout the day",
+      "footerRight": "Coordinated by LOQORA®",
+      "nodes": {
+        "confirm": "Confirm",
+        "remind": "Remind",
+        "sync": "Sync",
+        "flow": "Flow"
+      },
+      "timeline": {
+        "morning": "Morning",
+        "midday": "Midday",
+        "afternoon": "Afternoon",
+        "evening": "Evening"
+      }
+    },
+    "principles": {
+      "consistent": {
+        "title": "Consistent workflow coordination",
+        "description": "Appointments, reminders and operational communication remain synchronized throughout daily operations."
+      },
+      "timing": {
+        "title": "Dependable communication timing",
+        "description": "Clients receive confirmations, reminders and updates through smoother communication coordination."
+      },
+      "visibility": {
+        "title": "Reliable operational visibility",
+        "description": "Scheduling activity and workflow coordination remain visible and organized through centralized operational systems."
+      },
+      "continuity": {
+        "title": "Smoother business continuity",
+        "description": "More coordinated workflows help businesses maintain calmer and more sustainable operational rhythm."
+      }
+    },
+    "micro": {
+      "eyebrow": "The continuity effect",
+      "line1": "Operational continuity is created through clearer coordination, synchronized communication and smoother workflow structure.",
+      "line2": "LOQORA® is designed to help businesses feel more stable, more coordinated and more dependable — every single day."
+    }
+  },
+  "simplicity": {
+    "eyebrow": "Operational simplicity",
+    "title": "Complex operations. Simpler coordination.",
+    "subtitle": "LOQORA® helps businesses simplify communication, scheduling and workflow coordination through connected operational systems.",
+    "view": {
+      "title": "Simplified coordination view",
+      "subtitle": "Essential operations only",
+      "status": {
+        "organized": "Organized",
+        "coordinated": "Coordinated",
+        "clear": "Clear"
+      },
+      "hub": {
+        "label": "LOQORA®",
+        "status": "Simplified"
+      },
+      "items": {
+        "appointments": {
+          "label": "Appointments",
+          "note": "Organized & visible"
+        },
+        "communication": {
+          "label": "Communication",
+          "note": "Connected & clear"
+        },
+        "reminders": {
+          "label": "Reminders",
+          "note": "Automated & calm"
+        },
+        "scheduling": {
+          "label": "Scheduling",
+          "note": "Synchronized & smooth"
+        }
+      },
+      "footerLeft": "Essential coordination, simplified",
+      "footerRight": "Coordinated by LOQORA®"
+    },
+    "principles": {
+      "structure": {
+        "title": "Clearer workflow structure",
+        "description": "Appointments, confirmations and scheduling workflows remain more organized and easier to coordinate."
+      },
+      "communication": {
+        "title": "Less fragmented communication",
+        "description": "Reminders, updates and confirmations stay connected through smoother operational communication flows."
+      },
+      "understandable": {
+        "title": "More understandable operations",
+        "description": "Operational visibility improves when workflows remain centralized and coordinated."
+      },
+      "coordination": {
+        "title": "Calmer coordination systems",
+        "description": "LOQORA® helps reduce unnecessary operational friction so daily workflows feel smoother and easier to manage."
+      }
+    },
+    "micro": {
+      "eyebrow": "The simplicity effect",
+      "line1": "The best operational systems often make complex coordination feel simpler, calmer and more natural.",
+      "line2": "LOQORA® is designed to simplify how operations feel — not add complexity to how they work."
+    }
+  },
+  "clientExperience": {
+    "eyebrow": "Client experience",
+    "title": "The operational difference clients notice",
+    "subtitle": "Clearer coordination creates smoother communication, more reliable scheduling and a more professional operational experience.",
+    "journey": {
+      "title": "Client coordination journey",
+      "subtitle": "What clients experience",
+      "status": {
+        "professional": "Professional",
+        "reliable": "Reliable",
+        "smooth": "Smooth"
+      },
+      "steps": {
+        "confirm": {
+          "label": "Confirmation",
+          "note": "Clear & on time",
+          "timing": "After booking"
+        },
+        "remind": {
+          "label": "Reminder",
+          "note": "Gentle & helpful",
+          "timing": "Day before"
+        },
+        "update": {
+          "label": "Update",
+          "note": "Timely & precise",
+          "timing": "When needed"
+        },
+        "followup": {
+          "label": "Follow-up",
+          "note": "Warm & coordinated",
+          "timing": "After visit"
+        }
+      },
+      "footerLeft": "Every touchpoint, smoothly coordinated",
+      "footerRight": "Experienced by every client"
+    },
+    "principles": {
+      "communication": {
+        "title": "More reliable communication",
+        "description": "Clients receive confirmations, reminders and updates through smoother and more coordinated communication flows."
+      },
+      "scheduling": {
+        "title": "Smoother scheduling experience",
+        "description": "Appointments and scheduling updates remain clearer and more organized throughout the operational journey."
+      },
+      "interactions": {
+        "title": "Calmer operational interactions",
+        "description": "More coordinated workflows reduce friction across communication and appointment coordination."
+      },
+      "rhythm": {
+        "title": "More professional operational rhythm",
+        "description": "Clearer workflow coordination creates a more structured and reliable operational experience for clients."
+      }
+    },
+    "micro": {
+      "eyebrow": "The client feeling",
+      "line1": "Clients may never see the operational systems behind a business — but they always feel the difference when coordination becomes smoother.",
+      "line2": "LOQORA® is designed to make that difference felt through calmer, more reliable and more professional operational experiences."
+    }
+  },
+  "maturity": {
+    "eyebrow": "Operational maturity",
+    "title": "Designed for operational maturity",
+    "subtitle": "LOQORA® helps businesses create more structured workflow coordination through synchronized communication, scheduling and operational visibility.",
+    "stack": {
+      "title": "Maturity stack",
+      "subtitle": "Structured operations",
+      "status": {
+        "structured": "Structured",
+        "coordinated": "Coordinated",
+        "mature": "Mature"
+      },
+      "layers": {
+        "visibility": {
+          "label": "Operational visibility"
+        },
+        "coordination": {
+          "label": "Workflow coordination"
+        },
+        "foundation": {
+          "label": "Connected systems"
+        }
+      },
+      "footerLeft": "Evolving toward calmer operations",
+      "footerRight": "Coordinated by LOQORA®"
+    },
+    "principles": {
+      "structured": {
+        "title": "Structured workflow coordination",
+        "description": "Appointments, reminders and operational communication remain connected through more organized workflow systems."
+      },
+      "consistent": {
+        "title": "More consistent communication",
+        "description": "Clients and teams experience smoother communication timing through coordinated operational workflows."
+      },
+      "oversight": {
+        "title": "Clearer operational oversight",
+        "description": "Scheduling activity and workflow coordination remain visible and organized across daily operations."
+      },
+      "calm": {
+        "title": "Calmer operational systems",
+        "description": "More mature operational coordination reduces friction and creates smoother business continuity."
+      }
+    },
+    "micro": {
+      "eyebrow": "The maturity effect",
+      "line1": "Mature operations are not defined by complexity — but by clearer coordination, smoother continuity and calmer workflow structure.",
+      "line2": "LOQORA® is designed to help businesses evolve toward calmer, clearer and more mature operational systems."
+    }
+  },
+  "reliability": {
+    "eyebrow": "Operational reliability",
+    "title": "Reliability built into daily operations",
+    "subtitle": "LOQORA® helps businesses create smoother communication, more dependable scheduling and clearer workflow continuity across daily operations.",
+    "signals": {
+      "title": "Operational signals",
+      "subtitle": "Daily reliability overview",
+      "status": {
+        "stable": "Stable",
+        "consistent": "Consistent",
+        "reliable": "Reliable"
+      },
+      "bars": {
+        "communication": {
+          "label": "Communication",
+          "status": "On time"
+        },
+        "scheduling": {
+          "label": "Scheduling",
+          "status": "Synced"
+        },
+        "visibility": {
+          "label": "Visibility",
+          "status": "Clear"
+        },
+        "continuity": {
+          "label": "Continuity",
+          "status": "Steady"
+        }
+      },
+      "footerLeft": "Every signal, reliably coordinated",
+      "footerRight": "Felt by every client"
+    },
+    "principles": {
+      "timing": {
+        "title": "Consistent communication timing",
+        "description": "Clients receive confirmations, reminders and updates through coordinated operational communication flows."
+      },
+      "scheduling": {
+        "title": "Dependable scheduling coordination",
+        "description": "Appointments, updates and rescheduling remain connected through smoother workflow continuity."
+      },
+      "visibility": {
+        "title": "Clear operational visibility",
+        "description": "Operational activity remains visible and organized across scheduling, communication and workflow coordination."
+      },
+      "continuity": {
+        "title": "Professional operational continuity",
+        "description": "Coordinated workflows help businesses create smoother and more professional operational experiences every day."
+      }
+    },
+    "micro": {
+      "eyebrow": "The reliability effect",
+      "line1": "Operational reliability is often created through the small moments clients never notice — but always feel.",
+      "line2": "LOQORA® is designed to make reliability feel natural, calm and genuinely professional — every single day."
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Before / After",
+    "title": "From Operational Chaos to Operational Clarity",
+    "subtitle": "LOQORA® replaces fragmented manual coordination with structured automated workflows.",
+    "before": {
+      "label": "Before LOQORA®",
+      "tag": "Fragmented operations",
+      "inboxTitle": "Inbox · unread",
+      "agendaTitle": "Today's agenda",
+      "messages": [
+        {
+          "from": "Anna M.",
+          "text": "Hi, still waiting for confirmation…",
+          "time": "2h"
+        },
+        {
+          "from": "Pedro G.",
+          "text": "Can I reschedule my visit?",
+          "time": "4h"
+        },
+        {
+          "from": "Sophie L.",
+          "text": "Nobody replied yesterday.",
+          "time": "1d"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Unconfirmed"
+        },
+        {
+          "time": "09:30",
+          "name": "Pedro García",
+          "status": "Double booked"
+        },
+        {
+          "time": "11:00",
+          "name": "—",
+          "status": "Missed"
+        }
+      ],
+      "notes": [
+        "Sticky note: call back Marc",
+        "WhatsApp pending · 14 chats",
+        "\"I'll follow up later\""
+      ]
+    },
+    "after": {
+      "label": "With LOQORA®",
+      "tag": "Coordinated operations",
+      "inboxTitle": "Communication timeline",
+      "agendaTitle": "Synchronized calendar",
+      "messages": [
+        {
+          "from": "System",
+          "text": "Confirmation sent to Anna · WhatsApp",
+          "time": "09:32"
+        },
+        {
+          "from": "System",
+          "text": "Reminder scheduled · 24h before",
+          "time": "auto"
+        },
+        {
+          "from": "System",
+          "text": "Follow-up delivered to Pedro",
+          "time": "11:05"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Confirmed"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "status": "Confirmed"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "status": "Rescheduled"
+        }
+      ],
+      "notes": [
+        "All channels synchronized",
+        "0 manual reminders today",
+        "Operational visibility · live"
+      ]
+    },
+    "metrics": [
+      "Fewer no-shows",
+      "Faster response times",
+      "Less operational stress",
+      "More confirmed appointments"
+    ]
+  },
+  "liveEcosystem": {
+    "eyebrow": "Connected operations",
+    "title": "One operational ecosystem. Every interaction connected.",
+    "subtitle": "LOQORA® connects communication, scheduling, workflows and coordination into one operational ecosystem.",
+    "core": {
+      "label": "LOQORA® Core",
+      "status": "Operational layer · live"
+    },
+    "nodes": [
+      {
+        "key": "whatsapp",
+        "label": "WhatsApp Communication",
+        "status": "Connected"
+      },
+      {
+        "key": "web",
+        "label": "Website Requests",
+        "status": "Listening"
+      },
+      {
+        "key": "scheduling",
+        "label": "Appointment Scheduling",
+        "status": "Synced"
+      },
+      {
+        "key": "team",
+        "label": "Team Coordination",
+        "status": "Active"
+      },
+      {
+        "key": "crm",
+        "label": "CRM & Lead Management",
+        "status": "Connected"
+      },
+      {
+        "key": "reminders",
+        "label": "Client Reminders",
+        "status": "Auto"
+      },
+      {
+        "key": "notifications",
+        "label": "Internal Notifications",
+        "status": "Live"
+      },
+      {
+        "key": "analytics",
+        "label": "Analytics & Visibility",
+        "status": "Streaming"
+      }
+    ],
+    "events": [
+      {
+        "type": "appointment",
+        "text": "Incoming appointment · Anna M."
+      },
+      {
+        "type": "reminder",
+        "text": "Reminder sent · 24h before visit"
+      },
+      {
+        "type": "visit",
+        "text": "Visit confirmed · 16:30"
+      },
+      {
+        "type": "calendar",
+        "text": "Calendar synchronized · team"
+      },
+      {
+        "type": "lead",
+        "text": "Lead assigned · Pedro G."
+      },
+      {
+        "type": "followup",
+        "text": "Follow-up completed · Sophie L."
+      }
+    ],
+    "footnote": "Designed for businesses where appointments, coordination and client communication directly impact revenue.",
+    "feed": {
+      "title": "Live operational stream",
+      "synced": "synced",
+      "modules": "8 modules · 1 operational layer",
+      "latency": "avg. latency · 240 ms"
+    }
+  },
+  "scenarios": {
+    "eyebrow": "Real business scenarios",
+    "title": "Built Around Real Operational Workflows",
+    "subtitle": "LOQORA® adapts to how modern businesses actually operate.",
+    "scenarios": [
+      {
+        "key": "clinic",
+        "label": "Private Clinic",
+        "subtitle": "Patient coordination · receptionist relief",
+        "description": "From appointment confirmation to reminders and reschedules — LOQORA® keeps the patient agenda calm and synchronized across reception and doctors.",
+        "pains": [
+          "Missed appointments",
+          "Manual confirmations",
+          "Overloaded reception",
+          "Scheduling chaos"
+        ],
+        "outcome": "Better patient experience with less operational pressure.",
+        "ui": {
+          "title": "Today · Reception",
+          "doctorLabel": "Dr. Martín · Synced",
+          "slots": [
+            {
+              "time": "09:30",
+              "name": "Anna Müller",
+              "tag": "Confirmed",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "10:15",
+              "name": "Pedro García",
+              "tag": "Reminder 24h",
+              "channel": "Auto"
+            },
+            {
+              "time": "11:00",
+              "name": "Sophie Laurent",
+              "tag": "Rescheduled",
+              "channel": "Patient"
+            },
+            {
+              "time": "12:30",
+              "name": "Marc Vidal",
+              "tag": "Confirmed",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Confirmation sent · 09:32"
+        }
+      },
+      {
+        "key": "realestate",
+        "label": "Real Estate Agency",
+        "subtitle": "Visits · leads · broker coordination",
+        "description": "LOQORA® qualifies leads, schedules visits and keeps brokers, clients and the CRM coordinated — without manual follow-up chasing.",
+        "pains": [
+          "Lost leads",
+          "Delayed responses",
+          "Manual follow-up",
+          "Fragmented communication"
+        ],
+        "outcome": "Faster response and more confirmed visits.",
+        "ui": {
+          "title": "Lead pipeline · Today",
+          "doctorLabel": "Broker team · 4 active",
+          "slots": [
+            {
+              "time": "New",
+              "name": "Calle Aragón 142",
+              "tag": "Qualified",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "16:00",
+              "name": "Visit · Anna M.",
+              "tag": "Confirmed",
+              "channel": "Broker · L."
+            },
+            {
+              "time": "17:30",
+              "name": "Visit · Pedro G.",
+              "tag": "Reminder",
+              "channel": "Auto"
+            },
+            {
+              "time": "19:00",
+              "name": "Follow-up · Sophie",
+              "tag": "Scheduled",
+              "channel": "CRM"
+            }
+          ],
+          "event": "Lead assigned · broker L."
+        }
+      },
+      {
+        "key": "hospitality",
+        "label": "Hospitality & Service",
+        "subtitle": "Reservations · service flow · team sync",
+        "description": "Reservations, internal notifications and service coordination stay aligned across the team — communication arrives on time, every time.",
+        "pains": [
+          "Fragmented coordination",
+          "Delayed communication",
+          "Operational bottlenecks",
+          "Inconsistent client experience"
+        ],
+        "outcome": "Smooth coordination across the entire service flow.",
+        "ui": {
+          "title": "Service flow · Tonight",
+          "doctorLabel": "Floor team · synced",
+          "slots": [
+            {
+              "time": "19:30",
+              "name": "Reservation · Müller",
+              "tag": "Confirmed",
+              "channel": "Email"
+            },
+            {
+              "time": "20:00",
+              "name": "Reservation · García",
+              "tag": "Reminder",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "20:30",
+              "name": "Service request · 12",
+              "tag": "Assigned",
+              "channel": "Team"
+            },
+            {
+              "time": "21:15",
+              "name": "Reservation · Laurent",
+              "tag": "Confirmed",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Calendar synchronized · team"
+        }
+      }
+    ],
+    "liveLabel": "Live operational events",
+    "events": [
+      "Confirmation sent",
+      "Appointment updated",
+      "Reminder delivered",
+      "Client replied",
+      "Calendar synchronized"
+    ]
+  },
+  "clinics": {
+    "eyebrow": "Clinics",
+    "titlePre": "Operational coordination",
+    "titlePost": "for modern clinics.",
+    "subtitle": "WhatsApp, scheduling, reminders and patient follow-up working together in a single coordinated system.",
+    "dash": {
+      "label": "Today's agenda",
+      "title": "Clínica Sant Martí · 12 scheduled appointments",
+      "auto": "Auto",
+      "footer": "WhatsApp reminders · Daily at 08:00",
+      "rows": [
+        {
+          "name": "Laura Martínez",
+          "initials": "LM",
+          "time": "09:30",
+          "detail": "General checkup",
+          "status": "Confirmed",
+          "ok": true
+        },
+        {
+          "name": "Juan Rodríguez",
+          "initials": "JR",
+          "time": "10:15",
+          "detail": "Reminder sent · WhatsApp",
+          "status": "Awaiting confirmation",
+          "ok": false
+        },
+        {
+          "name": "Anna Puig",
+          "initials": "AP",
+          "time": "11:00",
+          "detail": "First visit",
+          "status": "Confirmed",
+          "ok": true
+        },
+        {
+          "name": "Marc Esteve",
+          "initials": "ME",
+          "time": "12:30",
+          "detail": "Rescheduled · Synced",
+          "status": "Synced",
+          "ok": true
+        }
+      ]
+    },
+    "wa": {
+      "label": "WhatsApp reminder",
+      "delivered": "Delivered",
+      "messagePre": "Hi Laura, this is a reminder that you have an appointment tomorrow at ",
+      "messagePost": " at Clínica Sant Martí.",
+      "confirm": "Confirm",
+      "reschedule": "Reschedule",
+      "responseTime": "Avg. response time · 3 min",
+      "confirmationRate": "98% confirmation rate"
+    },
+    "metrics": {
+      "label": "Operations · Last 30 days",
+      "items": [
+        {
+          "v": "−42%",
+          "l": "No-shows"
+        },
+        {
+          "v": "+27%",
+          "l": "Confirmations"
+        },
+        {
+          "v": "6.4h",
+          "l": "Admin hours saved"
+        },
+        {
+          "v": "100%",
+          "l": "Sync"
+        }
+      ]
+    },
+    "before": {
+      "label": "Before",
+      "note": "Fragmented operations",
+      "items": [
+        "Manual appointment confirmations",
+        "Patients forgetting their visits",
+        "Overloaded reception",
+        "Irregular patient follow-up"
+      ]
+    },
+    "after": {
+      "label": "After",
+      "note": "Coordinated with LOQORA®",
+      "items": [
+        "Automated confirmations",
+        "Synchronized reminders",
+        "Coordinated agenda",
+        "Consistent daily operations"
+      ]
+    },
+    "impact": {
+      "eyebrow": "Business impact",
+      "items": [
+        "Fewer no-shows",
+        "Less manual work",
+        "Greater operational visibility",
+        "Better patient experience",
+        "Smoother operations"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Patient experience",
+      "titlePre": "Better coordination.",
+      "titlePost": "Better patient experience. Greater operational control.",
+      "items": [
+        "A smoother booking process",
+        "Greater patient confidence",
+        "Clearer communication",
+        "Structured post-visit feedback"
+      ]
+    },
+    "feedback": {
+      "label": "Post-visit feedback",
+      "sent": "Sent",
+      "question": "How was your experience today?",
+      "placeholder": "Optional comment",
+      "channel": "WhatsApp · 1 tap",
+      "rate": "94% response rate"
+    },
+    "cta": {
+      "button": "Let's Talk",
+      "note": "Improve your clinic's coordination without changing your current scheduling system."
+    }
+  },
+  "notAnother": {
+    "eyebrow": "Positioning",
+    "titleSuffix": "is not another tool.",
+    "description": "Modern businesses don't need more disconnected software. They need operational coordination.",
+    "left": {
+      "eyebrow": "Fragmented operations",
+      "today": "Today",
+      "title": "Disconnected tools. Scattered processes.",
+      "items": [
+        "Repetitive manual work",
+        "Disconnected processes",
+        "Yet another login",
+        "Yet another notification",
+        "Operational bottlenecks"
+      ]
+    },
+    "transition": "LOQORA® Coordinated",
+    "right": {
+      "eyebrow": "LOQORA® operational layer",
+      "synced": "Synced",
+      "title": "A coordinated operational ecosystem",
+      "items": [
+        "Automated ecosystem",
+        "Operational coordination",
+        "Synchronized processes",
+        "Connected systems",
+        "Less operational friction"
+      ]
+    },
+    "bottom": "LOQORA® connects communication, scheduling, processes and coordination into a single operational ecosystem.",
+    "bottomLabel": "Operational infrastructure"
+  },
+  "opFriction": {
+    "eyebrow": "The cost of operational friction",
+    "title": "The small operational frictions silently slowing businesses down",
+    "subtitle": "Most operational issues are invisible. They build up little by little through disconnected processes and fragmented coordination.",
+    "visuals": {
+      "delay": {
+        "received": "Inquiry received",
+        "drafted": "Reply drafted",
+        "fading": "Interest fading"
+      },
+      "manual": {
+        "tasks": [
+          "Confirm Mr. Vidal",
+          "Remind clinic visit",
+          "Resend form",
+          "Reschedule call"
+        ],
+        "pending": "pending",
+        "repeat": "repeat"
+      },
+      "channels": {
+        "whatsapp": "WhatsApp",
+        "email": "Email",
+        "call": "Call",
+        "calendar": "Calendar"
+      },
+      "missed": {
+        "incoming": "Incoming requests",
+        "unanswered": "3 unanswered"
+      },
+      "confusion": {
+        "overlap": "overlap",
+        "ok": "ok"
+      }
+    },
+    "scenarios": [
+      {
+        "title": "Delayed response to a new inquiry",
+        "text": "By the time someone replies manually, the client's interest is already fading."
+      },
+      {
+        "title": "Manual confirmations and reminders",
+        "text": "Teams lose valuable hours repeating operational tasks over and over."
+      },
+      {
+        "title": "Fragmented communication",
+        "text": "WhatsApp, email, calls and calendar operate disconnected from each other."
+      },
+      {
+        "title": "Requests without follow-up",
+        "text": "Without coordinated processes, requests, appointments and follow-ups can be lost or delayed."
+      },
+      {
+        "title": "Scheduling confusion",
+        "text": "Operational pressure grows as processes become more complex."
+      },
+      {
+        "title": "No operational visibility",
+        "text": "Without centralized coordination, bottlenecks stay hidden."
+      }
+    ],
+    "transitionEyebrow": "From friction to clarity",
+    "transitionText": "LOQORA® reduces operational friction by connecting communication, scheduling and processes into one coordinated system.",
+    "transitionLabel": "Coordinated"
+  },
+  "opEcosystem": {
+    "title": "A coordinated operational ecosystem",
+    "subtitle": "For businesses where appointments, communication and coordination directly impact revenue.",
+    "coreSublabel": "Coordination layer",
+    "nodes": [
+      {
+        "title": "WhatsApp",
+        "subtitle": "Customer communication"
+      },
+      {
+        "title": "Google Calendar",
+        "subtitle": "Appointment sync"
+      },
+      {
+        "title": "CRM systems",
+        "subtitle": "Customer data & management"
+      },
+      {
+        "title": "Dashboards",
+        "subtitle": "Real-time operational view"
+      },
+      {
+        "title": "Email",
+        "subtitle": "Follow-up & communication"
+      },
+      {
+        "title": "Schedule",
+        "subtitle": "Timing, bookings & availability"
+      }
+    ],
+    "edit": "Edit"
+  },
+  "hosteleria": {
+    "eyebrow": "Restaurants",
+    "titleA": "Operational coordination",
+    "titleB": "for modern restaurants.",
+    "subtitle": "Reservations, confirmations, table management and guest communication working together in one coordinated system.",
+    "dashboard": {
+      "today": "TODAY'S RESERVATIONS",
+      "venue": "Maison Laurent · 12 reservations",
+      "sync": "Sync",
+      "footnote": "Automatic confirmations · 24 hours before each reservation",
+      "rows": [
+        {
+          "name": "Andersen · Party of 2",
+          "time": "13:30",
+          "detail": "Terrace · No allergens",
+          "status": "CONFIRMED",
+          "ok": true
+        },
+        {
+          "name": "Laurent · Party of 4",
+          "time": "20:00",
+          "detail": "Interior · High chair requested",
+          "status": "AWAITING RESPONSE",
+          "ok": false
+        },
+        {
+          "name": "Moretti · Party of 2",
+          "time": "21:30",
+          "detail": "Step-free access",
+          "status": "SYNCHRONIZED",
+          "ok": true
+        },
+        {
+          "name": "Petrova · Party of 6",
+          "time": "22:00",
+          "detail": "Private dining · Arrival 22:15",
+          "status": "CONFIRMED",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "GUEST MESSAGE",
+      "delivered": "Delivered",
+      "bodyA": "Hello Mr. Andersen, your table for two is confirmed for today at",
+      "bodyB": ". Your preferred seating area has been prepared.",
+      "confirm": "Confirm",
+      "change": "Request Change",
+      "avg": "Average response time · 4 min",
+      "rate": "96% confirmation rate"
+    },
+    "metrics": {
+      "title": "OPERATIONS · LAST 30 DAYS",
+      "items": [
+        {
+          "v": "−38%",
+          "l": "Cancellations"
+        },
+        {
+          "v": "+31%",
+          "l": "Confirmations"
+        },
+        {
+          "v": "4 min",
+          "l": "Average response time"
+        },
+        {
+          "v": "100%",
+          "l": "Synchronization"
+        }
+      ]
+    },
+    "before": {
+      "label": "Before",
+      "note": "Fragmented operations",
+      "items": [
+        "Empty tables caused by no-shows",
+        "Last-minute cancellations with little time to react",
+        "Manual reservation confirmations",
+        "Difficult schedule changes",
+        "Customer information scattered across multiple channels"
+      ]
+    },
+    "after": {
+      "label": "After",
+      "note": "Coordinated with LOQORA®",
+      "items": [
+        "Automatic reservation confirmations",
+        "Fewer cancellations and fewer no-shows",
+        "Early visibility of changes and delays",
+        "Centralized guest preferences and history",
+        "More predictable daily operations"
+      ]
+    },
+    "benefitsTitle": "Business Impact",
+    "benefits": [
+      "Fewer no-shows",
+      "Less manual reservation work",
+      "Faster confirmation flow",
+      "Better table planning",
+      "More predictable service"
+    ],
+    "cx": {
+      "eyebrow": "Guest Experience",
+      "titleA": "A smoother experience",
+      "titleB": "from booking to arrival.",
+      "items": [
+        "Clear reservation communication",
+        "Fewer last-minute surprises",
+        "Guest preferences easier to access",
+        "More consistent front-of-house service"
+      ]
+    },
+    "feedback": {
+      "label": "POST-VISIT FEEDBACK",
+      "sent": "Sent",
+      "question": "How was your visit today?",
+      "comment": "Leave a comment (optional)",
+      "whatsapp": "WhatsApp · 1 tap",
+      "rate": "91% guest response rate"
+    },
+    "cta": {
+      "button": "Let's Talk",
+      "note": "Improve confirmations, table flow and guest communication without replacing your current booking system."
+    }
+  },
+  "inmobiliarias": {
+    "eyebrow": "Real Estate",
+    "titleA": "Operational coordination",
+    "titleB": "for modern real estate agencies.",
+    "subtitle": "Leads, property viewings, confirmations and follow-up working together in one coordinated system.",
+    "dashboard": {
+      "today": "Today's Viewings",
+      "venue": "Eixample Agency · 7 scheduled viewings",
+      "crm": "CRM",
+      "footnote": "WhatsApp reminders · 2 hours before each viewing",
+      "rows": [
+        {
+          "initials": "AM",
+          "name": "Anna Müller · Valuation",
+          "time": "16:30",
+          "place": "C/ Mallorca 245",
+          "status": "Confirmed",
+          "ok": true
+        },
+        {
+          "initials": "PG",
+          "name": "Pedro García · Buyer",
+          "time": "18:00",
+          "place": "C/ Provença 88",
+          "status": "Awaiting Response",
+          "ok": false
+        },
+        {
+          "initials": "LB",
+          "name": "Laura Bonet · Second Viewing",
+          "time": "19:15",
+          "place": "Av. Diagonal 412",
+          "status": "Confirmed",
+          "ok": true
+        },
+        {
+          "initials": "JR",
+          "name": "Jordi Roca · Investor",
+          "time": "20:00",
+          "place": "C/ Aribau 156 · Rescheduled",
+          "status": "Synchronized",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "WhatsApp · Viewing Confirmation",
+      "delivered": "Delivered",
+      "bodyA": "Hello Anna, your viewing at",
+      "address": "C/ Mallorca 245",
+      "bodyB": "is confirmed today at 16:30. Your agent Marc will be waiting for you.",
+      "confirm": "Confirm",
+      "reschedule": "Reschedule",
+      "avg": "Avg. response · 4 min",
+      "rate": "94% confirmation rate"
+    },
+    "metrics": {
+      "title": "Operations · Last 30 Days",
+      "items": [
+        {
+          "v": "−47%",
+          "l": "Missed Viewings"
+        },
+        {
+          "v": "+34%",
+          "l": "Confirmations"
+        },
+        {
+          "v": "3.1 min",
+          "l": "Average Response Time"
+        },
+        {
+          "v": "100%",
+          "l": "CRM Synchronization"
+        }
+      ]
+    },
+    "before": {
+      "label": "Before",
+      "note": "Fragmented operations",
+      "items": [
+        "Inconsistent lead follow-up",
+        "Missed property viewings",
+        "Manual confirmation messages",
+        "Leads falling through the cracks"
+      ]
+    },
+    "after": {
+      "label": "After",
+      "note": "Coordinated with LOQORA®",
+      "items": [
+        "Automated viewing confirmations",
+        "Coordinated property viewings",
+        "Consistent lead follow-up",
+        "More stable sales operations"
+      ]
+    },
+    "benefitsTitle": "Business Impact",
+    "benefits": [
+      "Fewer Missed Viewings",
+      "Less Manual Work",
+      "Faster Response Times",
+      "Better Pipeline Visibility",
+      "More Organized Operations"
+    ],
+    "cx": {
+      "eyebrow": "Customer Experience",
+      "titleA": "Better coordination.",
+      "titleB": "Better client experience. Better visibility.",
+      "items": [
+        "Smoother viewing experience",
+        "More professional follow-up",
+        "Clearer communication",
+        "Structured post-viewing feedback"
+      ]
+    },
+    "feedback": {
+      "label": "Post-Viewing Feedback",
+      "sent": "Sent",
+      "question": "How was your property viewing?",
+      "comment": "Optional comment",
+      "whatsapp": "WhatsApp · 1 tap",
+      "rate": "89% response rate"
+    },
+    "cta": {
+      "button": "Let's Talk",
+      "note": "More confirmed viewings without adding another platform to your team."
+    }
+  },
+  "cxLayer": {
+    "eyebrow": "Customer Experience",
+    "titleA": "Every interaction becomes",
+    "titleB": "operational intelligence.",
+    "subtitle": "LOQORA® not only coordinates appointments, reservations and visits. It continuously captures customer feedback, service quality signals and client experience insights after every completed interaction.",
+    "kicker": "From operations to experience intelligence",
+    "step1": {
+      "step": "Step 1",
+      "tag": "Completed",
+      "title": "Appointment · Visit · Reservation",
+      "items": [
+        "Clinic treatment completed",
+        "Restaurant visit completed",
+        "Property visit completed"
+      ]
+    },
+    "step2": {
+      "step": "Step 2",
+      "tag": "WhatsApp",
+      "title": "Automatic feedback request",
+      "body": "Thank you for your visit.\nHow was your experience?",
+      "note": "Sent automatically · 1 tap to reply"
+    },
+    "step3": {
+      "step": "Step 3",
+      "tag": "Captured",
+      "title": "Customer feedback captured",
+      "quote": "Excellent communication and very professional service."
+    },
+    "step4": {
+      "step": "Step 4",
+      "tag": "Dashboard",
+      "title": "Operational insight",
+      "metrics": [
+        {
+          "v": "4.8/5",
+          "l": "Customer Satisfaction"
+        },
+        {
+          "v": "87%",
+          "l": "Response Rate"
+        },
+        {
+          "v": "+14%",
+          "l": "Service Quality Trend"
+        },
+        {
+          "v": "+22%",
+          "l": "Repeat Client Intent"
+        }
+      ]
+    },
+    "final": {
+      "kicker": "Continuous improvement",
+      "title": "Customer experience becomes measurable.",
+      "body": "Every appointment, reservation and visit generates operational insight that helps businesses improve service quality, client satisfaction and long-term growth."
+    }
+  },
+  "howItWorksV2": {
+    "eyebrow": "Customer Experience",
+    "title": "Every interaction creates the next opportunity.",
+    "subtitle": "LOQORA® does not stop after an appointment is confirmed. It coordinates the complete customer journey — from first contact to service delivery, feedback collection, reputation growth and future business.",
+    "journey": [
+      "Lead",
+      "Contact",
+      "Appointment",
+      "Service",
+      "Feedback",
+      "Reputation",
+      "New Lead"
+    ],
+    "cards": [
+      {
+        "title": "Confirmed Experiences",
+        "desc": "Appointments, reservations and visits happen with less friction and greater reliability."
+      },
+      {
+        "title": "Automatic Feedback Collection",
+        "desc": "After the visit, treatment or reservation, customers can automatically receive a short feedback request."
+      },
+      {
+        "title": "Operational Intelligence",
+        "desc": "Comments and satisfaction data help identify service improvements and operational bottlenecks."
+      },
+      {
+        "title": "Reputation & Growth",
+        "desc": "Positive experiences become reviews, referrals and future business opportunities."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "Clinics",
+        "desc": "After the appointment, the patient receives a professional feedback request and optional comment field."
+      },
+      {
+        "name": "Restaurants",
+        "desc": "After the reservation, guests can rate their experience and leave observations for future visits."
+      },
+      {
+        "name": "Real Estate",
+        "desc": "After the property visit, buyers can share impressions and interest level, helping agents prioritize follow-up."
+      }
+    ]
+  },
+  "caseStudiesV2": {
+    "eyebrow": "Operational case studies",
+    "title": "One platform. Multiple industries.",
+    "subtitle": "Each industry requires a different operational approach. LOQORA® is designed accordingly.",
+    "clinic": {
+      "industry": "Clinics",
+      "title": "Calmer reception, fewer missed appointments",
+      "improvements": [
+        "Fewer no-show appointments",
+        "Reduced reception pressure",
+        "Automated reminders",
+        "Synchronized scheduling"
+      ]
+    },
+    "restaurant": {
+      "industry": "Restaurants",
+      "title": "Smoother reservations, better coordination",
+      "improvements": [
+        "Smoother reservations",
+        "Better internal coordination",
+        "Improved customer experience",
+        "Automated reservation reminders"
+      ]
+    },
+    "realEstate": {
+      "industry": "Real Estate",
+      "title": "Faster lead response, more confirmed visits",
+      "improvements": [
+        "Fast lead response",
+        "More confirmed visits",
+        "Structured follow-up",
+        "Coordinated broker scheduling"
+      ]
+    }
+  },
+  "roiV2": {
+    "eyebrow": "Operational Transformation",
+    "title": "From operational friction to operational clarity",
+    "subtitle": "LOQORA® doesn't add another tool. It connects communication, scheduling and customer interactions into one coordinated operational flow.",
+    "beforeLabel": "Before",
+    "afterLabel": "After",
+    "before": [
+      "Manual reminders",
+      "Missed confirmations",
+      "Scheduling confusion",
+      "Inconsistent follow-up",
+      "Fragmented communication"
+    ],
+    "after": [
+      "Automated coordination",
+      "Synchronized scheduling",
+      "Centralized visibility",
+      "Consistent communication",
+      "Operational clarity"
+    ]
+  },
+  "contactV2": {
+    "eyebrow": "Private Operational Review",
+    "title": "See exactly how LOQORA® fits your business.",
+    "subtitle": "A founder-led session designed to understand your operation before proposing anything.",
+    "steps": [
+      {
+        "k": "Current Operations",
+        "v": "How your business runs today."
+      },
+      {
+        "k": "Operational friction",
+        "v": "The silent bottlenecks slowing you down."
+      },
+      {
+        "k": "Operational Review",
+        "v": "Coordination gaps and missed opportunities."
+      },
+      {
+        "k": "Clarity",
+        "v": "A clear picture of what's working and what isn't."
+      }
+    ],
+    "quote": "Every implementation starts with understanding how your business already works.",
+    "deliverablesTitle": "What you'll receive",
+    "deliverables": [
+      "Operational workflow review",
+      "Communication assessment",
+      "Bottleneck identification",
+      "Practical recommendations",
+      "Estimated operational impact",
+      "Personalized next-step roadmap"
+    ],
+    "trust": [
+      "Founder-led review",
+      "No obligation",
+      "Personalized recommendations",
+      "Confidential discussion"
+    ],
+    "successTitle": "Request received",
+    "successBody": "We'll reach out shortly to schedule your Private Operational Review.",
+    "limited": "By Appointment",
+    "formTitle": "Request your private operational review",
+    "formSubtitle": "Tell us a little about your business so we can prepare a personalized operational review and identify opportunities for automation, coordination and growth.",
+    "labels": {
+      "name": "Name",
+      "company": "Company",
+      "email": "Email",
+      "phone": "Phone",
+      "volume": "Monthly business activity"
+    },
+    "placeholders": {
+      "name": "Your full name",
+      "company": "Your company",
+      "email": "you@company.com",
+      "phone": "+34 …",
+      "volume": "Select activity level"
+    },
+    "volumes": {
+      "a": "Less than 50",
+      "b": "50 – 200",
+      "c": "200 – 500",
+      "d": "More than 500"
+    },
+    "submit": "Let's Talk",
+    "sending": "Sending…",
+    "contactBtn": "Contact Us",
+    "consent": "By submitting, you agree to be contacted via email, WhatsApp or phone.",
+    "toastError": "Please complete all fields correctly.",
+    "toastSuccess": "Request received. We'll be in touch shortly.",
+    "toastSendError": "We could not send your request. Please try again."
+  },
+  "footerV2": {
+    "tagline": "Operational Coordination",
+    "industriesLine": "Clinics · Restaurants · Real Estate",
+    "contactTitle": "Contact",
+    "location": "Barcelona · Spain",
+    "exploreTitle": "Explore",
+    "exploreLinks": [
+      {
+        "label": "Home",
+        "href": "#top"
+      },
+      {
+        "label": "Clinics",
+        "href": "#clinicas"
+      },
+      {
+        "label": "Restaurants",
+        "href": "#restaurantes"
+      },
+      {
+        "label": "Real Estate",
+        "href": "#inmobiliarias"
+      },
+      {
+        "label": "Private Operational Review",
+        "href": "#contact"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ],
+    "legalTitle": "Legal",
+    "legalLinks": [
+      {
+        "label": "Legal Notice",
+        "href": "/legal-notice"
+      },
+      {
+        "label": "Privacy Policy",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Terms & Conditions",
+        "href": "/terms-and-conditions"
+      },
+      {
+        "label": "Cookie Policy",
+        "href": "/cookie-policy"
+      }
+    ],
+    "followTitle": "Follow LOQORA®",
+    "rights": "All rights reserved",
+    "backToTop": "Back to Top"
+  },
+  "legal": {
+    "back": "← Return to LOQORA",
+    "updated": "Last updated: June 2026",
+    "privacy": {
+      "title": "Privacy Policy",
+      "intro": "This Privacy Policy explains how LOQORA processes personal data of users who visit our website or interact with our services, in compliance with Regulation (EU) 2016/679 (GDPR) and the Spanish Organic Law 3/2018 on the Protection of Personal Data and the guarantee of digital rights (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Data Controller",
+          "bodyHtml": "Commercial name: LOQORA<br/>Owner: Dennis Melvin Hensen<br/>Location: Barcelona, Spain<br/>Email: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        },
+        {
+          "h2": "2. Purpose of Processing",
+          "bodyHtml": "We process personal data to:<br/>• Reply to messages submitted through our contact forms<br/>• Coordinate and deliver Private Operational Reviews<br/>• Handle demo requests and qualify potential engagements<br/>• Manage commercial enquiries and proposals<br/>• Maintain ongoing business communications with clients and prospects"
+        },
+        {
+          "h2": "3. Legal Basis",
+          "bodyHtml": "Each processing activity is supported by one of the following legal bases:<br/>• Consent freely given when you submit a form or subscribe to a communication<br/>• Pre-contractual measures taken at your request prior to entering into an engagement<br/>• Performance of a contract once an engagement has been agreed<br/>• Compliance with applicable legal obligations (accounting, tax, commercial)<br/>• Our legitimate interest in responding to qualified business enquiries and protecting the security of our systems"
+        },
+        {
+          "h2": "4. Data Categories",
+          "bodyHtml": "Depending on the interaction, we may process:<br/>• Name<br/>• Company<br/>• Email address<br/>• Phone number<br/>• Business sector or estimated operational volume<br/>• Content of messages and any details you choose to share<br/>• Technical website data such as IP address, browser, device, language and pages visited"
+        },
+        {
+          "h2": "5. Data Retention",
+          "body": "Personal data is retained only for as long as necessary to fulfil the purpose for which it was collected and to comply with legal retention obligations. Enquiry data is kept for up to 24 months from the last meaningful contact. Contractual and accounting records are kept for the periods required by Spanish commercial and tax law. After these periods data is securely deleted or anonymised."
+        },
+        {
+          "h2": "6. Service Providers",
+          "body": "To operate the website and deliver our services we rely on a limited set of trusted providers acting as data processors, including hosting and infrastructure, transactional email delivery, analytics, and customer communication tools. All processors are bound by a data processing agreement and process data exclusively under our instructions."
+        },
+        {
+          "h2": "7. International Transfers",
+          "body": "Some of our providers may process data outside the European Economic Area. Where this occurs, transfers are protected by appropriate safeguards under the GDPR, such as Standard Contractual Clauses approved by the European Commission, or adequacy decisions for the destination country."
+        },
+        {
+          "h2": "8. User Rights",
+          "bodyHtml": "You may exercise the following rights at any time:<br/>• Access to your personal data<br/>• Rectification of inaccurate data<br/>• Erasure (\"right to be forgotten\")<br/>• Restriction of processing<br/>• Objection to processing<br/>• Data portability<br/>• Withdrawal of consent previously given<br/>To exercise any of these rights write to <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>. You also have the right to lodge a complaint with the Spanish Data Protection Agency (AEPD, www.aepd.es)."
+        },
+        {
+          "h2": "9. Security Measures",
+          "body": "LOQORA applies appropriate technical and organisational measures to protect personal data against unauthorised access, loss, alteration or disclosure. These include encrypted transport (HTTPS), access controls, principle of least privilege, secure credential storage and regular review of our providers and processes."
+        },
+        {
+          "h2": "10. Cookies",
+          "bodyHtml": "The website uses a minimal set of strictly necessary cookies and, on an opt-in basis, analytics cookies. Full details and the option to manage your preferences are available in the <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Cookie Policy</a>."
+        },
+        {
+          "h2": "11. Changes to this Policy",
+          "body": "We may update this Privacy Policy to reflect changes in our services, our providers or the applicable legislation. The most recent version will always be available on this page, with the corresponding update date."
+        },
+        {
+          "h2": "12. Contact",
+          "bodyHtml": "For any question regarding this Privacy Policy or the processing of your personal data, contact us at <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Terms & Conditions",
+      "intro": "These Terms & Conditions govern your access to and use of the LOQORA® website (loqora.es) and the services described herein. By accessing or using this website, you agree to be bound by these terms in full. If you do not agree with any part of these terms, please refrain from using the website.",
+      "sections": [
+        {
+          "h2": "1. Introduction",
+          "body": "The purpose of these Terms & Conditions is to establish the rules governing access to and use of the LOQORA® website, as well as the rights and obligations of users and LOQORA. These terms are intended to ensure transparent, lawful and responsible use of the website and the information it provides."
+        },
+        {
+          "h2": "2. Scope",
+          "body": "These Terms & Conditions apply to all visitors, users and clients who access or use the LOQORA® website. They govern every interaction with the site, including browsing, form submissions, content downloads and any other activity carried out through the domain loqora.es."
+        },
+        {
+          "h2": "3. Services",
+          "bodyHtml": "LOQORA provides professional services in the field of operational consulting, business process automation, systems integration, workflow optimisation and technology solutions for businesses.<br/><br/>The specific scope, deliverables, timelines and commercial conditions of each engagement are defined individually with each client through separate proposals, contracts, statements of work, quotations or service agreements. Nothing on this website constitutes a binding offer to provide services."
+        },
+        {
+          "h2": "4. Informational Nature of the Website",
+          "body": "The information published on the LOQORA® website is provided for informational and commercial purposes only. It does not constitute professional advice, a binding contractual offer, or a guarantee of specific results. Users should not make business decisions solely on the basis of the content published on this site without obtaining personalised professional advice."
+        },
+        {
+          "h2": "5. Proposals and Agreements",
+          "body": "Any service engagement with LOQORA is subject to the execution of a separate written agreement, proposal, statement of work or quotation that sets out the specific terms, pricing, scope and conditions applicable to that engagement. In the event of any conflict between these Terms & Conditions and a specific written agreement, the terms of the specific written agreement shall prevail."
+        },
+        {
+          "h2": "6. User Obligations",
+          "bodyHtml": "By using this website, users agree to:<br/><br/>• Use the website lawfully, responsibly and in good faith.<br/>• Not attempt to disrupt, damage or interfere with the normal operation of the website or its underlying systems.<br/>• Not access systems, data or areas of the website for which they are not authorised.<br/>• Not use the website to transmit unlawful, harmful, threatening, abusive or otherwise objectionable material.<br/>• Not reproduce, duplicate, copy, sell or exploit any part of the website for commercial purposes without express written consent.<br/>• Ensure that any information provided through contact forms or other channels is accurate and truthful."
+        },
+        {
+          "h2": "7. Intellectual Property",
+          "bodyHtml": "All content on the LOQORA® website — including but not limited to texts, graphics, logos, icons, images, audiovisual material, software, source code, designs, layouts and the LOQORA® name and brand — is the exclusive property of Dennis Melvin Hensen (operating under the commercial name LOQORA) or third parties who have authorised its use.<br/><br/>Such content is protected by Spanish and international intellectual and industrial property laws. Any reproduction, distribution, public communication, transformation or any other form of exploitation, in whole or in part, without the express prior written consent of the owner is strictly prohibited."
+        },
+        {
+          "h2": "8. Limitation of Liability",
+          "bodyHtml": "LOQORA does not guarantee the continuous, uninterrupted or error-free availability of the website. The site is provided on an \"as is\" and \"as available\" basis.<br/><br/>To the fullest extent permitted by applicable law, LOQORA shall not be liable for:<br/><br/>• Any direct, indirect, incidental, special or consequential damages arising from the use of, or inability to use, the website.<br/>• Any loss of profits, revenue, data, business opportunities or goodwill resulting from website use or downtime.<br/>• Any inaccuracies, errors or omissions in the content published on the website.<br/>• Any decisions taken by users based on the information provided on the website.<br/><br/>The user assumes full responsibility for any decisions made on the basis of the content of this website."
+        },
+        {
+          "h2": "9. Third-Party Services",
+          "bodyHtml": "The LOQORA® website may contain links, references or integrations to third-party websites, platforms or services. These are provided for convenience and informational purposes only.<br/><br/>LOQORA does not control, endorse or assume any responsibility for the content, privacy practices, terms of use, availability or security of such third-party services. The inclusion of any link does not imply any association, partnership, sponsorship or approval by LOQORA. Users access third-party services at their own risk and should review the applicable terms and policies of those services."
+        },
+        {
+          "h2": "10. Privacy and Data Protection",
+          "bodyHtml": "LOQORA is committed to protecting the personal data of its users in accordance with Regulation (EU) 2016/679 (GDPR), Spanish Organic Law 3/2018 (LOPDGDD) and other applicable data protection legislation.<br/><br/>For detailed information on how personal data is collected, processed, stored and protected, as well as on users' rights and how to exercise them, please refer to our <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Privacy Policy</a> and <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Cookie Policy</a>."
+        },
+        {
+          "h2": "11. Modifications",
+          "body": "LOQORA reserves the right to update, modify or replace these Terms & Conditions at any time, without prior notice. Changes will take effect immediately upon publication on this page. The date of the last update will always be indicated at the bottom of the page. Continued use of the website after any such changes constitutes acceptance of the revised terms. Users are encouraged to review this page periodically."
+        },
+        {
+          "h2": "12. Applicable Law and Jurisdiction",
+          "body": "These Terms & Conditions are governed by and construed in accordance with the laws of Spain. Any dispute, controversy or claim arising out of or in connection with these terms, or the use of the LOQORA® website, shall be submitted to the exclusive jurisdiction of the courts and tribunals of the city of Barcelona, Spain, to which the parties expressly submit, waiving any other jurisdiction that may correspond to them, unless mandatory consumer-protection rules provide otherwise."
+        },
+        {
+          "h2": "13. Contact",
+          "bodyHtml": "For any questions, requests or communications relating to these Terms & Conditions, please contact:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, Spain<br/>Email: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookie Policy",
+      "intro": "This Cookie Policy explains how LOQORA® uses cookies and similar technologies on our website. It is provided in accordance with Regulation (EU) 2016/679 (GDPR), Spanish Law 34/2002 on Information Society Services (LSSI-CE), and Organic Law 3/2018 on the Protection of Personal Data (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. What are cookies",
+          "body": "Cookies are small text files that are stored on your device (computer, tablet, smartphone or other) when you visit a website. They allow the site to remember your actions and preferences (such as language, display settings and other choices) over a period of time, so you do not have to re-enter them each time you return. Cookies improve website functionality, security and user experience by enabling features like language memory, load balancing and session management."
+        },
+        {
+          "h2": "2. Data controller",
+          "bodyHtml": "Commercial name: LOQORA<br/>Owner: Dennis Melvin Hensen<br/>Location: Barcelona, Spain<br/>Email: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        },
+        {
+          "h2": "3. Types of cookies",
+          "bodyHtml": "LOQORA uses only the cookies strictly required for the correct operation and continuous improvement of the website and its services. The categories are:<br/><br/>• Strictly Necessary Cookies — Essential for the website to function. They enable core features such as language preference memory, security tokens and session management. The site cannot operate properly without these cookies.<br/>• Functional Cookies — Help provide enhanced functionality and personalisation, such as remembering your preferences and settings across visits.<br/>• Analytics Cookies — Allow LOQORA to understand how visitors interact with the website, which pages are most visited and how the user experience can be improved. These cookies are used only on an opt-in basis.<br/>• Performance Cookies — Collect information about how visitors use the website, such as error reporting and load times, to ensure the site performs efficiently."
+        },
+        {
+          "h2": "4. Cookies currently used",
+          "body": "The specific cookies placed on your device may vary depending on the active website services, integrations and tools in use at any given time. As LOQORA adds or updates services — such as hosting enhancements, CRM integrations, scheduling platforms, analytics tools, communication platforms or automation systems — the associated cookies may change accordingly. LOQORA will keep this policy updated to reflect any material changes."
+        },
+        {
+          "h2": "5. Third-party services",
+          "bodyHtml": "Some integrated services and platforms used by LOQORA may place cookies or use similar tracking technologies on your device. These providers operate under their own privacy and cookie policies. Categories of third-party services that may use cookies include:<br/><br/>• Hosting providers<br/>• CRM systems<br/>• Scheduling platforms<br/>• Analytics tools<br/>• Communication platforms<br/>• Automation platforms<br/><br/>LOQORA selects providers that maintain appropriate data protection standards, but we recommend reviewing the individual policies of each service for full details."
+        },
+        {
+          "h2": "6. Cookie consent",
+          "body": "When you first visit the LOQORA website, a cookie consent banner may be displayed allowing you to accept, reject or customise your cookie preferences. You can change your preferences at any time. Strictly necessary cookies cannot be disabled, as they are required for the basic operation of the site."
+        },
+        {
+          "h2": "7. Browser management",
+          "bodyHtml": "You can control, restrict, block or delete cookies at any time through your browser settings. The process varies by browser. For guidance, consult the help section of your browser:<br/><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.google.com/chrome/answer/95647\" target=\"_blank\" rel=\"noopener noreferrer\">Google Chrome</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.mozilla.org/en-US/kb/enhanced-tracking-protection-firefox-desktop\" target=\"_blank\" rel=\"noopener noreferrer\">Mozilla Firefox</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.apple.com/en-gb/guide/safari/sfri11471/mac\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Safari</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.microsoft.com/en-us/microsoft-edge/delete-cookies-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Edge</a><br/><br/>Please note that disabling certain cookies may affect the functionality and user experience of the website."
+        },
+        {
+          "h2": "8. International transfers",
+          "body": "Some third-party providers may process data, including cookie data, outside the European Economic Area (EEA). In such cases, LOQORA ensures that appropriate safeguards are applied in accordance with GDPR requirements, such as Standard Contractual Clauses (SCCs) approved by the European Commission, or reliance on adequacy decisions where applicable."
+        },
+        {
+          "h2": "9. Updates to this policy",
+          "body": "LOQORA may update this Cookie Policy from time to time to reflect changes in legal requirements, technology, operational practices or the services and integrations used on the website. Users are encouraged to review this page periodically. Significant changes will be communicated where appropriate."
+        },
+        {
+          "h2": "10. Contact",
+          "bodyHtml": "If you have any questions about this Cookie Policy or how cookies are used on the LOQORA website, please contact us:<br/><br/><a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    },
+    "notice": {
+      "title": "Legal Notice",
+      "intro": "This Legal Notice sets out the general information regarding the ownership of this website and the conditions of its use, in compliance with Law 34/2002 of 11 July on Information Society Services and Electronic Commerce (LSSI-CE), Regulation (EU) 2016/679 (GDPR) and Spanish Organic Law 3/2018 on the Protection of Personal Data and the guarantee of digital rights (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Information about the owner",
+          "bodyHtml": "In accordance with Article 10 of Law 34/2002 (LSSI-CE), the owner of this website is:<br/><br/>Owner: Dennis Melvin Hensen<br/>NIE: X3731132A<br/>Commercial name: LOQORA<br/>Registered location: Barcelona, Spain<br/>Email: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        },
+        {
+          "h2": "2. Purpose of the website",
+          "body": "The purpose of this website is to present LOQORA's professional activity, describe its services and provide a contact channel for prospective clients and partners interested in operational consulting, business process automation, systems integration, workflow optimisation and technology solutions for businesses."
+        },
+        {
+          "h2": "3. Website usage conditions",
+          "body": "Access to and use of this website attribute the status of user and imply full acceptance of the terms set out in this Legal Notice. The user undertakes to use the website and its contents in accordance with the law, public order and good faith, refraining from any conduct that may damage the normal functioning of the site, the rights of LOQORA or those of third parties."
+        },
+        {
+          "h2": "4. Intellectual and industrial property",
+          "body": "All contents of this website — including, without limitation, texts, graphics, logos, icons, images, audiovisual material, software, source code and design — as well as the LOQORA name and brand, are the property of Dennis Melvin Hensen or, where applicable, of third parties who have authorised their use. They are protected by Spanish and international intellectual and industrial property laws. Their reproduction, distribution, public communication, transformation or any other form of exploitation without express written consent of the owner is strictly prohibited."
+        },
+        {
+          "h2": "5. Limitation of liability",
+          "body": "LOQORA does not guarantee the continuous availability or absence of errors or interruptions of the website and shall not be liable for any direct or indirect damages arising from its use, the impossibility of accessing it, or the lack of veracity, completeness or timeliness of the information. The user assumes sole responsibility for any decisions taken based on the content of the website."
+        },
+        {
+          "h2": "6. External links",
+          "body": "This website may contain links to third-party websites. LOQORA does not control and is not responsible for the content, privacy practices or operation of those external sites. The inclusion of such links does not imply any endorsement or association with their operators."
+        },
+        {
+          "h2": "7. Data protection",
+          "bodyHtml": "The processing of personal data carried out through this website complies with Regulation (EU) 2016/679 (GDPR) and Spanish Organic Law 3/2018 (LOPDGDD). For full details on how personal data is collected, used, stored and protected, as well as on the rights of data subjects and how to exercise them, please consult our <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Privacy Policy</a>."
+        },
+        {
+          "h2": "8. Services offered",
+          "body": "LOQORA offers professional services in the field of operational consulting, business process automation, systems integration, workflow optimisation and technology solutions for businesses. The specific scope, deliverables and conditions of each engagement are agreed individually with each client by means of a separate written agreement."
+        },
+        {
+          "h2": "9. Applicable law and jurisdiction",
+          "body": "This Legal Notice is governed by Spanish law. For the resolution of any dispute arising from access to or use of this website, the parties expressly submit to the courts and tribunals of the city of Barcelona, Spain, waiving any other jurisdiction that may correspond to them, save where mandatory consumer-protection rules provide otherwise."
+        },
+        {
+          "h2": "10. Contact information",
+          "bodyHtml": "For any question, request or communication relating to this Legal Notice, you may contact the owner of the website at:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, Spain<br/>Email: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    }
+  }
+}

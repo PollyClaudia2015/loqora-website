@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /api/
+Disallow: /email/
+Disallow: /lovable/
+Disallow: /admin/
+Disallow: /private/
+Disallow: /dev/
+
+Sitemap: https://loqora.es/sitemap.xml

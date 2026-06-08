@@ -1,0 +1,1211 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;800;900&display=swap");
+
+/* Global guard against accidental horizontal overflow on mobile portrait.
+   Sections may use translated/blurred decorations that bleed past the viewport;
+   contain them at the document level without changing any layout. */
+html,
+body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
+
+.font-loqora {
+  font-family: "Orbitron", "SF Pro Display", system-ui, sans-serif;
+  letter-spacing: 0.04em;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+  --radius-3xl: calc(var(--radius) + 12px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-glass: var(--glass);
+  --color-glass-border: var(--glass-border);
+  --color-warning: var(--warning);
+  --font-sans: "Inter", "SF Pro Display", "Neue Haas Grotesk", system-ui, sans-serif;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-pulse-glow: pulse-glow 2.4s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.7s ease-out both;
+  --animate-spin-slow: spin 18s linear infinite;
+}
+
+@layer base {
+  :root {
+    --radius: 1rem;
+
+    /* Brand — deeper, more architectural night */
+    --background: oklch(0.165 0.085 270);         /* deeper night blue */
+    --foreground: oklch(0.97 0.01 250);
+    --primary: oklch(0.86 0.19 128);              /* lime green #A7DF5A */
+    --primary-foreground: oklch(0.165 0.085 270);
+    --secondary: oklch(0.24 0.065 270);
+    --secondary-foreground: oklch(0.97 0.01 250);
+    --muted: oklch(0.22 0.055 270);
+    --muted-foreground: oklch(0.78 0.018 250);
+    --accent: oklch(0.86 0.19 128);
+    --accent-foreground: oklch(0.165 0.085 270);
+    --card: oklch(0.205 0.065 270);
+    --card-foreground: oklch(0.97 0.01 250);
+    --popover: oklch(0.205 0.065 270);
+    --popover-foreground: oklch(0.97 0.01 250);
+    --destructive: oklch(0.62 0.22 22);
+    --destructive-foreground: oklch(0.98 0 0);
+    --warning: oklch(0.82 0.16 80);
+    --border: oklch(1 0 0 / 0.08);
+    --input: oklch(1 0 0 / 0.06);
+    --ring: oklch(0.86 0.19 128);
+
+    --glass: oklch(1 0 0 / 0.035);
+    --glass-border: oklch(1 0 0 / 0.09);
+
+    --gradient-hero: radial-gradient(ellipse 65% 45% at 50% 0%, oklch(0.86 0.19 128 / 0.055), transparent 70%),
+                     radial-gradient(ellipse 50% 40% at 88% 18%, oklch(0.55 0.2 280 / 0.07), transparent 78%);
+    --gradient-accent: linear-gradient(135deg, oklch(0.86 0.19 128), oklch(0.78 0.18 140));
+    --gradient-card: linear-gradient(180deg, oklch(1 0 0 / 0.035), oklch(1 0 0 / 0.012));
+    --shadow-glow: 0 16px 44px -18px oklch(0.86 0.19 128 / 0.18);
+    --shadow-card: 0 24px 60px -30px oklch(0 0 0 / 0.5);
+  }
+
+  .dark {
+    --background: oklch(0.165 0.085 270);
+    --foreground: oklch(0.97 0.01 250);
+  }
+
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-feature-settings: "ss01", "cv11", "calt", "kern";
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    line-height: 1.55;
+    letter-spacing: -0.003em;
+    background-image: var(--gradient-hero);
+    background-attachment: fixed;
+  }
+
+  /* Refined typographic rhythm — enterprise calm */
+  h1, h2, h3, h4 {
+    letter-spacing: -0.018em;
+    line-height: 1.12;
+    text-wrap: balance;
+  }
+  h2 { line-height: 1.1; }
+  p { text-wrap: pretty; }
+
+  ::selection {
+    background: oklch(0.86 0.19 128 / 0.22);
+    color: var(--color-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid oklch(0.86 0.19 128 / 0.55);
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+}
+
+@layer utilities {
+  .glass {
+    background: var(--glass);
+    border: 1px solid var(--glass-border);
+    backdrop-filter: blur(18px) saturate(140%);
+    -webkit-backdrop-filter: blur(18px) saturate(140%);
+  }
+
+  .glass-card {
+    background: var(--gradient-card);
+    border: 1px solid oklch(1 0 0 / 0.07);
+    backdrop-filter: blur(20px) saturate(135%);
+    -webkit-backdrop-filter: blur(20px) saturate(135%);
+    box-shadow:
+      0 1px 0 0 oklch(1 0 0 / 0.04) inset,
+      0 24px 60px -36px oklch(0 0 0 / 0.55);
+    transition: border-color 480ms ease, background 480ms ease;
+  }
+
+  .text-gradient {
+    background: linear-gradient(135deg, oklch(1 0 0), oklch(0.86 0.19 128));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+
+  .glow-primary {
+    box-shadow: var(--shadow-glow);
+  }
+
+  /* Architectural hairline between sections — softer, more elegant */
+  .section-divider {
+    position: relative;
+  }
+  .section-divider::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(1100px, 86%);
+    height: 1px;
+    background: linear-gradient(
+      90deg,
+      transparent,
+      oklch(1 0 0 / 0.045),
+      oklch(0.86 0.19 128 / 0.05),
+      oklch(1 0 0 / 0.045),
+      transparent
+    );
+  }
+
+  /* Cinematic section fades for premium pacing */
+  .section-fade-top::after,
+  .section-fade-bottom::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    height: 96px;
+    pointer-events: none;
+    z-index: 1;
+  }
+  .section-fade-top::after {
+    top: 0;
+    background: linear-gradient(to bottom, var(--color-background), transparent);
+  }
+  .section-fade-bottom::before {
+    bottom: 0;
+    background: linear-gradient(to top, var(--color-background), transparent);
+  }
+
+  .grain::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle at 1px 1px, oklch(1 0 0 / 0.05) 1px, transparent 0);
+    background-size: 22px 22px;
+    mask-image: radial-gradient(ellipse at center, black 50%, transparent 80%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ================================================================
+   Premium mobile optimization pass
+   Calm, breathable, cinematic mobile rhythm — scoped to <=767px.
+   ================================================================ */
+@media (max-width: 767px) {
+  html { font-size: 15.5px; }
+  body { line-height: 1.62; letter-spacing: -0.002em; }
+
+  h1 {
+    font-size: clamp(2rem, 8.4vw, 2.9rem) !important;
+    line-height: 1.08 !important;
+    letter-spacing: -0.025em !important;
+  }
+  h2 {
+    font-size: clamp(1.65rem, 6.6vw, 2.25rem) !important;
+    line-height: 1.12 !important;
+    letter-spacing: -0.022em !important;
+  }
+  h3 {
+    font-size: clamp(1.2rem, 4.8vw, 1.5rem) !important;
+    line-height: 1.2 !important;
+  }
+  h4 { font-size: 1.05rem !important; line-height: 1.3 !important; }
+  p, li { max-width: 62ch; }
+
+  main > section,
+  main > div > section {
+    padding-top: clamp(4.5rem, 13vw, 6.5rem) !important;
+    padding-bottom: clamp(4.5rem, 13vw, 6.5rem) !important;
+    padding-left: 1.25rem !important;
+    padding-right: 1.25rem !important;
+  }
+
+  .glass-card, .glass {
+    border-radius: 18px;
+    backdrop-filter: blur(14px) saturate(125%);
+    -webkit-backdrop-filter: blur(14px) saturate(125%);
+    box-shadow:
+      0 1px 0 0 oklch(1 0 0 / 0.035) inset,
+      0 16px 36px -28px oklch(0 0 0 / 0.55);
+  }
+
+  .grid.md\:grid-cols-2,
+  .grid.md\:grid-cols-3,
+  .grid.md\:grid-cols-4,
+  .grid.lg\:grid-cols-2,
+  .grid.lg\:grid-cols-3,
+  .grid.lg\:grid-cols-4 {
+    gap: 1.1rem !important;
+  }
+
+  a[role="button"], button, .btn { min-height: 48px; }
+
+  .section-divider::before { width: 78%; opacity: 0.7; }
+  .section-fade-top::after,
+  .section-fade-bottom::before { height: 64px; }
+
+  .animate-float, [class*="animate-float"] { animation: none !important; }
+  .animate-pulse-glow { animation-duration: 4s !important; }
+  [aria-hidden="true"].blur-3xl,
+  [aria-hidden="true"] .blur-3xl {
+    filter: blur(36px) !important;
+    opacity: 0.55 !important;
+  }
+
+  svg { max-width: 100%; height: auto; }
+  pre, code { font-size: 0.78rem; }
+
+  html, body { overflow-x: hidden; }
+}
+
+@media (hover: none) and (pointer: coarse) {
+  button:active, a:active {
+    transform: scale(0.985);
+    transition: transform 120ms ease;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 0 0 oklch(0.86 0.19 128 / 0.22); }
+  50% { box-shadow: 0 0 0 12px oklch(0.86 0.19 128 / 0); }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ================================================================
+   Premium microinteraction refinement pass
+   Calm, intentional, enterprise-grade interaction layer.
+   Global, low-specificity — no component changes required.
+   ================================================================ */
+
+/* Default transition discipline — refined timing curve everywhere */
+a, button, [role="button"], .glass, .glass-card, summary, label, input, textarea, select {
+  transition-property: background-color, border-color, color, box-shadow, transform, opacity, backdrop-filter;
+  transition-duration: 420ms;
+  transition-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* Buttons — soft, deliberate, expensive */
+button, a[role="button"], .btn {
+  will-change: transform, box-shadow;
+  transform: translateZ(0);
+}
+@media (hover: hover) and (pointer: fine) {
+  button:hover, a[role="button"]:hover, .btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 36px -22px oklch(0 0 0 / 0.55),
+                0 1px 0 0 oklch(1 0 0 / 0.06) inset;
+  }
+  button:active, a[role="button"]:active, .btn:active {
+    transform: translateY(0);
+    transition-duration: 140ms;
+    opacity: 0.94;
+  }
+}
+
+/* Primary CTA — refined accent halo on hover, never flashy */
+.bg-primary:hover,
+[data-variant="default"]:hover {
+  box-shadow:
+    0 16px 40px -22px oklch(0.86 0.19 128 / 0.35),
+    0 0 0 1px oklch(0.86 0.19 128 / 0.22) inset;
+}
+
+/* Cards — gentle elevation + soft luminous border on hover */
+.glass-card {
+  position: relative;
+}
+@media (hover: hover) and (pointer: fine) {
+  .glass-card:hover {
+    border-color: oklch(1 0 0 / 0.14);
+    background: linear-gradient(180deg, oklch(1 0 0 / 0.055), oklch(1 0 0 / 0.018));
+    box-shadow:
+      0 1px 0 0 oklch(1 0 0 / 0.06) inset,
+      0 28px 64px -36px oklch(0 0 0 / 0.6),
+      0 0 0 1px oklch(0.86 0.19 128 / 0.05);
+    transform: translateY(-2px);
+  }
+  .glass:hover {
+    background: oklch(1 0 0 / 0.05);
+    border-color: oklch(1 0 0 / 0.13);
+  }
+}
+
+/* Links — refined story underline (calm, not playful) */
+a:not([role="button"]):not(.btn) {
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1px;
+  text-decoration-color: oklch(1 0 0 / 0);
+}
+a:not([role="button"]):not(.btn):hover {
+  text-decoration-color: oklch(0.86 0.19 128 / 0.55);
+}
+
+/* Form inputs — calm focus ring */
+input:focus, textarea:focus, select:focus {
+  box-shadow: 0 0 0 3px oklch(0.86 0.19 128 / 0.16);
+  border-color: oklch(0.86 0.19 128 / 0.45);
+}
+
+/* Iconography — subtle lift inside interactive surfaces */
+button:hover svg, a:hover svg, .glass-card:hover svg.icon-lift {
+  transform: translateY(-0.5px);
+}
+
+/* SVG transitions inherit refined timing */
+svg { transition: transform 420ms cubic-bezier(0.22, 0.61, 0.36, 1),
+                  color 420ms ease,
+                  opacity 420ms ease; }
+
+/* Scroll-reveal: editorial typography reveal — opt-in via .reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: reveal-up 900ms cubic-bezier(0.22, 0.61, 0.36, 1) both;
+  animation-timeline: view();
+  animation-range: entry 0% cover 25%;
+}
+@keyframes reveal-up {
+  from { opacity: 0; transform: translateY(14px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* Live dashboard pulses — restrained, believable */
+@keyframes pulse-soft {
+  0%, 100% { opacity: 0.85; }
+  50%      { opacity: 1; }
+}
+.live-dot, [data-live="true"] {
+  animation: pulse-soft 2.6s ease-in-out infinite;
+}
+
+/* Workflow lines — calm directional sweep when added with .flow-sweep */
+@keyframes flow-sweep {
+  0%   { stroke-dashoffset: 240; opacity: 0.4; }
+  60%  { opacity: 1; }
+  100% { stroke-dashoffset: 0; opacity: 0.9; }
+}
+.flow-sweep {
+  stroke-dasharray: 6 8;
+  animation: flow-sweep 5.5s linear infinite;
+}
+
+/* Section atmospheric continuity — soft scroll-driven depth */
+main > section {
+  transition: opacity 600ms ease;
+}
+
+/* Selection refinement (editorial feel) */
+::selection {
+  background: oklch(0.86 0.19 128 / 0.22);
+  color: var(--color-foreground);
+}
+
+/* Honor reduced motion globally */
+@media (prefers-reduced-motion: reduce) {
+  .reveal { animation: none !important; opacity: 1 !important; transform: none !important; }
+  .live-dot, [data-live="true"], .flow-sweep { animation: none !important; }
+  button:hover, a[role="button"]:hover, .glass-card:hover {
+    transform: none !important;
+  }
+}
+
+/* Touch devices — replace hover lift with a calm press */
+@media (hover: none) and (pointer: coarse) {
+  .glass-card:active {
+    background: linear-gradient(180deg, oklch(1 0 0 / 0.05), oklch(1 0 0 / 0.015));
+    border-color: oklch(1 0 0 / 0.12);
+  }
+}
+
+/* ================================================================
+   Emotional atmosphere refinement pass
+   Cinematic navy + restrained operational cyan. Calm, mature.
+   Global, low-specificity — adds atmosphere without redesign.
+   ================================================================ */
+
+:root {
+  /* Operational cyan — restrained accent for atmospheric lighting */
+  --operational-cyan: oklch(0.82 0.09 220);
+  --operational-cyan-soft: oklch(0.82 0.09 220 / 0.08);
+
+  /* Cinematic enterprise gradient layers */
+  --atmosphere-base:
+    radial-gradient(ellipse 80% 50% at 50% -10%, oklch(0.86 0.19 128 / 0.05), transparent 65%),
+    radial-gradient(ellipse 60% 45% at 90% 10%, oklch(0.55 0.13 260 / 0.07), transparent 70%),
+    radial-gradient(ellipse 55% 40% at 8% 30%, oklch(0.82 0.09 220 / 0.045), transparent 72%),
+    radial-gradient(ellipse 70% 60% at 50% 100%, oklch(0.18 0.07 270 / 0.6), transparent 75%);
+}
+
+/* Replace heroic gradient with calmer, layered cinematic atmosphere */
+body {
+  background-image: var(--atmosphere-base);
+  background-attachment: fixed;
+  background-color: oklch(0.16 0.08 270);
+}
+
+/* Softer, slower ambient drift — meditative not flashy */
+body::before {
+  content: "";
+  position: fixed;
+  inset: -10%;
+  pointer-events: none;
+  z-index: 0;
+  background:
+    radial-gradient(circle at 20% 30%, oklch(0.82 0.09 220 / 0.04), transparent 45%),
+    radial-gradient(circle at 80% 70%, oklch(0.86 0.19 128 / 0.035), transparent 50%);
+  filter: blur(40px);
+  animation: atmosphere-drift 36s ease-in-out infinite alternate;
+}
+@keyframes atmosphere-drift {
+  0%   { transform: translate3d(0, 0, 0) scale(1); opacity: 0.85; }
+  100% { transform: translate3d(-2%, 1.5%, 0) scale(1.04); opacity: 1; }
+}
+
+/* Ensure content sits above atmospheric layer */
+main, nav, footer { position: relative; z-index: 1; }
+
+/* Section ambience — alternating sections breathe with subtle cyan */
+main > section:nth-child(even)::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(ellipse 60% 40% at 50% 50%, var(--operational-cyan-soft), transparent 70%);
+  opacity: 0.5;
+  z-index: -1;
+}
+main > section { position: relative; }
+
+/* Refine harsh borders — atmospheric edge lighting */
+.glass-card, .glass {
+  background-image: linear-gradient(180deg, oklch(1 0 0 / 0.04), oklch(1 0 0 / 0.012)),
+                    linear-gradient(135deg, var(--operational-cyan-soft), transparent 60%);
+  background-blend-mode: normal, soft-light;
+}
+
+/* Soften primary halos — refined cinematic edge */
+.glow-primary {
+  box-shadow:
+    0 16px 44px -22px oklch(0.86 0.19 128 / 0.22),
+    0 0 0 1px oklch(0.86 0.19 128 / 0.06) inset;
+}
+
+/* Tone down hard contrast text — editorial calm */
+.text-muted-foreground { color: oklch(0.78 0.018 250 / 0.92); }
+
+/* Section divider — warmer, more atmospheric */
+.section-divider::before {
+  background: linear-gradient(
+    90deg,
+    transparent,
+    oklch(0.82 0.09 220 / 0.07),
+    oklch(0.86 0.19 128 / 0.05),
+    oklch(0.82 0.09 220 / 0.07),
+    transparent
+  );
+}
+
+/* Slow global motion baseline — atmospheric, never urgent */
+.animate-float { animation-duration: 9s !important; }
+.animate-pulse-glow { animation-duration: 3.6s !important; }
+.animate-spin-slow { animation-duration: 26s !important; }
+
+/* Restrained reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  body::before { animation: none !important; }
+}
+
+/* Mobile — keep atmosphere but lighter */
+@media (max-width: 767px) {
+  body::before { filter: blur(28px); opacity: 0.7; }
+  main > section:nth-child(even)::after { opacity: 0.35; }
+}
+
+/* ================================================================
+   Narrative continuity pass
+   Sections feel like one continuous cinematic flow, not blocks.
+   ================================================================ */
+
+/* Soft cross-section bleed — removes hard cuts between sections */
+.narrative-flow > section {
+  position: relative;
+}
+.narrative-flow > section + section::before {
+  content: "";
+  position: absolute;
+  inset: -1px 0 auto 0;
+  height: 140px;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    var(--color-background) 0%,
+    oklch(0.16 0.08 270 / 0.6) 35%,
+    transparent 100%
+  );
+  z-index: 0;
+  opacity: 0.9;
+}
+.narrative-flow > section > * { position: relative; z-index: 1; }
+
+/* Progressive emotional pacing — gentle alternating tonal warmth */
+.narrative-flow > section:nth-child(7n+1)::after,
+.narrative-flow > section:nth-child(7n+4)::after {
+  background: radial-gradient(ellipse 70% 45% at 50% 50%,
+    oklch(0.82 0.09 220 / 0.05), transparent 72%) !important;
+}
+.narrative-flow > section:nth-child(7n+3)::after,
+.narrative-flow > section:nth-child(7n+6)::after {
+  background: radial-gradient(ellipse 70% 45% at 50% 50%,
+    oklch(0.86 0.19 128 / 0.035), transparent 72%) !important;
+}
+
+/* Scroll-driven section entrance — cinematic, layered, calm */
+@supports (animation-timeline: view()) {
+  .narrative-flow > section {
+    animation: section-enter 1ms linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 18%;
+  }
+  @keyframes section-enter {
+    from { opacity: 0.55; transform: translateY(18px); }
+    to   { opacity: 1;    transform: translateY(0); }
+  }
+}
+
+/* Visual rhythm — reduce stacked-section visual exhaustion */
+.narrative-flow > section { transition: opacity 600ms ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .narrative-flow > section { animation: none !important; opacity: 1 !important; transform: none !important; }
+}
+
+/* ================================================================
+   Perceived value optimization pass
+   Enterprise restraint, typographic authority, premium hierarchy.
+   ================================================================ */
+
+/* Typographic authority — editorial restraint at scale */
+h1 {
+  font-weight: 600;
+  letter-spacing: -0.028em;
+  line-height: 1.04;
+}
+h2 {
+  font-weight: 600;
+  letter-spacing: -0.024em;
+  line-height: 1.08;
+}
+h3 {
+  font-weight: 500;
+  letter-spacing: -0.018em;
+}
+
+/* Eyebrows / section labels — enterprise calm */
+.eyebrow,
+[class*="uppercase"][class*="tracking-"] {
+  font-weight: 500 !important;
+  letter-spacing: 0.14em !important;
+  font-size: 0.72rem !important;
+  color: oklch(0.82 0.09 220 / 0.85) !important;
+}
+
+/* Body copy — premium reading rhythm */
+p {
+  color: oklch(0.92 0.012 250 / 0.88);
+  line-height: 1.62;
+  max-width: 68ch;
+}
+.text-muted-foreground { line-height: 1.6; }
+
+/* Section breathing — quietly more space, never crowded */
+main.narrative-flow > section {
+  padding-top: clamp(5rem, 9vw, 8rem);
+  padding-bottom: clamp(5rem, 9vw, 8rem);
+}
+
+/* Container discipline — refined max width for editorial calm */
+.container { max-width: min(1180px, 92vw); margin-inline: auto; }
+
+/* Visual hierarchy — restrain decorative emphasis */
+.text-gradient {
+  background: linear-gradient(135deg,
+    oklch(0.98 0.005 250),
+    oklch(0.92 0.04 200) 60%,
+    oklch(0.86 0.12 130));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Cards — quieter borders, more disciplined depth */
+.glass-card {
+  border-color: oklch(1 0 0 / 0.055);
+  box-shadow:
+    0 1px 0 0 oklch(1 0 0 / 0.035) inset,
+    0 22px 56px -38px oklch(0 0 0 / 0.55);
+}
+
+/* CTAs — consultative, never urgent */
+button, a[role="button"], .btn {
+  font-weight: 500;
+  letter-spacing: 0.005em;
+  border-radius: 12px;
+}
+.bg-primary {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+/* Reduce visual noise — soften over-saturated accents site-wide */
+[class*="from-primary"][class*="to-primary"] {
+  filter: saturate(0.92);
+}
+
+/* Quiet decorative ornaments — remove startup sparkle */
+[aria-hidden="true"][class*="animate-pulse"] {
+  animation-duration: 4s !important;
+  opacity: 0.5;
+}
+
+/* Numerals — tabular for operational data clarity */
+[data-stat], .stat, .metric, .kpi {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+/* Mobile honors all of the above without crowding */
+@media (max-width: 767px) {
+  main.narrative-flow > section {
+    padding-top: clamp(4rem, 12vw, 6rem);
+    padding-bottom: clamp(4rem, 12vw, 6rem);
+  }
+  .container { max-width: 100%; padding-inline: 1.1rem; }
+  p { line-height: 1.6; }
+}
+
+/* ================================================================
+   Cognitive load reduction pass
+   Calmer hierarchy, more breath, less decorative noise.
+   ================================================================ */
+
+/* Stronger primary message — supporting text recedes */
+section h1, section h2 { color: oklch(0.97 0.012 250); }
+section h3 { color: oklch(0.94 0.012 250 / 0.95); }
+section p, section li { color: oklch(0.84 0.015 250 / 0.86); }
+
+/* Single dominant CTA per section — secondary CTAs quiet down */
+section button + button,
+section a[role="button"] + a[role="button"],
+section .btn + .btn {
+  opacity: 0.86;
+}
+section button + button:hover,
+section a[role="button"] + a[role="button"]:hover {
+  opacity: 1;
+}
+
+/* Reduce visual repetition — secondary glass cards lighter */
+section .glass-card ~ .glass-card ~ .glass-card ~ .glass-card {
+  background: linear-gradient(180deg, oklch(1 0 0 / 0.025), oklch(1 0 0 / 0.008));
+  border-color: oklch(1 0 0 / 0.045);
+}
+
+/* Override: coordinated card groups must stay visually identical */
+.how-cards .glass-card,
+.how-cards .glass-card ~ .glass-card ~ .glass-card ~ .glass-card {
+  background: var(--glass-card-bg, linear-gradient(180deg, oklch(1 0 0 / 0.045), oklch(1 0 0 / 0.02)));
+  border-color: oklch(1 0 0 / 0.09);
+}
+
+/* FAQ — every card identical border, opacity, radius, glow */
+.faq-cards .faq-card {
+  background: linear-gradient(180deg, oklch(1 0 0 / 0.04), oklch(1 0 0 / 0.018)) !important;
+  border: 1px solid oklch(0.85 0.18 150 / 0.18) !important;
+  border-radius: 1rem !important;
+  box-shadow: 0 1px 0 0 oklch(1 0 0 / 0.04) inset, 0 8px 24px -16px oklch(0 0 0 / 0.6) !important;
+  transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+.faq-cards .faq-card:hover {
+  border-color: oklch(0.85 0.18 150 / 0.32) !important;
+  transform: translateY(-1px);
+  box-shadow: 0 1px 0 0 oklch(1 0 0 / 0.06) inset, 0 14px 30px -18px oklch(0 0 0 / 0.7) !important;
+}
+.faq-cards .faq-card[data-state="open"] {
+  border-color: oklch(0.85 0.18 150 / 0.32) !important;
+}
+
+/* Decorative motion calm — remove ambient float beyond first instance */
+section .animate-float ~ .animate-float { animation: none !important; }
+section .animate-pulse-glow ~ .animate-pulse-glow { animation: none !important; opacity: 0.55; }
+
+/* Breathing rests — insert quiet space at narrative act boundaries */
+.narrative-flow > section:nth-of-type(6),
+.narrative-flow > section:nth-of-type(10),
+.narrative-flow > section:nth-of-type(15),
+.narrative-flow > section:nth-of-type(19),
+.narrative-flow > section:nth-of-type(24),
+.narrative-flow > section:nth-of-type(31) {
+  padding-bottom: clamp(7rem, 12vw, 10rem);
+}
+
+/* Hierarchy: badges/eyebrows lighter weight to recede */
+.badge, [class*="rounded-full"][class*="px-"][class*="text-xs"] {
+  font-weight: 500;
+  opacity: 0.92;
+}
+
+/* Reduce contrast on decorative dividers/lines */
+hr, [aria-hidden="true"][class*="h-px"] {
+  opacity: 0.55;
+}
+
+/* Calmer link underlines (avoid double emphasis with hover) */
+a:not(.btn):not([role="button"]):focus-visible {
+  text-decoration: none;
+}
+
+/* Mobile — even more breath, fewer simultaneous visual layers */
+@media (max-width: 767px) {
+  section .glass-card ~ .glass-card ~ .glass-card {
+    box-shadow: 0 12px 28px -24px oklch(0 0 0 / 0.55);
+  }
+  section [aria-hidden="true"][class*="blur"] { opacity: 0.45 !important; }
+}
+
+/* ================================================================
+   Enterprise trust signal pass
+   Alignment discipline, restrained authority, calm structure.
+   ================================================================ */
+
+/* Section alignment baseline — composed verticals */
+section > .container,
+section > [class*="max-w-"] {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Subtle precision rule — perfectly aligned card edges */
+.glass-card, .glass {
+  border-radius: 14px;
+}
+
+/* Restrained authority — calm focus on primary headlines */
+section h2 + p,
+section h1 + p {
+  margin-top: 0.85rem;
+  color: oklch(0.86 0.015 250 / 0.82);
+}
+
+/* Trust micro-emphasis — gentle cyan rule under section eyebrows */
+section [class*="uppercase"][class*="tracking-"]:first-child {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Honest signals — no shouting, no hyper-saturation */
+.bg-primary\/15, .bg-primary\/20 {
+  background-color: oklch(0.86 0.19 128 / 0.10) !important;
+}
+.border-primary\/30 {
+  border-color: oklch(0.86 0.19 128 / 0.22) !important;
+}
+
+/* Footer perimeter — quiet, composed */
+footer {
+  border-top: 1px solid oklch(1 0 0 / 0.05);
+}
+
+/* ================================================================
+   Brand memory pass — LOQORA signature motifs
+   A recurring quiet "operational pulse" identity across sections.
+   ================================================================ */
+
+/* Signature accent — a thin cyan rule preceding any section eyebrow,
+   creating a recognizable, restrained rhythm from hero to footer. */
+section [class*="uppercase"][class*="tracking-"]:first-child::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 1px;
+  margin-right: 10px;
+  vertical-align: middle;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    oklch(0.82 0.09 220 / 0.6)
+  );
+}
+
+/* Signature dot — applied via .loqora-pulse for memorable live states */
+.loqora-pulse {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.loqora-pulse::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: oklch(0.86 0.19 128);
+  box-shadow:
+    0 0 0 0 oklch(0.86 0.19 128 / 0.55);
+  animation: loqora-pulse 3s ease-in-out infinite;
+}
+@keyframes loqora-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 oklch(0.86 0.19 128 / 0.0);
+    transform: scale(1);
+  }
+  50% {
+    box-shadow: 0 0 0 5px oklch(0.86 0.19 128 / 0.08);
+    transform: scale(1.05);
+  }
+}
+
+/* Footer signature — cinematic closing emphasis */
+footer p:last-child {
+  letter-spacing: 0.01em;
+}
+
+/* Reduced motion safety */
+@media (prefers-reduced-motion: reduce) {
+  .loqora-pulse::before { animation: none !important; }
+}
+
+/* ================================================================
+   Founder-level taste pass
+   Quiet, restrained, architected. Subtraction over addition.
+   ================================================================ */
+
+/* Soften every gradient surface — premium restraint */
+[class*="bg-gradient"] { filter: saturate(0.88); }
+
+/* Quiet decorative glow blobs site-wide */
+[aria-hidden="true"][class*="blur"] {
+  opacity: 0.55;
+}
+
+/* Hairline borders — calmer separation */
+[class*="border-white/10"] { border-color: oklch(1 0 0 / 0.06) !important; }
+[class*="border-white/15"] { border-color: oklch(1 0 0 / 0.075) !important; }
+[class*="border-white/20"] { border-color: oklch(1 0 0 / 0.09) !important; }
+
+/* Headings — editorial weight discipline */
+h1 { font-weight: 550; }
+h2 { font-weight: 550; }
+h3 { font-weight: 500; }
+
+/* Reduce competing emphasis — primary color used sparingly */
+.text-primary { color: oklch(0.86 0.16 130 / 0.92); }
+
+/* Calmer motion baseline — rarer, slower, more valuable */
+.animate-pulse {
+  animation-duration: 3.4s !important;
+}
+.animate-float, [class*="animate-float"] { animation-duration: 10s !important; }
+
+/* Compositional rhythm — section paddings biased toward breath */
+main.narrative-flow > section {
+  padding-top: clamp(5.5rem, 10vw, 9rem);
+  padding-bottom: clamp(5.5rem, 10vw, 9rem);
+}
+/* Hero sits directly under the fixed navbar — minimal breathing room */
+main.narrative-flow > section:first-child {
+  padding-top: 4.25rem !important;
+}
+@media (max-width: 767px) {
+  main.narrative-flow > section:first-child {
+    padding-top: 3.75rem !important;
+  }
+}
+main.narrative-flow > section:first-child::before {
+  display: none !important;
+}
+
+main.narrative-flow > section:first-child [data-hero-content] {
+  margin-top: 0 !important;
+}
+
+/* Quiet cards — shadows recede, surfaces breathe */
+.glass-card {
+  box-shadow:
+    0 1px 0 0 oklch(1 0 0 / 0.03) inset,
+    0 18px 48px -40px oklch(0 0 0 / 0.5);
+}
+
+/* Buttons — confident, not performative */
+button, a[role="button"], .btn {
+  font-weight: 500;
+  letter-spacing: 0.003em;
+}
+
+/* Eyebrow rule — subtler than before */
+section [class*="uppercase"][class*="tracking-"]:first-child::before {
+  width: 14px;
+  background: linear-gradient(90deg, transparent, oklch(0.82 0.09 220 / 0.45));
+}
+
+/* Selection — quieter */
+::selection {
+  background: oklch(0.86 0.19 128 / 0.16);
+}
+
+/* Disable purely decorative repeated pulses beyond one per section */
+section .animate-pulse ~ .animate-pulse,
+section .animate-pulse-glow ~ .animate-pulse-glow {
+  animation: none !important;
+  opacity: 0.45;
+}
+
+/* Mobile — extra restraint, never crowded */
+@media (max-width: 767px) {
+  [aria-hidden="true"][class*="blur"] { opacity: 0.4; }
+  [class*="bg-gradient"] { filter: saturate(0.82); }
+}
+
+/* ================================================================
+   Timelessness pass
+   Strip trend signals. Lean into durable enterprise design.
+   ================================================================ */
+
+/* Typography — timeless serif-free system stack, no trendy display fonts */
+:root {
+  --font-sans: "Inter", "SF Pro Text", "Söhne", -apple-system,
+               BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+body {
+  font-feature-settings: "ss01", "cv11", "kern";
+  letter-spacing: -0.002em;
+}
+
+/* Headings — durable, editorial, not fashion */
+h1, h2, h3, h4 {
+  font-feature-settings: "kern", "ss01";
+  font-weight: 550;
+}
+
+/* Retire gradient text — timeless solid foreground */
+.text-gradient {
+  background: none !important;
+  -webkit-text-fill-color: oklch(0.97 0.012 250) !important;
+  color: oklch(0.97 0.012 250) !important;
+}
+
+/* Quiet the primary accent — durable, less neon */
+:root { --primary: oklch(0.84 0.13 132); }
+.text-primary { color: oklch(0.84 0.13 132 / 0.88); }
+.bg-primary  { background-color: oklch(0.84 0.13 132); }
+.border-primary, [class*="border-primary"] { border-color: oklch(0.84 0.13 132 / 0.32); }
+
+/* Soften remaining glow halos — restrained, never neon */
+.glow-primary,
+[class*="shadow-[0_"][class*="primary"] {
+  box-shadow:
+    0 12px 36px -26px oklch(0.84 0.13 132 / 0.18),
+    0 0 0 1px oklch(0.84 0.13 132 / 0.05) inset !important;
+}
+
+/* Remove trend-fashion ambient drift */
+body::before { animation: none !important; opacity: 0.45 !important; }
+
+/* Retire decorative pulses globally — keep only data-live signals */
+.animate-pulse:not([data-live="true"]):not(.live-dot) {
+  animation: none !important;
+}
+
+/* Cards — timeless geometry, not soft startup blobs */
+.glass-card, .glass {
+  border-radius: 12px;
+}
+section .rounded-3xl { border-radius: 16px !important; }
+section .rounded-2xl { border-radius: 12px !important; }
+
+/* Buttons — durable squared-soft, not pill-trendy */
+button, a[role="button"], .btn { border-radius: 10px; }
+
+/* Reduce ambient cyan section alternation — durability over decoration */
+main > section:nth-child(even)::after {
+  opacity: 0.25 !important;
+}
+.narrative-flow > section:nth-child(7n+1)::after,
+.narrative-flow > section:nth-child(7n+3)::after,
+.narrative-flow > section:nth-child(7n+4)::after,
+.narrative-flow > section:nth-child(7n+6)::after {
+  opacity: 0.2 !important;
+}
+
+/* Calmer signature motif rule — quiet, not branded */
+section [class*="uppercase"][class*="tracking-"]:first-child::before {
+  width: 12px;
+  opacity: 0.7;
+}
+
+/* Mobile honors durability */
+@media (max-width: 767px) {
+  body::before { opacity: 0.3 !important; }
+  main > section:nth-child(even)::after { opacity: 0.18 !important; }
+}
+
+/* ================================================================
+   Silent confidence pass
+   Quiet authority. No persuasion. Just composure.
+   ================================================================ */
+
+/* Body — calmer baseline, less contrast */
+body { color: oklch(0.93 0.012 250); }
+.text-muted-foreground { color: oklch(0.74 0.014 250 / 0.82); }
+
+/* Headlines — confident, not large */
+h1 { font-size: clamp(2.1rem, 4.4vw, 3rem); letter-spacing: -0.022em; }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.15rem); letter-spacing: -0.018em; }
+h3 { font-size: clamp(1.1rem, 1.8vw, 1.35rem); letter-spacing: -0.012em; }
+
+/* Composed compositions — section content max-width tighter */
+section .max-w-7xl { max-width: min(1160px, 92vw); }
+
+/* Quiet every remaining ambient animation */
+.animate-float, [class*="animate-float"],
+.animate-pulse-glow, .animate-spin-slow {
+  animation: none !important;
+}
+
+/* Live states preserved but slowed */
+.live-dot, [data-live="true"], .loqora-pulse::before {
+  animation-duration: 4s !important;
+}
+
+/* Card hover — composed, no lift */
+@media (hover: hover) and (pointer: fine) {
+  .glass-card:hover {
+    transform: none !important;
+    border-color: oklch(1 0 0 / 0.10);
+    background: linear-gradient(180deg, oklch(1 0 0 / 0.045), oklch(1 0 0 / 0.014));
+    box-shadow:
+      0 1px 0 0 oklch(1 0 0 / 0.04) inset,
+      0 18px 44px -36px oklch(0 0 0 / 0.55);
+  }
+  button:hover, a[role="button"]:hover, .btn:hover {
+    transform: none !important;
+  }
+}
+
+/* Buttons — composed, no shadow halo */
+button, a[role="button"], .btn {
+  box-shadow: none;
+}
+
+/* Primary CTA — solid presence, no glow */
+.bg-primary {
+  box-shadow: 0 1px 0 0 oklch(1 0 0 / 0.08) inset !important;
+}
+.bg-primary:hover {
+  background-color: oklch(0.82 0.13 132) !important;
+  box-shadow: 0 1px 0 0 oklch(1 0 0 / 0.08) inset !important;
+}
+
+/* Quieter section eyebrow rule — almost imperceptible */
+section [class*="uppercase"][class*="tracking-"]:first-child::before {
+  opacity: 0.5;
+}
+
+/* Hairlines — composed perimeter */
+hr, [aria-hidden="true"][class*="h-px"] { opacity: 0.4; }
+
+/* Selection — composed */
+::selection { background: oklch(0.84 0.13 132 / 0.14); }
+
+/* Mobile — same composure, tighter */
+@media (max-width: 767px) {
+  h1 { font-size: clamp(1.9rem, 7.6vw, 2.5rem); }
+  h2 { font-size: clamp(1.5rem, 6vw, 1.95rem); }
+  body { line-height: 1.6; }
+}
+
+/* Destination card subtle reveal on scroll-in (NotAnotherTool right card) */
+.destination-card.is-destination-active {
+  border-color: oklch(from var(--primary) l c h / 0.42);
+  box-shadow:
+    0 0 0 1px oklch(from var(--primary) l c h / 0.18),
+    0 30px 80px -40px oklch(from var(--primary) l c h / 0.35),
+    0 0 60px -10px oklch(from var(--primary) l c h / 0.22);
+}
+
+/* Hero layout bug fix — no vertical centering, no viewport-height spacer */
+main.narrative-flow > section[data-hero-section] {
+  display: block !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  min-height: auto !important;
+  height: auto !important;
+  margin-top: 0 !important;
+  padding-top: 6.5rem !important;
+}
+
+main.narrative-flow > section[data-hero-section] [data-hero-content] {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+  transform: none !important;
+}
+
+@media (max-width: 767px) {
+  main.narrative-flow > section[data-hero-section] {
+    padding-top: 5.5rem !important;
+  }
+}

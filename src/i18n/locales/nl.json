@@ -1,0 +1,3218 @@
+{
+  "nav": {
+    "clinics": "Klinieken",
+    "hospitality": "Restaurants",
+    "realEstate": "Vastgoed",
+    "how": "Hoe het werkt",
+    "pricing": "Privé Operationele Review",
+    "faq": "FAQ",
+    "seeLiveDemo": "Bekijk het systeem",
+    "bookStrategy": "Privé Operationele Review",
+    "contactUs": "Vraag een Privé Operationele Review aan"
+  },
+  "midCta": {
+    "eyebrow": "Operationele review",
+    "title": "Als dit al weerspiegelt hoe u werkt, laten we praten.",
+    "description": "Een kort, consultatief gesprek over uw huidige coördinatie — waar structuur natuurlijk zou verbeteren. Geen pitch, geen druk.",
+    "button": "Vraag een Privé Operationele Review aan"
+  },
+  "hero": {
+    "label": "De coördinatielaag",
+    "headline": "Operationele helderheid voor klinieken, restaurants en vastgoed.",
+    "subtitle": "LOQORA® verbindt communicatie, planning en klantflow in één gecoördineerde laag — zodat je team de dag stuurt, niet de inbox.",
+    "benefits": [
+      "Gesynchroniseerde communicatie",
+      "Gecoördineerde planning",
+      "Operationele continuïteit",
+      "Workflow-zichtbaarheid",
+      "Rustige dagelijkse operaties"
+    ],
+    "ctaPrimary": "Vraag een Privé Operationele Review aan",
+    "ctaSecondary": "Bekijk hoe het werkt",
+    "trusted": "Mensen, systemen en dagelijkse operaties verbinden.",
+    "panel": {
+      "title": "Vandaag · Operations",
+      "live": "Live",
+      "appointments": "Afspraken",
+      "confirmed": "bevestigd",
+      "pending": "in afwachting",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "channel": "WhatsApp bevestigd",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "channel": "Herinnering verzonden · wacht op antwoord",
+          "status": "pending"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "channel": "Automatisch herpland",
+          "status": "reschedule"
+        },
+        {
+          "time": "16:30",
+          "name": "Marco Rossi",
+          "channel": "WhatsApp bevestigd · CRM gesynchroniseerd",
+          "status": "confirmed"
+        }
+      ],
+      "sync": "CRM gesynchroniseerd",
+      "channels": "WhatsApp · Agenda · CRM"
+    },
+    "industries": "Voor klinieken · makelaars · hospitality",
+    "intro": "Gemaakt voor",
+    "pillars": {
+      "clinics": {
+        "title": "Klinieken",
+        "desc": "Afspraken, herinneringen en patiëntcommunicatie, gesynchroniseerd."
+      },
+      "restaurants": {
+        "title": "Restaurants",
+        "desc": "Reserveringen, bevestigingen en gastenflow zonder ruis."
+      },
+      "realEstate": {
+        "title": "Vastgoed",
+        "desc": "Leads, bezichtigingen en follow-ups gecoördineerd op elk kanaal."
+      }
+    },
+    "exploreCta": "Ontdek",
+    "impact": "Minder handmatige coördinatie. Minder gemiste afspraken. Meer tijd voor klanten."
+  },
+  "flows": {
+    "eyebrow": "Branches",
+    "title": "Op maat gemaakt voor afspraakgedreven bedrijven",
+    "subtitle": "Elke LOQORA®-workflow is aangepast aan de operationele realiteit van uw branche.",
+    "cards": {
+      "clinics": {
+        "title": "Klinieken en Gezondheidszorg",
+        "tags": [
+          "Bevestigingen",
+          "Herinneringen",
+          "Herplanning",
+          "Minder no-shows",
+          "Receptieworkflows",
+          "Patiëntcommunicatie"
+        ],
+        "desc": "Verminder gemiste afspraken en verbeter patiëntcoördinatie zonder extra administratieve druk."
+      },
+      "hospitality": {
+        "title": "Horeca en Gastenbeheer",
+        "tags": [
+          "Reserveringscoördinatie",
+          "Gastencommunicatie",
+          "Boekingsbevestigingen",
+          "Agenda-organisatie",
+          "Gastenervaring",
+          "Operationele efficiëntie"
+        ],
+        "desc": "Houd reserveringen, gastencommunicatie en operationele coördinatie soepel draaiend."
+      },
+      "realEstate": {
+        "title": "Vastgoed en Bezichtigingen",
+        "tags": [
+          "Bezichtigingsplanning",
+          "Lead-follow-up",
+          "Koperbevestigingen",
+          "Automatische herinneringen",
+          "Bezichtigingscoördinatie",
+          "Minder handmatig werk"
+        ],
+        "desc": "Automatiseer coördinatie van bezichtigingen en verminder gemiste kansen door handmatige follow-up."
+      }
+    }
+  },
+  "system": {
+    "title": "Één gecoördineerde klantreis.",
+    "subtitle": "Geen losgekoppelde tools.",
+    "footer": "Van eerste contact tot langetermijnrelaties — verbonden, geautomatiseerd en meetbaar.",
+    "steps": {
+      "Discovery": "Ontdekking",
+      "Contact": "Contact",
+      "Confirmation": "Bevestiging",
+      "Visit": "Bezoek",
+      "Followup": "Follow-up",
+      "Retention": "Retentie"
+    }
+  },
+  "problem": {
+    "eyebrow": "Het verborgen probleem",
+    "title": "Het Verborgen Operationele Probleem",
+    "p1": "De meeste bedrijven verliezen geen kansen door kwaliteit of prijs. Ze verliezen ze door communicatiekloven, planningsfrictie, vertraagde reacties en gefragmenteerde workflows.",
+    "p2": "Deze onzichtbare frictiepunten slijten inkomsten, beschadigen klantvertrouwen en drainen teamenergie — voordat iemand beseft wat er misging.",
+    "p3": "LOQORA® elimineert die operationele gaten door communicatie, planning, automatisering en klant-follow-up te verbinden in één intelligent systeem.",
+    "trust": "Een professionele uitstraling creëert vertrouwen bij je klanten.",
+    "items": [
+      {
+        "title": "Gemiste afspraken en no-shows",
+        "desc": "Elke gemiste afspraak betekent verloren tijd, gederfde inkomsten en operationele inefficiëntie."
+      },
+      {
+        "title": "Handmatige bevestigingen en repetitieve communicatie",
+        "desc": "Je team verspilt waardevolle uren met het herhalen van dezelfde bevestigingen, herinneringen en follow-up berichten in plaats van zich te richten op klanten en groei."
+      },
+      {
+        "title": "Gekwalificeerde leads die interesse verliezen",
+        "desc": "Potentiële klanten verdwijnen vaak omdat reacties, follow-up of planning niet snel genoeg gebeurden."
+      },
+      {
+        "title": "Ongeorganiseerde agenda's en last-minute wijzigingen",
+        "desc": "Dubbele boekingen, annuleringen en gefragmenteerde agenda's creëren onnodige stress en verminderen de operationele controle."
+      },
+      {
+        "title": "Vertraagde reactiekansen",
+        "desc": "Bedrijven verliezen waardevolle kansen simpelweg omdat een ander bedrijf sneller en consistenter reageerde."
+      },
+      {
+        "title": "Communicatie en data verspreid over platforms",
+        "desc": "Webformulieren, WhatsApp, e-mail, sociale media en boekingsplatforms werken vaak apart, wat verwarring en losgekoppeld klantbeheer veroorzaakt."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Operationele flow",
+    "title": "Hoe LOQORA® werkt",
+    "subtitle": "Van binnenkomende aanvragen tot bevestigde afspraken, automatische follow-ups en operationele helderheid.",
+    "step": "STAP",
+    "steps": [
+      {
+        "title": "Binnenkomende aanvraag",
+        "desc": "Aanvragen via website, WhatsApp, Instagram, e-mail of telefoon komen het systeem binnen."
+      },
+      {
+        "title": "Slimme kwalificatie",
+        "desc": "LOQORA® organiseert, prioriteert en routeert elke aanvraag automatisch."
+      },
+      {
+        "title": "Klantcommunicatie",
+        "desc": "Automatische bevestigingen, herinneringen en follow-ups zonder handmatig werk."
+      },
+      {
+        "title": "Agenda & team synchronisatie",
+        "desc": "Afspraken, planningen en interne coördinatie blijven gesynchroniseerd."
+      },
+      {
+        "title": "Operationeel inzicht",
+        "desc": "Uw bedrijf draait met minder knelpunten, minder no-shows en een betere klantervaring."
+      }
+    ],
+    "kpis": [
+      {
+        "value": "−68%",
+        "label": "Handmatige coördinatie"
+      },
+      {
+        "value": "3,4×",
+        "label": "Snellere reactietijden"
+      },
+      {
+        "value": "+27%",
+        "label": "Meer bevestigde afspraken"
+      }
+    ]
+  },
+  "demo": {
+    "eyebrow": "Live Demo VisitFlow",
+    "title": "Ontworpen voor agents. Geliefd vanaf dag één.",
+    "subtitle": "WhatsApp, oproepen, kaarten en CRM in één tik. Gebouwd zodat elke agent — junior of senior — het in minuten beheerst.",
+    "tabs": {
+      "today": "Bezoeken vandaag",
+      "upcoming": "Aankomend",
+      "confirmed": "Bevestigd",
+      "pending": "In behandeling",
+      "reschedule": "Herplannen",
+      "collaboration": "Samenwerking"
+    },
+    "status": {
+      "confirmed": "Bevestigd",
+      "pending": "In behandeling",
+      "reschedule": "Herplannen",
+      "collaboration": "Samenwerking"
+    },
+    "empty": "Geen bezoeken in deze weergave.",
+    "connected": "Verbonden:"
+  },
+  "workflow": {
+    "eyebrow": "Live workflow",
+    "title": "Zie LOQORA® in actie",
+    "subtitle": "Echte operationele workflows ontworpen om gemiste afspraken te verminderen, communicatie te automatiseren en coördinatie te vereenvoudigen.",
+    "states": {
+      "pending": "Afspraak",
+      "reminder": "Herinnering",
+      "waiting": "In afwachting",
+      "confirmed": "Bevestigd"
+    },
+    "dashboard": {
+      "today": "Vandaag · Operaties",
+      "title": "Afspraken",
+      "confirmed": "Bevestigd",
+      "pending": "In behandeling",
+      "activity": "Activiteit",
+      "synced": "Gesynchroniseerd",
+      "row1desc": "09:30 · Controle · WhatsApp bevestigd",
+      "row2desc": "11:00 · Consult · wacht op antwoord",
+      "row3desc": "13:15 · Automatisch herpland",
+      "row4desc": "16:30 · CRM gesynchroniseerd",
+      "live": "Live"
+    },
+    "activity": {
+      "confirmation": "Bevestiging verstuurd",
+      "reminder": "Herinnering verstuurd",
+      "calendar": "Agenda bijgewerkt",
+      "crm": "CRM gesynchroniseerd"
+    },
+    "phone": {
+      "label": "Klantervaring · WhatsApp"
+    },
+    "micro": {
+      "confirmation": "Bevestiging verstuurd",
+      "reminder": "Automatische herinnering",
+      "sync": "Agenda gesynchroniseerd",
+      "crm": "CRM bijgewerkt",
+      "confirmed": "Afspraak bevestigd"
+    },
+    "badge": {
+      "live": "Live",
+      "confirmed": "Bevestigd",
+      "updating": "Bijwerken",
+      "reminderSent": "Herinnering verstuurd",
+      "pending": "In behandeling",
+      "new": "Nieuw"
+    },
+    "feed": {
+      "reminder": "Herinnering verstuurd naar Marta García",
+      "confirmed": "Marta García heeft bevestigd",
+      "updated": "Afspraakstatus bijgewerkt"
+    },
+    "chat": {
+      "today": "VANDAAG",
+      "encryption": "🔒 Berichten zijn end-to-end versleuteld.",
+      "online": "online",
+      "botName": "Clínica Barcelona",
+      "greetingPre": "Hallo Marta 👋 We herinneren je aan je afspraak vandaag om ",
+      "greetingPost": ".",
+      "replyHelp": "Antwoord hieronder om te bevestigen of te verplaatsen.",
+      "confirm": "Bevestigen",
+      "reschedule": "Verplaatsen",
+      "cancel": "Annuleren",
+      "userReply": "Bevestigen ✅",
+      "confirmedTitle": "Afspraak bevestigd",
+      "confirmedDesc": "We zien je vandaag om 09:30.",
+      "placeholder": "Bericht"
+    }
+  },
+  "stack": {
+    "eyebrow": "Automatiseringsstack",
+    "title": "Intelligente systemen. Gebouwd voor moderne bedrijven.",
+    "subtitle": "LOQORA® ontwikkelt toekomstgerichte automatiseringssystemen gebouwd op moderne technologieën en toonaangevende digitale platforms — voortdurend in evolutie met de manier waarop bedrijven communiceren, organiseren en groeien.",
+    "items": {
+      "Database": "Database",
+      "Automation": "Automatisering",
+      "CRM": "CRM",
+      "Schedule": "Agenda",
+      "Messaging": "Berichten",
+      "AI": "AI"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Operationele niveaus",
+    "title": "Operationele systemen op maat van uw bedrijf",
+    "subtitle": "Elke LOQORA®-implementatie wordt aangepast aan de operationele realiteit van uw bedrijf.",
+    "mostChosen": "Meest gekozen",
+    "tiers": [
+      {
+        "name": "Essentiële Operatie",
+        "audienceLabel": "Ontworpen voor",
+        "audience": "Kleine teams en groeiende bedrijven",
+        "summary": "Breng rust en structuur in afspraken en klantcommunicatie.",
+        "focus": [
+          "Afsprakenautomatisering",
+          "Automatische bevestigingen en herinneringen",
+          "Operationele organisatie",
+          "Minder handmatige coördinatie"
+        ],
+        "cta": "Bespreek dit niveau"
+      },
+      {
+        "name": "Gecoördineerde Groei",
+        "audienceLabel": "Ontworpen voor",
+        "audience": "Bedrijven met grotere operationele stromen",
+        "summary": "Coördineer kanalen, teams en workflows in één operationele laag.",
+        "focus": [
+          "Multichannel-communicatie",
+          "CRM-synchronisatie",
+          "Interne teamcoördinatie",
+          "Inzicht in workflows",
+          "Gestructureerde teamorganisatie"
+        ],
+        "cta": "Bespreek dit niveau"
+      },
+      {
+        "name": "Volledige Operationele Laag",
+        "audienceLabel": "Ontworpen voor",
+        "audience": "High-end klinieken, bureaus en moderne dienstverleners",
+        "summary": "Een volledig verbonden operationeel ecosysteem, op maat van uw bedrijf.",
+        "focus": [
+          "Volledig verbonden operationeel ecosysteem",
+          "Geavanceerde workflowautomatisering",
+          "Analytics en operationeel inzicht",
+          "Schaalbare operationele infrastructuur",
+          "Continue operationele optimalisatie"
+        ],
+        "cta": "Praat met het team"
+      }
+    ],
+    "comparison": {
+      "label": "Operationele resultaten",
+      "items": [
+        "Snellere reactietijden",
+        "Minder no-shows",
+        "Minder coördinatielast",
+        "Betere klantervaring",
+        "Operationeel inzicht",
+        "Schaalbare workflows"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Consultatieve onboarding",
+      "title": "Vraag een Privé Operationele Review aan",
+      "subtitle": "We analyseren uw huidige operationele flow en identificeren waar LOQORA® de grootste impact maakt.",
+      "button": "Vraag een Privé Operationele Review aan",
+      "note": "Maatwerkimplementatie · Geen lange contractduur"
+    }
+  },
+  "ecosystemTransition": {
+    "title": "Één operationele flow. Meerdere verbonden systemen.",
+    "subtitle": "LOQORA® synchroniseert communicatie, planning en operationele coördinatie via de tools die uw bedrijf al gebruikt."
+  },
+  "roi": {
+    "eyebrow": "Operationele resultaten",
+    "title": "Operationele efficiëntie die teams echt voelen",
+    "subtitle": "LOQORA® is ontworpen om handmatige coördinatie te verminderen, communicatieworkflows te verbeteren en operationele tijd terug te winnen in afspraakgedreven bedrijven.",
+    "blocks": [
+      {
+        "title": "Win operationele uren terug",
+        "desc": "Verminder repetitieve handmatige coördinatie rond bevestigingen, herinneringen en planningsupdates.",
+        "impact": "Minder tijd aan repetitieve coördinatie."
+      },
+      {
+        "title": "Verminder gemiste afspraken",
+        "desc": "Geautomatiseerde herinneringen en bevestigingen helpen bedrijven de betrouwbaarheid van afspraken en planningsconsistentie te verbeteren.",
+        "impact": "Minder no-shows en soepelere planning."
+      },
+      {
+        "title": "Verbeter de klantervaring",
+        "desc": "Klanten ontvangen automatisch tijdige communicatie, bevestigingen en updates.",
+        "impact": "Meer professionele en consistente communicatie."
+      },
+      {
+        "title": "Verminder operationele stress",
+        "desc": "LOQORA® helpt teams afspraken, communicatie en planningsworkflows te beheren met meer inzicht en minder wrijving.",
+        "impact": "Meer duidelijkheid in dagelijkse operaties."
+      }
+    ],
+    "compare": {
+      "title": "Voor en na LOQORA®",
+      "subtitle": "Een helderder beeld van hoe operationele workflows evolueren.",
+      "withoutLabel": "Zonder LOQORA®",
+      "withLabel": "Met LOQORA®",
+      "without": [
+        "Handmatige herinneringen",
+        "Gemiste bevestigingen",
+        "Planningsverwarring",
+        "Inconsistente follow-up",
+        "Gefragmenteerde communicatie"
+      ],
+      "with": [
+        "Geautomatiseerde coördinatie",
+        "Gesynchroniseerde planning",
+        "Gecentraliseerd inzicht",
+        "Soepelere communicatie",
+        "Operationele helderheid"
+      ],
+      "footer": "Ontworpen rond echte zakelijke workflows — geen abstracte softwarebeloftes."
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Vertrouwd door toonaangevende agencies",
+    "title": "De keuze van agencies die geen tijd te verliezen hebben.",
+    "subtitle": "Van boutique brokers tot multi-office groepen — Visit Flow is de stille edge achter hun beste maanden.",
+    "items": [
+      {
+        "name": "Laura Fernández",
+        "role": "Oprichter · Casa Premium Barcelona",
+        "quote": "We hebben no-shows in de eerste maand met meer dan de helft verminderd. Onze agents komen eindelijk voorbereid, op tijd en met de juiste klant op bezoek."
+      },
+      {
+        "name": "Marco Bianchi",
+        "role": "Senior Agent · Milano Living",
+        "quote": "Het voelt alsof je een stille assistent hebt achter elke agent. Mijn pipeline is eindelijk onder controle en ik sluit meer bezoeken dan ooit."
+      },
+      {
+        "name": "Sophie Laurent",
+        "role": "Directeur · Paris Real Estate Group",
+        "quote": "Visit Flow is het eerste systeem dat echt begrijpt hoe een agency werkt. We zijn gestopt met verkoperswaarderingen verliezen door trage follow-ups."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Boek je privédemo",
+    "title": "Zie precies hoe Visit Flow bij jouw agency past.",
+    "subtitle": "Een sessie geleid door de oprichters, afgestemd op je portfolio, je portalen en de manier waarop je agents al werken — geen generieke pitch.",
+    "bullets": [
+      "Privésessie van 30 minuten met ons team",
+      "Een live walkthrough afgestemd op je agency",
+      "Persoonlijke ROI-projectie voor je bezoekvolume",
+      "Geen slides, geen druk — alleen helderheid"
+    ],
+    "integration": "Calendly + Airtable + Make-integratie klaar — je formulierinzending start de volledige follow-up workflow.",
+    "successTitle": "Je bent in goede handen.",
+    "successBody": "Ons team neemt persoonlijk contact op via WhatsApp en e-mail binnen 24 uur om je privédemo te plannen.",
+    "fields": {
+      "name": "Naam",
+      "namePh": "Je volledige naam",
+      "agency": "Agency",
+      "agencyPh": "Je agency",
+      "email": "E-mail",
+      "emailPh": "jij@agency.com",
+      "phone": "Telefoon",
+      "phonePh": "+31 ...",
+      "volume": "Maandelijks bezoekvolume",
+      "volumePh": "Selecteer volume"
+    },
+    "volumes": {
+      "lt50": "Onder 50 / maand",
+      "50_200": "50 – 200 / maand",
+      "200_500": "200 – 500 / maand",
+      "gt500": "500+ / maand"
+    },
+    "submit": "Demo boeken",
+    "sending": "Verzenden...",
+    "talkSales": "Praat met Sales",
+    "consent": "Door te verzenden ga je akkoord met contact via e-mail, WhatsApp of telefoon.",
+    "toastSuccess": "Bedankt — ons team neemt binnen 24 uur contact op.",
+    "toastError": "Controleer het formulier"
+  },
+  "finalCta": {
+    "eyebrow": "Aan de slag",
+    "title": "Verminder operationele chaos en verbeter klantcoördinatie.",
+    "subtitle": "LOQORA® helpt moderne bedrijven bevestigingen, herinneringen, planning en communicatieworkflows te automatiseren — zonder operationele complexiteit toe te voegen.",
+    "ctaPrimary": "Vraag een Privé Operationele Review aan",
+    "ctaSecondary": "Bekijk hoe het werkt",
+    "benefits": [
+      "Minder gemiste afspraken",
+      "Snellere klantcommunicatie",
+      "Minder handmatige coördinatie",
+      "Beter operationeel inzicht",
+      "Verbeterde klantervaring"
+    ],
+    "audienceTitle": "Gebouwd voor afspraakgedreven bedrijven",
+    "audiences": [
+      "Klinieken",
+      "Zorg",
+      "Vastgoed",
+      "Horeca",
+      "Servicebedrijven"
+    ]
+  },
+  "faq": {
+    "eyebrow": "Veelgestelde vragen",
+    "title": "Vragen die bedrijven meestal stellen",
+    "subtitle": "LOQORA® is ontworpen om operationele coördinatie te vereenvoudigen — niet om complexiteit toe te voegen.",
+    "items": [
+      {
+        "q": "Hoe moeilijk is LOQORA® om te implementeren?",
+        "a": "LOQORA® is ontworpen om naadloos aan te sluiten bij bestaande operaties. We vragen bedrijven niet om hun manier van werken opnieuw op te bouwen. In plaats daarvan creëert LOQORA® operationele bruggen tussen communicatie, planning en dagelijkse workflows, zodat teams beter gecoördineerd kunnen werken met minder wrijving en meer duidelijkheid."
+      },
+      {
+        "q": "Vervangt LOQORA® onze huidige tools?",
+        "a": "Meestal niet. LOQORA® verbindt de tools die bedrijven al gebruiken en helpt ze effectiever samen te werken. Het doel is betere coördinatie, niet het vervangen van systemen die al werken."
+      },
+      {
+        "q": "Kunnen klanten communiceren via hun favoriete kanaal?",
+        "a": "Ja. LOQORA® helpt bedrijven om communicatie te coördineren via kanalen zoals WhatsApp, SMS en e-mail, terwijl de operationele zichtbaarheid op één plek behouden blijft."
+      },
+      {
+        "q": "Voor welke bedrijven is LOQORA® ontworpen?",
+        "a": "LOQORA® is ontworpen voor bedrijven waar afspraken, communicatie en follow-up direct van invloed zijn op de klantervaring en de operationele prestaties. Dit omvat klinieken, restaurants, makelaarskantoren en andere servicegerichte bedrijven."
+      },
+      {
+        "q": "Zal dit de handmatige coördinatie voor mijn team verminderen?",
+        "a": "Dat is precies het doel. LOQORA® vermindert repetitief coördinatiewerk, zodat teams minder tijd besteden aan het achtervolgen van bevestigingen en meer tijd kunnen besteden aan klanten en dagelijkse operaties."
+      },
+      {
+        "q": "Hoe snel kunnen workflows operationeel worden?",
+        "a": "Elk bedrijf is anders, maar operationele verbeteringen zijn vaak snel zichtbaar zodra communicatie-, planning- en follow-up-workflows op een gecoördineerde manier gaan samenwerken."
+      },
+      {
+        "q": "Welke resultaten merken bedrijven meestal als eerste op?",
+        "a": "De meeste bedrijven merken eerst snellere responstijden, minder gemiste afspraken, minder handmatige coördinatie en een consistenter klantervaring. Naarmate communicatie en planning beter gecoördineerd raken, krijgen teams meer operationele duidelijkheid en controle."
+      },
+      {
+        "q": "Waarom niet gewoon nog een werknemer aannemen?",
+        "a": "Het aannemen van meer mensen vergroot vaak de coördinatiecomplexiteit. LOQORA® helpt bestaande teams efficiënter te opereren voordat extra personeel nodig wordt."
+      }
+    ],
+    "trust": {
+      "title": "Ontworpen voor echte operationele uitdagingen",
+      "desc": "LOQORA® is ontworpen rond echte operationele uitdagingen waarmee moderne bedrijven worden geconfronteerd — wrijving verminderen, communicatie verbeteren en teams helpen met meer duidelijkheid te werken."
+    }
+  },
+  "footer": {
+    "statement": "De operationele coördinatielaag voor moderne dienstverleners.",
+    "rights": "Alle rechten voorbehouden.",
+    "tagline": "Operationele coördinatie die op de achtergrond verbetert hoe moderne ondernemingen werken.",
+    "getStarted": "Aan de slag",
+    "whatsapp": "Chat via WhatsApp",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Voorwaarden",
+    "col": {
+      "industriesTitle": "Sectoren",
+      "platformTitle": "Platform",
+      "companyTitle": "Bedrijf"
+    }
+  },
+  "industrySwitch": {
+    "eyebrow": "Gebouwd voor jouw sector",
+    "title": "Eén platform. Aangepast aan hoe jouw bedrijf echt werkt.",
+    "subtitle": "Wissel tussen sectoren om te zien hoe LOQORA® dashboards, communicatie en planning aanpast aan reële operationele workflows.",
+    "tabs": {
+      "clinics": "Klinieken",
+      "hospitality": "Horeca",
+      "realEstate": "Vastgoed"
+    },
+    "live": "Live",
+    "synced": "Gesynchroniseerd",
+    "viaWhatsapp": "Geautomatiseerd · WhatsApp",
+    "delivered": "Afgeleverd",
+    "routed": "Doorgestuurd naar receptie",
+    "status": {
+      "confirmed": "Bevestigd",
+      "pending": "In afwachting",
+      "reschedule": "Verplaatst"
+    },
+    "clinics": {
+      "dashboardEyebrow": "Vandaag · Patiëntenoperatie",
+      "dashboardTitle": "Patiëntafspraken",
+      "phoneLabel": "Patiënt · Anna Müller",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "detail": "Controle · bevestigd via WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "10:15",
+          "name": "Pedro García",
+          "detail": "Follow-up · herinnering verzonden",
+          "status": "pending"
+        },
+        {
+          "time": "11:45",
+          "name": "Sophie Laurent",
+          "detail": "Verplaatst naar 16:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "14:00",
+          "name": "Marco Rossi",
+          "detail": "Consult · CRM gesynchroniseerd",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hallo Anna, dit is je herinnering voor je afspraak morgen om 09:30. Antwoord 1 om te bevestigen of 2 om te verzetten."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Bevestigd. Tot morgen om 09:30. Dank je."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−42%",
+          "label": "No-shows",
+          "sub": "laatste 30 dagen"
+        },
+        {
+          "value": "6.2u",
+          "label": "Teruggewonnen",
+          "sub": "per week"
+        },
+        {
+          "value": "98%",
+          "label": "Bevestigd",
+          "sub": "auto. herinneringen"
+        }
+      ]
+    },
+    "hospitality": {
+      "dashboardEyebrow": "Vandaag · Gastenoperatie",
+      "dashboardTitle": "Reserveringen",
+      "phoneLabel": "Gast · Laura Bianchi",
+      "rows": [
+        {
+          "time": "12:30",
+          "name": "Laura Bianchi · tafel voor 4",
+          "detail": "Bevestigd · aankomstvenster verzonden",
+          "status": "confirmed"
+        },
+        {
+          "time": "13:15",
+          "name": "Henrik Olsen · suite check-in",
+          "detail": "Pre-arrival bericht verzonden",
+          "status": "pending"
+        },
+        {
+          "time": "19:00",
+          "name": "Carla Mendes · tafel voor 2",
+          "detail": "Verplaatst naar 19:30 · gast geïnformeerd",
+          "status": "reschedule"
+        },
+        {
+          "time": "20:45",
+          "name": "James Carter · tafel voor 6",
+          "detail": "Bevestigd · verzoek vastgelegd",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hallo Laura, je tafel voor 4 is vandaag bevestigd om 12:30. Antwoord 1 om te bevestigen of 2 om te wijzigen."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Dank je. Je tafel staat klaar. Tot zo."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−38%",
+          "label": "No-shows",
+          "sub": "tafels & kamers"
+        },
+        {
+          "value": "4.8u",
+          "label": "Teruggewonnen",
+          "sub": "per week"
+        },
+        {
+          "value": "95%",
+          "label": "Bevestigd",
+          "sub": "voor aankomst"
+        }
+      ]
+    },
+    "realEstate": {
+      "dashboardEyebrow": "Vandaag · Bezichtigingen",
+      "dashboardTitle": "Woningbezichtigingen",
+      "phoneLabel": "Koper · Daniel Martín",
+      "rows": [
+        {
+          "time": "10:00",
+          "name": "Daniel Martín · Calle Aragó 280",
+          "detail": "Bezichtiging bevestigd via WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:30",
+          "name": "Emma Schneider · Av. Diagonal 411",
+          "detail": "Herinnering verzonden · geen reactie",
+          "status": "pending"
+        },
+        {
+          "time": "13:00",
+          "name": "Luca Romano · Passeig de Gràcia 78",
+          "detail": "Verplaatst naar donderdag 17:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "17:30",
+          "name": "Sara Johansson · Carrer Balmes 145",
+          "detail": "Bezichtiging bevestigd · agent toegewezen",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hallo Daniel, je bezichtiging op Calle Aragó 280 is vandaag om 10:00. Antwoord 1 om te bevestigen of 2 om te verzetten."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Bevestigd. Je agent Marc ontvangt je bij de ingang."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−45%",
+          "label": "No-shows",
+          "sub": "bij bezichtigingen"
+        },
+        {
+          "value": "7.4u",
+          "label": "Teruggewonnen",
+          "sub": "agent / week"
+        },
+        {
+          "value": "+31%",
+          "label": "Follow-up",
+          "sub": "afrondingspercentage"
+        }
+      ]
+    }
+  },
+  "trust": {
+    "eyebrow": "Vertrouwen",
+    "title": "Gebouwd rond echte operationele uitdagingen",
+    "subtitle": "LOQORA® is ontworpen om coördinatie te vereenvoudigen, wrijving te verminderen en de dagelijkse operationele realiteit van moderne bedrijven te ondersteunen.",
+    "principles": [
+      {
+        "title": "Ontworpen voor operationele helderheid",
+        "desc": "LOQORA® helpt bedrijven bevestigingen, herinneringen en planningsworkflows op een meer gestructureerde en zichtbare manier te organiseren."
+      },
+      {
+        "title": "Gebouwd om wrijving te verminderen",
+        "desc": "Geautomatiseerde communicatie en workflowcoördinatie verminderen repetitieve operationele taken en onnodige handmatige follow-up."
+      },
+      {
+        "title": "Gericht op echte bruikbaarheid",
+        "desc": "LOQORA® is ontworpen rond praktische operationele workflows die bedrijven al begrijpen en dagelijks gebruiken."
+      },
+      {
+        "title": "Mensgerichte automatisering",
+        "desc": "Automatisering zou communicatie en operationele helderheid moeten verbeteren — niet de menselijke ervaring verwijderen."
+      }
+    ],
+    "microLabel": "Onze filosofie",
+    "microText": "LOQORA® is niet ontworpen als futuristische software. Het is ontworpen als een praktische operationele laag die bedrijven elke dag realistisch kunnen gebruiken."
+  },
+  "daily": {
+    "eyebrow": "In de dagelijkse workflow",
+    "title": "Een soepelere operationele dag",
+    "subtitle": "LOQORA® helpt bedrijven afspraken, communicatie en planningsworkflows te coördineren met minder wrijving en meer operationele helderheid.",
+    "footer": "Een rustigere dag, georganiseerd rond wat echt belangrijk is — je klanten en je team.",
+    "moments": {
+      "morning": {
+        "label": "Ochtend",
+        "title": "Afspraken al bevestigd",
+        "desc": "Klanten ontvangen automatisch bevestigingen en herinneringen voordat de dag begint.",
+        "feeling": "Een georganiseerd begin van de dag."
+      },
+      "midday": {
+        "label": "Middag",
+        "title": "Communicatie blijft gecoördineerd",
+        "desc": "Planningsupdates, herinneringen en follow-up communicatie gaan de hele dag automatisch door.",
+        "feeling": "Minder onderbrekingen en minder handmatige coördinatie."
+      },
+      "afternoon": {
+        "label": "Namiddag",
+        "title": "Minder operationele knelpunten",
+        "desc": "Teams besteden minder tijd aan het najagen van bevestigingen en het beheren van repetitieve planningstaken.",
+        "feeling": "Rustigere operaties en betere workflowcontinuïteit."
+      },
+      "evening": {
+        "label": "Einde van de dag",
+        "title": "Meer helderheid in de operaties",
+        "desc": "Afspraken, communicatie en workflowactiviteit blijven zichtbaar en georganiseerd vanuit één operationeel overzicht.",
+        "feeling": "Controle, inzicht en minder stress."
+      }
+    },
+    "morning": {
+      "eyebrow": "Vandaag · Operaties",
+      "dashboardTitle": "Ochtendagenda",
+      "confirmed": "bevestigd",
+      "pending": "in afwachting",
+      "synced": "Agenda 's nachts gesynchroniseerd",
+      "ready": "Klaar voor de dag",
+      "r1": "Controle · WhatsApp bevestigd",
+      "r2": "Consult · herinnering bezorgd",
+      "r3": "Follow-up · wacht op antwoord",
+      "r4": "Consult · CRM gesynchroniseerd"
+    },
+    "midday": {
+      "client": "Sophie Laurent",
+      "via": "Automatisch · WhatsApp",
+      "activity": "Live activiteit",
+      "b1": "Hallo Sophie, je afspraak is vandaag om 14:00. Antwoord 1 om te bevestigen of 2 om te verzetten.",
+      "b2": "2 — kunnen we het naar 16:00 verplaatsen?",
+      "b3": "Gedaan. Verplaatst naar 16:00 — tot dan!",
+      "a1": "Bevestiging bezorgd",
+      "a2": "Agenda bijgewerkt · 16:00",
+      "a3": "Herinnering in wachtrij · 1u vooraf"
+    },
+    "afternoon": {
+      "s1": "Voltooid",
+      "s1sub": "deze namiddag",
+      "s2": "Openstaand",
+      "s2sub": "wacht op antwoord",
+      "s3": "Bevestiging",
+      "s3sub": "percentage vandaag",
+      "chart": "Openstaande taken · per uur",
+      "trend": "neemt af",
+      "note": "Repetitieve coördinatie neemt stilletjes af naarmate de dag vordert."
+    },
+    "evening": {
+      "title": "Einde van de dag · Operationeel overzicht",
+      "logs": "Activiteit vandaag",
+      "k1": "Gepland",
+      "k2": "Voltooid",
+      "k3": "Bevestigd",
+      "k4": "Teruggewonnen",
+      "l1": "Alle afspraken afgesloten",
+      "l2": "Agenda van morgen gesynchroniseerd",
+      "l3": "Follow-upberichten in wachtrij"
+    }
+  },
+  "transform": {
+    "eyebrow": "Operationele transformatie",
+    "title": "Van operationele chaos naar operationele flow",
+    "subtitle": "LOQORA® helpt bedrijven wrijving te verminderen in afspraken, communicatie en planningsworkflows.",
+    "before": {
+      "label": "Voorheen",
+      "tag": "Versnipperd",
+      "title": "Zonder gecoördineerde workflows",
+      "description": "Operaties leunen op handmatige opvolging, verspreide berichten en reactieve coördinatie binnen het team.",
+      "items": {
+        "b1": {
+          "title": "Handmatige herinneringen",
+          "note": "Een voor een verstuurd, vaak vergeten."
+        },
+        "b2": {
+          "title": "Gemiste bevestigingen",
+          "note": "Geen duidelijke status in de agenda."
+        },
+        "b3": {
+          "title": "Versnipperde communicatie",
+          "note": "Gesprekken verspreid over telefoon, mail en chat."
+        },
+        "b4": {
+          "title": "Herhalende opvolging",
+          "note": "Team jaagt dagelijks dezelfde antwoorden na."
+        },
+        "b5": {
+          "title": "Operationele onderbrekingen",
+          "note": "Wijzigingen breken de workflow."
+        }
+      },
+      "stats": {
+        "pending": {
+          "value": "32%",
+          "label": "Openstaande acties"
+        },
+        "missed": {
+          "value": "1 op 5",
+          "label": "Gemiste bevestigingen"
+        },
+        "delays": {
+          "value": "+18m",
+          "label": "Dagelijkse coördinatie"
+        }
+      }
+    },
+    "after": {
+      "label": "Met LOQORA®",
+      "tag": "Gesynchroniseerd",
+      "title": "Met gecoördineerde operaties",
+      "description": "Bevestigingen, herinneringen en updates lopen automatisch — je team werkt met helderheid, niet onder druk.",
+      "items": {
+        "a1": {
+          "title": "Automatische bevestigingen",
+          "note": "Op tijd verstuurd, alles in één weergave."
+        },
+        "a2": {
+          "title": "Gecentraliseerde communicatie",
+          "note": "Elk gesprek in één operationele thread."
+        },
+        "a3": {
+          "title": "Gesynchroniseerde planning",
+          "note": "Agenda's en herinneringen blijven afgestemd."
+        },
+        "a4": {
+          "title": "Heldere workflow-status",
+          "note": "Elke afspraak zichtbaar en actueel."
+        },
+        "a5": {
+          "title": "Kalmere coördinatie",
+          "note": "Minder onderbrekingen, soepeler operaties."
+        }
+      },
+      "stats": {
+        "confirmed": {
+          "value": "94%",
+          "label": "Op tijd bevestigd"
+        },
+        "saved": {
+          "value": "−7u",
+          "label": "Wekelijkse coördinatie"
+        },
+        "clarity": {
+          "value": "100%",
+          "label": "Operationele helderheid"
+        }
+      }
+    },
+    "moments": {
+      "m1": "Bevestiging automatisch verstuurd om 09:12",
+      "m2": "Afspraak direct bijgewerkt voor het hele team",
+      "m3": "Herinnering op tijd geleverd — zonder handmatige actie",
+      "m4": "Agenda gesynchroniseerd — minder openstaande acties"
+    }
+  },
+  "why": {
+    "eyebrow": "Waarom LOQORA®",
+    "title": "Waarom LOQORA® anders aanvoelt",
+    "subtitle": "Ontworpen rondom operationele helderheid, soepelere coördinatie en echte zakelijke workflows.",
+    "principles": {
+      "operations": {
+        "eyebrow": "Operationele realiteit",
+        "title": "Gebouwd rondom echte operaties",
+        "description": "LOQORA® is ontworpen rondom de dagelijkse coördinatie-uitdagingen waar bedrijven echt mee te maken hebben — afspraken, herinneringen, communicatie en planningscontinuïteit."
+      },
+      "clarity": {
+        "eyebrow": "Minder complexiteit",
+        "title": "Operationele helderheid boven complexiteit",
+        "description": "In plaats van meer softwareruis toe te voegen, helpt LOQORA® bedrijven om communicatie en coördinatie eenvoudiger en zichtbaarder te organiseren."
+      },
+      "human": {
+        "eyebrow": "Menselijke toon",
+        "title": "Automatisering die menselijk aanvoelt",
+        "description": "Communicatieworkflows blijven helder, natuurlijk en klantvriendelijk, terwijl de repetitieve operationele druk op teams afneemt."
+      },
+      "longterm": {
+        "eyebrow": "Duurzame flow",
+        "title": "Ontworpen voor operationele flow op de lange termijn",
+        "description": "LOQORA® richt zich op duurzame operationele coördinatie, niet op tijdelijke automatiseringshype."
+      }
+    },
+    "micro": {
+      "eyebrow": "Minder ruis, meer flow",
+      "statement": "LOQORA® is ontworpen om operationele ruis te verminderen, zodat bedrijven zich kunnen richten op coördinatie, service en dagelijkse workflowcontinuïteit.",
+      "tags": {
+        "a": "Operationele helderheid",
+        "b": "Soepelere coördinatie",
+        "c": "Continuïteit op lange termijn"
+      }
+    }
+  },
+  "os": {
+    "eyebrow": "Operationele laag",
+    "title": "De operationele laag achter soepelere bedrijven",
+    "subtitle": "LOQORA® helpt bedrijven afspraken, communicatie en operationele workflows te coördineren via één verbonden operationeel systeem.",
+    "hub": {
+      "label": "Operationele kern",
+      "status": "Gesynchroniseerd"
+    },
+    "nodes": {
+      "appointments": "Afspraken",
+      "reminders": "Herinneringen",
+      "confirmations": "Bevestigingen",
+      "whatsapp": "WhatsApp",
+      "crm": "CRM-sync",
+      "scheduling": "Planning",
+      "visibility": "Zichtbaarheid",
+      "team": "Team"
+    },
+    "principles": {
+      "connected": {
+        "title": "Verbonden operationele workflows",
+        "description": "Afspraken, communicatie en planningsworkflows blijven gecoördineerd via één operationele structuur."
+      },
+      "fragmentation": {
+        "title": "Minder operationele versnippering",
+        "description": "LOQORA® helpt bedrijven losse communicatie en repetitieve coördinatietaken te verminderen."
+      },
+      "visibility": {
+        "title": "Continue workflowzichtbaarheid",
+        "description": "Operationele activiteit blijft zichtbaar en georganiseerd in afspraken, herinneringen en planningsworkflows."
+      },
+      "continuity": {
+        "title": "Ontworpen voor operationele continuïteit",
+        "description": "LOQORA® ondersteunt soepelere dagelijkse operaties met gesynchroniseerde communicatie en workflowcoördinatie."
+      }
+    },
+    "micro": "LOQORA® is ontworpen om operationele workflows rustig op de achtergrond te coördineren, zodat bedrijven zich kunnen richten op service, communicatie en dagelijkse operaties."
+  },
+  "regain": {
+    "eyebrow": "Operationele winst",
+    "title": "Wat bedrijven terugwinnen met LOQORA®",
+    "subtitle": "Betere coördinatie creëert kalmere operaties, helderdere workflows en een consistenter bedrijfsritme.",
+    "blocks": {
+      "time": {
+        "title": "Herwonnen operationele tijd",
+        "description": "Verminder repetitieve coördinatietaken rond bevestigingen, herinneringen en planningsupdates.",
+        "feeling": "Minder tijd verloren aan repetitieve coördinatie."
+      },
+      "communication": {
+        "title": "Helderdere communicatie",
+        "description": "Klanten blijven automatisch geïnformeerd via gecoördineerde herinneringen, bevestigingen en updates.",
+        "feeling": "Minder communicatiewrijving."
+      },
+      "visibility": {
+        "title": "Meer operationele zichtbaarheid",
+        "description": "Afspraken, workflow-activiteit en communicatie blijven zichtbaar via één operationeel overzicht.",
+        "feeling": "Meer controle en helderheid."
+      },
+      "bottlenecks": {
+        "title": "Minder dagelijkse knelpunten",
+        "description": "LOQORA® helpt planningsonderbrekingen en versnipperde coördinatie te verminderen.",
+        "feeling": "Minder operationele druk."
+      },
+      "rhythm": {
+        "title": "Kalmer bedrijfsritme",
+        "description": "Beter gecoördineerde workflows creëren soepelere dagelijkse operaties voor teams, klanten en planningssystemen.",
+        "feeling": "Een kalmere en meer georganiseerde operationele dag."
+      }
+    },
+    "micro": {
+      "eyebrow": "Het gevoel",
+      "statement": "Wanneer operationele workflows helderder worden, herwinnen bedrijven tijd, zichtbaarheid en operationele rust."
+    }
+  },
+  "hidden": {
+    "eyebrow": "Operationele transformatie",
+    "title": "Van operationele wrijving naar operationele helderheid",
+    "subtitle": "LOQORA® voegt geen extra tool toe.\nHet verbindt communicatie, planning en klantinteracties tot één gecoördineerde operationele flow.",
+    "beforeLabel": "Voor",
+    "afterLabel": "Na",
+    "cards": {
+      "c1": {
+        "before": "Teams besteden uren aan het najagen van bevestigingen.",
+        "after": "Automatische bevestigingen en herinneringen houden klanten geïnformeerd zonder handmatige opvolging.",
+        "result": "Meer tijd voor klanten"
+      },
+      "c2": {
+        "before": "Last-minute wijzigingen verstoren de dag.",
+        "after": "Updates en planningswijzigingen worden automatisch doorgegeven aan de juiste mensen.",
+        "result": "Minder operationele stress"
+      },
+      "c3": {
+        "before": "Klantinformatie is verspreid over kanalen.",
+        "after": "Afspraken, berichten en klantinteracties blijven verbonden in één workflow.",
+        "result": "Betere klantervaring"
+      },
+      "c4": {
+        "before": "Problemen worden te laat zichtbaar.",
+        "after": "Operationele activiteit wordt zichtbaar via één gecoördineerd systeem.",
+        "result": "Betere operationele controle"
+      }
+    }
+  },
+  "rhythm": {
+    "eyebrow": "Operationeel ritme",
+    "title": "Ontworpen voor een soepeler bedrijfsritme",
+    "subtitle": "LOQORA® helpt bedrijven een meer gecoördineerde operationele flow te creëren via gesynchroniseerde communicatie, planning en workflowcontinuïteit.",
+    "flow": {
+      "label": "Operationele flow",
+      "title": "Een gecoördineerde dag, van begin tot eind",
+      "live": "Live"
+    },
+    "beats": {
+      "b1": "Afspraken geopend",
+      "b2": "Herinneringen verstuurd",
+      "b3": "Klantcoördinatie",
+      "b4": "Bevestigingen voltooid",
+      "b5": "Planning bijgewerkt",
+      "b6": "Dag rustig afgesloten"
+    },
+    "stats": {
+      "synced": {
+        "label": "Gesynchroniseerd",
+        "value": "100%"
+      },
+      "confirmed": {
+        "label": "Bevestigd",
+        "value": "94%"
+      },
+      "pending": {
+        "label": "Openstaand",
+        "value": "3"
+      },
+      "load": {
+        "label": "Operationele last",
+        "value": "Kalm"
+      }
+    },
+    "principles": {
+      "interruptions": {
+        "tag": "Minder wrijving",
+        "title": "Minder onderbrekingen",
+        "description": "Geautomatiseerde coördinatie vermindert repetitieve operationele onderbrekingen in planning en communicatie.",
+        "feeling": "Minder dagelijkse wrijving."
+      },
+      "flow": {
+        "tag": "Meer helderheid",
+        "title": "Helderdere operationele flow",
+        "description": "Afspraken, bevestigingen en planningsupdates blijven zichtbaar en gesynchroniseerd in de operaties.",
+        "feeling": "Meer helderheid en structuur."
+      },
+      "communication": {
+        "tag": "Gecoördineerd",
+        "title": "Meer gecoördineerde communicatie",
+        "description": "Klanten ontvangen tijdige herinneringen, bevestigingen en updates via soepelere communicatieflows.",
+        "feeling": "Minder communicatiedruk."
+      },
+      "tempo": {
+        "tag": "Kalm tempo",
+        "title": "Kalmer operationeel tempo",
+        "description": "LOQORA® helpt bedrijven een soepeler operationeel ritme door de dag heen te behouden.",
+        "feeling": "Minder operationele stress en beter ritme."
+      }
+    },
+    "micro": "Wanneer operationele workflows gesynchroniseerd raken, herwinnen bedrijven helderheid, ritme en continuïteit."
+  },
+  "control": {
+    "eyebrow": "Operationeel overzicht",
+    "title": "Eén operationeel overzicht",
+    "subtitle": "LOQORA® helpt bedrijven afspraken, communicatie en workflow-activiteit te coördineren via één gecentraliseerd operationeel systeem.",
+    "chrome": {
+      "search": "Zoek afspraken, klanten, workflows…",
+      "live": "Live"
+    },
+    "sidebar": {
+      "appointments": "Afspraken",
+      "messages": "Berichten",
+      "reminders": "Herinneringen",
+      "workflows": "Workflows",
+      "sync": "CRM-sync"
+    },
+    "side": {
+      "confirmed": {
+        "label": "Bevestigd",
+        "value": "47"
+      },
+      "pending": {
+        "label": "Openstaand",
+        "value": "3"
+      },
+      "load": {
+        "label": "Belasting",
+        "value": "Kalm"
+      }
+    },
+    "kpi": {
+      "scheduled": {
+        "label": "Vandaag gepland",
+        "value": "52",
+        "delta": "+4"
+      },
+      "confirmed": {
+        "label": "Bevestigd",
+        "value": "94%",
+        "delta": "+6%"
+      },
+      "reminders": {
+        "label": "Herinneringen",
+        "value": "128",
+        "delta": "auto"
+      },
+      "pending": {
+        "label": "Openstaande acties",
+        "value": "3",
+        "delta": "−12"
+      }
+    },
+    "table": {
+      "title": "Afspraken vandaag",
+      "today": "Vandaag"
+    },
+    "status": {
+      "confirmed": "Bevestigd",
+      "pending": "Openstaand",
+      "reschedule": "Verzet"
+    },
+    "chat": {
+      "title": "Klantcoördinatie",
+      "m1": "Hi Anna, we bevestigen je afspraak voor donderdag 11:00.",
+      "m2": "Bevestigd ✓",
+      "m3": "Bedankt — we sturen de dag ervoor een herinnering."
+    },
+    "activity": {
+      "title": "Operationele activiteit",
+      "a1": "Bevestiging voltooid — Anna Müller",
+      "a2": "WhatsApp-thread bijgewerkt — Pedro García",
+      "a3": "Herinnering verstuurd — afspraak 14:00",
+      "a4": "Planning gesynchroniseerd met CRM",
+      "a5": "Verzetten bevestigd — Sophie Laurent"
+    },
+    "blocks": {
+      "visibility": {
+        "title": "Gecentraliseerde operationele zichtbaarheid",
+        "description": "Afspraken, herinneringen en communicatie blijven zichtbaar via één gecoördineerd operationeel overzicht."
+      },
+      "scheduling": {
+        "title": "Gesynchroniseerde planningsworkflows",
+        "description": "Planningsupdates, bevestigingen en verzetten blijven automatisch gecoördineerd in de operaties."
+      },
+      "realtime": {
+        "title": "Realtime workflowcoördinatie",
+        "description": "Operationele activiteit wordt continu bijgewerkt via gesynchroniseerde communicatie en workflowbeweging."
+      },
+      "fragmentation": {
+        "title": "Minder operationele versnippering",
+        "description": "LOQORA® helpt bedrijven losse communicatie en verspreide planningscoördinatie te verminderen."
+      }
+    },
+    "micro": {
+      "eyebrow": "Kalme controle",
+      "statement": "Wanneer workflows gecoördineerd en zichtbaar blijven, opereren bedrijven met meer rust, continuïteit en controle."
+    }
+  },
+  "future": {
+    "eyebrow": "De toekomst van operaties",
+    "title": "De toekomst van soepelere operaties",
+    "subtitle": "Moderne bedrijven leunen steeds meer op gecoördineerde workflows, gesynchroniseerde communicatie en operationele helderheid om wrijving te verminderen en continuïteit te verbeteren.",
+    "core": {
+      "label": "Operationele kern"
+    },
+    "layers": {
+      "l1": "Afspraken",
+      "l2": "Communicatie",
+      "l3": "Herinneringen",
+      "l4": "Bevestigingen"
+    },
+    "caption": "Gecoördineerd · Gesynchroniseerd · Kalm",
+    "principles": {
+      "continuity": {
+        "title": "Operationele continuïteit",
+        "description": "Moderne bedrijven leunen steeds meer op soepelere workflowcontinuïteit in planning, communicatie en afspraken."
+      },
+      "coordination": {
+        "title": "Slimmere coördinatie",
+        "description": "Helderdere operationele coördinatie vermindert onderbrekingen, repetitieve opvolging en versnipperde communicatie."
+      },
+      "calm": {
+        "title": "Kalmere operationele omgevingen",
+        "description": "Beter georganiseerde workflows creëren een beter ritme voor teams, communicatie en klantcoördinatie."
+      },
+      "human": {
+        "title": "Operationele systemen die mensen ondersteunen",
+        "description": "Moderne workflowcoördinatie hoort wrijving te verminderen en de operationele ervaring voor teams en klanten te verbeteren."
+      }
+    },
+    "vision": {
+      "eyebrow": "Onze visie",
+      "line1": "De toekomst van bedrijfsoperaties is niet meer complexiteit.",
+      "line2": "Het is helderdere coördinatie, soepelere communicatie en een kalmer operationeel ritme."
+    }
+  },
+  "teams": {
+    "eyebrow": "Gemaakt voor echte teams",
+    "title": "Ontworpen om echte teams te ondersteunen",
+    "subtitle": "LOQORA® helpt bedrijven repetitieve operationele druk te verminderen, zodat teams zich kunnen richten op communicatie, service en dagelijkse coördinatie.",
+    "panel": {
+      "title": "Operationeel teamoverzicht",
+      "subtitle": "Vandaag · live coördinatie",
+      "status": "Alles gesynchroniseerd",
+      "footer": {
+        "left": "Repetitieve taken verminderd",
+        "right": "Gecoördineerd door LOQORA®"
+      }
+    },
+    "members": {
+      "m1": {
+        "name": "Anna Reyes",
+        "activity": "Met een klant — consult bezig",
+        "tag": "In gesprek"
+      },
+      "m2": {
+        "name": "Marc Caldera",
+        "activity": "Beantwoordt klantberichten",
+        "tag": "Communicatie"
+      },
+      "m3": {
+        "name": "Julia Linden",
+        "activity": "Bereidt middagafspraken voor",
+        "tag": "Receptie"
+      },
+      "m4": {
+        "name": "Sergi Pons",
+        "activity": "Follow-up met twee klanten",
+        "tag": "Opvolging"
+      }
+    },
+    "side": {
+      "eyebrow": "Loopt rustig op de achtergrond",
+      "title": "Afgehandeld door LOQORA®",
+      "handled": "Auto",
+      "caption": "Zodat teams zich op mensen kunnen richten",
+      "ops": {
+        "op1": {
+          "label": "Afspraakbevestigingen",
+          "detail": "Verzonden naar 12 klanten vanochtend"
+        },
+        "op2": {
+          "label": "Routering van klantberichten",
+          "detail": "Georganiseerd over kanalen"
+        },
+        "op3": {
+          "label": "Herinneringen en meldingen",
+          "detail": "Ingepland en bezorgd"
+        },
+        "op4": {
+          "label": "Dagelijkse coördinatiechecks",
+          "detail": "Continu gesynchroniseerd"
+        }
+      }
+    },
+    "principles": {
+      "less": {
+        "title": "Minder repetitieve coördinatie",
+        "description": "Teams besteden minder tijd aan handmatig bevestigen van afspraken, achter updates aanlopen en operationele communicatie herhalen."
+      },
+      "focus": {
+        "title": "Meer focus op mensen",
+        "description": "Wanneer communicatie en planning beter gecoördineerd zijn, kunnen teams zich meer richten op service en klantinteractie."
+      },
+      "clarity": {
+        "title": "Helderder dagelijkse coördinatie",
+        "description": "Afspraken, herinneringen en operationele activiteit blijven gedurende de dag zichtbaarder en georganiseerder."
+      },
+      "continuity": {
+        "title": "Betere operationele continuïteit",
+        "description": "LOQORA® helpt onderbrekingen te verminderen en zorgt voor soepelere coördinatie in dagelijkse workflows."
+      }
+    },
+    "micro": {
+      "eyebrow": "Menselijke workflow",
+      "line1": "Goede operationele systemen moeten mensen ondersteunen — niet overweldigen.",
+      "line2": "LOQORA® verzorgt rustig de repetitieve coördinatie, zodat jouw team zich kan richten op wat echt telt: klanten, service en de menselijke kant van het bedrijf."
+    }
+  },
+  "presence": {
+    "eyebrow": "Operationele aanwezigheid",
+    "title": "Het gevoel van soepelere operaties",
+    "subtitle": "LOQORA® helpt bedrijven om kalmere coördinatie, helderdere communicatie en een stabieler operationeel ritme te creëren gedurende de hele dag.",
+    "atmos": {
+      "title": "Operationele atmosfeer",
+      "subtitle": "Dagelijkse coördinatiepuls",
+      "metrics": {
+        "calm": "Rustige stroom",
+        "sync": "Gesynchroniseerd",
+        "load": "Stabiele belasting"
+      },
+      "footer": {
+        "left": "Stabiel de hele dag",
+        "right": "Gecoördineerd door LOQORA®"
+      }
+    },
+    "day": {
+      "morning": {
+        "label": "Ochtend",
+        "note": "Openingsritme"
+      },
+      "midday": {
+        "label": "Middag",
+        "note": "Stabiele coördinatie"
+      },
+      "afternoon": {
+        "label": "Namiddag",
+        "note": "Soepele overdracht"
+      },
+      "evening": {
+        "label": "Avond",
+        "note": "Rustige afsluiting"
+      }
+    },
+    "principles": {
+      "stress": {
+        "title": "Minder onzichtbare operationele stress",
+        "description": "Gecoördineerde workflows verminderen de constante kleine onderbrekingen die gedurende de dag langzaam operationele druk opbouwen."
+      },
+      "rhythm": {
+        "title": "Een natuurlijker workflowritme",
+        "description": "Afspraken, herinneringen en communicatie blijven gesynchroniseerd op een manier die soepel en operationeel natuurlijk aanvoelt."
+      },
+      "coordination": {
+        "title": "Helderdere bedrijfscoördinatie",
+        "description": "De operationele zichtbaarheid verbetert wanneer communicatie- en planningssystemen verbonden en georganiseerd blijven."
+      },
+      "continuity": {
+        "title": "Professionele operationele continuïteit",
+        "description": "Klanten ervaren soepelere bevestigingen, herinneringen en communicatie gedurende de hele operationele reis."
+      }
+    },
+    "micro": {
+      "eyebrow": "De sfeer van rustige operaties",
+      "line1": "Wanneer operationele coördinatie soepeler wordt, voelen bedrijven zich kalmer, helderder en meer in controle.",
+      "line2": "Het gaat niet alleen om wat er binnen de workflow verandert — het is de sfeer die het rond het hele bedrijf creëert."
+    }
+  },
+  "confidence": {
+    "eyebrow": "Operationeel vertrouwen",
+    "title": "Operationeel vertrouwen door helderdere coördinatie",
+    "subtitle": "LOQORA® helpt bedrijven een betrouwbaarder operationeel ritme te creëren via gesynchroniseerde communicatie, planning en workflowcontinuïteit.",
+    "core": {
+      "eyebrow": "Operationele betrouwbaarheid",
+      "title": "Coördinatie-index",
+      "metric": "Betrouwbaarheid",
+      "status": "Stabiel",
+      "caption": "Een samengesteld signaal van gesynchroniseerde workflows, tijdige communicatie en consistente operationele continuïteit."
+    },
+    "metrics": {
+      "title": "Operationele signalen",
+      "subtitle": "Laatste 24 uur",
+      "footer": "Alles gecoördineerd",
+      "uptime": {
+        "label": "Servicecontinuïteit",
+        "note": "Stabiel gedurende de dag"
+      },
+      "sync": {
+        "label": "Workflowsynchronisatie",
+        "note": "Continu gecoördineerd"
+      },
+      "delivery": {
+        "label": "Bezorging van herinneringen",
+        "note": "Op tijd verzonden"
+      },
+      "errors": {
+        "label": "Coördinatieproblemen",
+        "note": "Geen onderbrekingen vastgesteld"
+      }
+    },
+    "stability": {
+      "title": "Stabiliteit door de week",
+      "range": "Laatste 5 dagen",
+      "days": {
+        "d1": "Ma",
+        "d2": "Di",
+        "d3": "Wo",
+        "d4": "Do",
+        "d5": "Vr"
+      },
+      "footerLeft": "Operationele continuïteit geverifieerd",
+      "footerRight": "Gecoördineerd door LOQORA®"
+    },
+    "principles": {
+      "reliable": {
+        "title": "Betrouwbare workflowcontinuïteit",
+        "description": "Afspraken, herinneringen en communicatie blijven gecoördineerd over de dagelijkse operationele activiteit."
+      },
+      "visibility": {
+        "title": "Heldere operationele zichtbaarheid",
+        "description": "Teams behouden een duidelijker beeld van planning, workflowactiviteit en communicatiecoördinatie."
+      },
+      "communication": {
+        "title": "Betrouwbaardere communicatie",
+        "description": "Klanten ontvangen bevestigingen, herinneringen en planning-updates via soepelere communicatiecoördinatie."
+      },
+      "structure": {
+        "title": "Rustigere operationele structuur",
+        "description": "Gecoördineerde workflows verminderen operationele fragmentatie en creëren soepelere bedrijfscontinuïteit."
+      }
+    },
+    "micro": {
+      "eyebrow": "Werken met vertrouwen",
+      "line1": "Wanneer workflows beter gecoördineerd raken, opereren bedrijven met meer helderheid, continuïteit en vertrouwen.",
+      "line2": "Betrouwbaarheid is geen functie — het is het stille resultaat van consistent gecoördineerde operaties."
+    }
+  },
+  "infrastructure": {
+    "eyebrow": "Operationele infrastructuur",
+    "title": "Gebouwd als operationele infrastructuur",
+    "subtitle": "LOQORA® helpt bedrijven communicatie, planning en workflowcontinuïteit coördineren via één verbonden operationele laag.",
+    "layer": {
+      "title": "Operationele laag",
+      "subtitle": "Verbonden systemen",
+      "core": "LOQORA® operationele laag",
+      "status": "Gesynchroniseerd",
+      "caption": "Workflows continu coördinerend",
+      "footerLeft": "Infrastructuur stilletjes actief",
+      "footerRight": "Gecoördineerd door LOQORA®",
+      "nodes": {
+        "appointments": "Afspraken",
+        "communication": "Communicatie",
+        "reminders": "Herinneringen",
+        "scheduling": "Planning"
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Verbonden operationele systemen",
+        "description": "Afspraken, herinneringen en communicatieworkflows blijven gecoördineerd via één verbonden operationele structuur."
+      },
+      "continuous": {
+        "title": "Continue workflowcoördinatie",
+        "description": "Operationele workflows blijven de hele dag gesynchroniseerd zonder gefragmenteerde communicatie of losgekoppelde planning."
+      },
+      "visibility": {
+        "title": "Betrouwbare operationele zichtbaarheid",
+        "description": "Teams behouden zicht op afspraken, workflowactiviteit en communicatiecoördinatie vanuit één operationeel overzicht."
+      },
+      "sustainable": {
+        "title": "Ontworpen voor duurzame operaties",
+        "description": "LOQORA® ondersteunt langetermijnoperationele continuïteit door rustigere workflowstructuur en gecoördineerde communicatiesystemen."
+      }
+    },
+    "micro": {
+      "eyebrow": "Infrastructuur die ondersteunt",
+      "line1": "De sterkste operationele systemen zijn vaak degene die stilletjes continuïteit creëren op de achtergrond.",
+      "line2": "LOQORA® is ontworpen om aan te voelen als stabiele infrastructuur — kalm, gecoördineerd en continu betrouwbaar."
+    }
+  },
+  "evolution": {
+    "eyebrow": "Operationele evolutie",
+    "title": "Een nieuwe standaard voor operationele coördinatie",
+    "subtitle": "Moderne bedrijven vertrouwen steeds meer op gesynchroniseerde communicatie, helderdere planning en verbonden workflows om operationele wrijving te verminderen.",
+    "standard": {
+      "title": "Operationele standaard",
+      "subtitle": "Evolutie van coördinatie",
+      "status": {
+        "connected": "Verbonden",
+        "coordinated": "Gecoördineerd",
+        "continuous": "Continu"
+      },
+      "footerLeft": "Soepelere operationele standaard",
+      "footerRight": "Gecoördineerd door LOQORA®",
+      "stages": {
+        "scheduling": {
+          "label": "Planning",
+          "note": "Gesynchroniseerd"
+        },
+        "reminders": {
+          "label": "Herinneringen",
+          "note": "Geautomatiseerd"
+        },
+        "communication": {
+          "label": "Communicatie",
+          "note": "Gecoördineerd"
+        },
+        "visibility": {
+          "label": "Zichtbaarheid",
+          "note": "Uniform"
+        }
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Verbonden operationele workflows",
+        "description": "Afspraken, herinneringen en communicatie werken steeds vaker via verbonden en gecoördineerde workflows."
+      },
+      "communication": {
+        "title": "Helderdere communicatiecoördinatie",
+        "description": "Moderne bedrijven zijn steeds meer afhankelijk van soepelere communicatietiming en gesynchroniseerde operationele updates."
+      },
+      "visibility": {
+        "title": "Operationele zichtbaarheid als standaard",
+        "description": "Planningactiviteit, workflow-updates en operationele coördinatie vereisen steeds vaker gecentraliseerde zichtbaarheid."
+      },
+      "rhythm": {
+        "title": "Duurzaam operationeel ritme",
+        "description": "Beter gecoördineerde workflows helpen bedrijven rustigere en duurzamere dagelijkse operaties te creëren."
+      }
+    },
+    "micro": {
+      "eyebrow": "De richting van operaties",
+      "line1": "De toekomst van operaties is niet meer complexiteit, maar soepelere coördinatie, helderdere communicatie en rustigere workflowcontinuïteit.",
+      "line2": "LOQORA® vertegenwoordigt een rustiger, meer verbonden operationele standaard voor moderne bedrijven die klaar zijn om te evolueren."
+    }
+  },
+  "continuity": {
+    "eyebrow": "Operationele continuïteit",
+    "title": "Gebouwd voor operationele continuïteit",
+    "subtitle": "LOQORA® helpt bedrijven om soepelere coördinatie te behouden over afspraken, communicatie en planningsworkflows, elke dag.",
+    "loop": {
+      "title": "Continuïteitslus",
+      "subtitle": "Dagelijks operationeel ritme",
+      "core": "Operationele Kern",
+      "coreStatus": "Continu",
+      "status": {
+        "stable": "Stabiel",
+        "continuous": "Continu",
+        "coordinated": "Gecoördineerd"
+      },
+      "footerLeft": "Betrouwbaar actief gedurende de dag",
+      "footerRight": "Gecoördineerd door LOQORA®",
+      "nodes": {
+        "confirm": "Bevestig",
+        "remind": "Herinner",
+        "sync": "Sync",
+        "flow": "Stroom"
+      },
+      "timeline": {
+        "morning": "Ochtend",
+        "midday": "Middag",
+        "afternoon": "Namiddag",
+        "evening": "Avond"
+      }
+    },
+    "principles": {
+      "consistent": {
+        "title": "Consistente workflowcoördinatie",
+        "description": "Afspraken, herinneringen en operationele communicatie blijven gesynchroniseerd gedurende de dagelijkse operaties."
+      },
+      "timing": {
+        "title": "Betrouwbare communicatietiming",
+        "description": "Klanten ontvangen bevestigingen, herinneringen en updates via soepelere communicatiecoördinatie."
+      },
+      "visibility": {
+        "title": "Betrouwbare operationele zichtbaarheid",
+        "description": "Planactiviteit en workflowcoördinatie blijven zichtbaar en georganiseerd via gecentraliseerde operationele systemen."
+      },
+      "continuity": {
+        "title": "Soepelere bedrijfscontinuïteit",
+        "description": "Beter gecoördineerde workflows helpen bedrijven een rustiger en duurzamer operationeel ritme te behouden."
+      }
+    },
+    "micro": {
+      "eyebrow": "Het continuïteitseffect",
+      "line1": "Operationele continuïteit ontstaat door helderdere coördinatie, gesynchroniseerde communicatie en een soepelere workflowstructuur.",
+      "line2": "LOQORA® is ontworpen om bedrijven stabieler, beter gecoördineerd en betrouwbaarder te laten aanvoelen — elke dag."
+    }
+  },
+  "simplicity": {
+    "eyebrow": "Operationele eenvoud",
+    "title": "Complexe operaties. Eenvoudigere coördinatie.",
+    "subtitle": "LOQORA® helpt bedrijven communicatie, planning en workflowcoördinatie te vereenvoudigen via verbonden operationele systemen.",
+    "view": {
+      "title": "Vereenvoudigd coördinatieoverzicht",
+      "subtitle": "Alleen essentiële operaties",
+      "status": {
+        "organized": "Georganiseerd",
+        "coordinated": "Gecoördineerd",
+        "clear": "Helder"
+      },
+      "hub": {
+        "label": "LOQORA®",
+        "status": "Vereenvoudigd"
+      },
+      "items": {
+        "appointments": {
+          "label": "Afspraken",
+          "note": "Georganiseerd & zichtbaar"
+        },
+        "communication": {
+          "label": "Communicatie",
+          "note": "Verbonden & helder"
+        },
+        "reminders": {
+          "label": "Herinneringen",
+          "note": "Geautomatiseerd & kalm"
+        },
+        "scheduling": {
+          "label": "Planning",
+          "note": "Gesynchroniseerd & soepel"
+        }
+      },
+      "footerLeft": "Essentiële coördinatie, vereenvoudigd",
+      "footerRight": "Gecoördineerd door LOQORA®"
+    },
+    "principles": {
+      "structure": {
+        "title": "Helderere workflowstructuur",
+        "description": "Afspraken, bevestigingen en planningsworkflows blijven beter georganiseerd en eenvoudiger te coördineren."
+      },
+      "communication": {
+        "title": "Minder gefragmenteerde communicatie",
+        "description": "Herinneringen, updates en bevestigingen blijven verbonden via soepelere operationele communicatiestromen."
+      },
+      "understandable": {
+        "title": "Meer begrijpelijke operaties",
+        "description": "Operationeel inzicht verbetert wanneer workflows gecentraliseerd en gecoördineerd blijven."
+      },
+      "coordination": {
+        "title": "Kalmere coördinatiesystemen",
+        "description": "LOQORA® helpt onnodige operationele wrijving te verminderen zodat dagelijkse workflows soepeler en gemakkelijker te beheren aanvoelen."
+      }
+    },
+    "micro": {
+      "eyebrow": "Het eenvoud-effect",
+      "line1": "De beste operationele systemen maken complexe coördinatie vaak eenvoudiger, kalmer en natuurlijker.",
+      "line2": "LOQORA® is ontworpen om te vereenvoudigen hoe operaties aanvoelen — niet om complexiteit toe te voegen aan hoe ze werken."
+    }
+  },
+  "clientExperience": {
+    "eyebrow": "Klantervaring",
+    "title": "Het operationele verschil dat klanten merken",
+    "subtitle": "Helerdere coördinatie zorgt voor soepelere communicatie, betrouwbaardere planning en een professionelere operationele ervaring.",
+    "journey": {
+      "title": "Klantcoördinatie reis",
+      "subtitle": "Wat klanten ervaren",
+      "status": {
+        "professional": "Professioneel",
+        "reliable": "Betrouwbaar",
+        "smooth": "Soepel"
+      },
+      "steps": {
+        "confirm": {
+          "label": "Bevestiging",
+          "note": "Duidelijk & op tijd",
+          "timing": "Na boeking"
+        },
+        "remind": {
+          "label": "Herinnering",
+          "note": "Zacht & behulpzaam",
+          "timing": "Dag van tevoren"
+        },
+        "update": {
+          "label": "Update",
+          "note": "Tijdig & precies",
+          "timing": "Wanneer nodig"
+        },
+        "followup": {
+          "label": "Follow-up",
+          "note": "Warm & gecoördineerd",
+          "timing": "Na het bezoek"
+        }
+      },
+      "footerLeft": "Elk contactmoment, soepel gecoördineerd",
+      "footerRight": "Ervaard door elke klant"
+    },
+    "principles": {
+      "communication": {
+        "title": "Betrouwbaardere communicatie",
+        "description": "Klanten ontvangen bevestigingen, herinneringen en updates via soepelere en beter gecoördineerde communicatiestromen."
+      },
+      "scheduling": {
+        "title": "Soepelere planningservaring",
+        "description": "Afspraken en planningsupdates blijven duidelijker en georganiseerder gedurende de hele operationele reis."
+      },
+      "interactions": {
+        "title": "Kalmere operationele interacties",
+        "description": "Beter gecoördineerde workflows verminderen wrijving in communicatie en afspraakcoördinatie."
+      },
+      "rhythm": {
+        "title": "Professioneler operationeel ritme",
+        "description": "Helerdere workflowcoördinatie creëert een gestructureerdere en betrouwbaardere operationele ervaring voor klanten."
+      }
+    },
+    "micro": {
+      "eyebrow": "Het klantgevoel",
+      "line1": "Klanten zien misschien nooit de operationele systemen achter een bedrijf — maar ze voelen altijd het verschil wanneer coördinatie soepeler wordt.",
+      "line2": "LOQORA® is ontworpen om dat verschil voelbaar te maken door kalmere, betrouwbaardere en professionelere operationele ervaringen."
+    }
+  },
+  "maturity": {
+    "eyebrow": "Operationele volwassenheid",
+    "title": "Ontworpen voor operationele volwassenheid",
+    "subtitle": "LOQORA® helpt bedrijven gestructureerdere workflowcoördinatie te creëren via gesynchroniseerde communicatie, planning en operationeel inzicht.",
+    "stack": {
+      "title": "Volwassenheidsstack",
+      "subtitle": "Gestructureerde operaties",
+      "status": {
+        "structured": "Gestructureerd",
+        "coordinated": "Gecoördineerd",
+        "mature": "Volwassen"
+      },
+      "layers": {
+        "visibility": {
+          "label": "Operationel inzicht"
+        },
+        "coordination": {
+          "label": "Workflowcoördinatie"
+        },
+        "foundation": {
+          "label": "Verbonden systemen"
+        }
+      },
+      "footerLeft": "Evoluerend naar kalmere operaties",
+      "footerRight": "Gecoördineerd door LOQORA®"
+    },
+    "principles": {
+      "structured": {
+        "title": "Gestructureerde workflowcoördinatie",
+        "description": "Afspraken, herinneringen en operationele communicatie blijven verbonden via beter georganiseerde workflowsystemen."
+      },
+      "consistent": {
+        "title": "Consistentere communicatie",
+        "description": "Klanten en teams ervaren soepelere communicatietiming via gecoördineerde operationele workflows."
+      },
+      "oversight": {
+        "title": "Helerder operationeel toezicht",
+        "description": "Planactiviteit en workflowcoördinatie blijven zichtbaar en georganiseerd in dagelijkse operaties."
+      },
+      "calm": {
+        "title": "Kalmere operationele systemen",
+        "description": "Meer volwassen operationele coördinatie vermindert wrijving en creëert soepelere bedrijfscontinuïteit."
+      }
+    },
+    "micro": {
+      "eyebrow": "Het volwassenheidseffect",
+      "line1": "Volwassen operaties worden niet gedefinieerd door complexiteit — maar door helderdere coördinatie, soepelere continuïteit en kalmere workflowstructuur.",
+      "line2": "LOQORA® is ontworpen om bedrijven te helpen evolueren naar kalmere, helderdere en volwassenere operationele systemen."
+    }
+  },
+  "reliability": {
+    "eyebrow": "Operationele betrouwbaarheid",
+    "title": "Betrouwbaarheid ingebouwd in dagelijkse operaties",
+    "subtitle": "LOQORA® helpt bedrijven soepelere communicatie, betrouwbaardere planning en helderdere workflowcontinuïteit te creëren in dagelijkse operaties.",
+    "signals": {
+      "title": "Operationele signalen",
+      "subtitle": "Dagelijks betrouwbaarheidsoverzicht",
+      "status": {
+        "stable": "Stabiel",
+        "consistent": "Consistent",
+        "reliable": "Betrouwbaar"
+      },
+      "bars": {
+        "communication": {
+          "label": "Communicatie",
+          "status": "Op tijd"
+        },
+        "scheduling": {
+          "label": "Planning",
+          "status": "Gesynchroniseerd"
+        },
+        "visibility": {
+          "label": "Zichtbaarheid",
+          "status": "Helder"
+        },
+        "continuity": {
+          "label": "Continuïteit",
+          "status": "Steady"
+        }
+      },
+      "footerLeft": "Elk signaal, betrouwbaar gecoördineerd",
+      "footerRight": "Gevoeld door elke klant"
+    },
+    "principles": {
+      "timing": {
+        "title": "Consistente communicatietiming",
+        "description": "Klanten ontvangen bevestigingen, herinneringen en updates via gecoördineerde operationele communicatiestromen."
+      },
+      "scheduling": {
+        "title": "Betrouwbare planningscoördinatie",
+        "description": "Afspraken, updates en herplanningen blijven verbonden via soepelere workflowcontinuïteit."
+      },
+      "visibility": {
+        "title": "Helder operationeel inzicht",
+        "description": "Operationele activiteit blijft zichtbaar en georganiseerd in planning, communicatie en workflowcoördinatie."
+      },
+      "continuity": {
+        "title": "Professionele operationele continuïteit",
+        "description": "Gecoördineerde workflows helpen bedrijven elke dag soepelere en professionelere operationele ervaringen te creëren."
+      }
+    },
+    "micro": {
+      "eyebrow": "Het betrouwbaarheidseffect",
+      "line1": "Operationele betrouwbaarheid ontstaat vaak door de kleine momenten die klanten nooit opmerken — maar altijd voelen.",
+      "line2": "LOQORA® is ontworpen om betrouwbaarheid natuurlijk, kalm en genuïn professioneel te laten aanvoelen — elke dag."
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Voor / Na",
+    "title": "Van operationele chaos naar operationele helderheid",
+    "subtitle": "LOQORA® vervangt gefragmenteerde handmatige coördinatie door gestructureerde geautomatiseerde workflows.",
+    "before": {
+      "label": "Voor LOQORA®",
+      "tag": "Gefragmenteerde operatie",
+      "inboxTitle": "Inbox · ongelezen",
+      "agendaTitle": "Agenda van vandaag",
+      "messages": [
+        {
+          "from": "Anna M.",
+          "text": "Hoi, ik wacht nog op bevestiging…",
+          "time": "2u"
+        },
+        {
+          "from": "Pedro G.",
+          "text": "Kan ik mijn bezoek verzetten?",
+          "time": "4u"
+        },
+        {
+          "from": "Sophie L.",
+          "text": "Niemand reageerde gisteren.",
+          "time": "1d"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Niet bevestigd"
+        },
+        {
+          "time": "09:30",
+          "name": "Pedro García",
+          "status": "Dubbele boeking"
+        },
+        {
+          "time": "11:00",
+          "name": "—",
+          "status": "Gemist"
+        }
+      ],
+      "notes": [
+        "Notitie: Marc terugbellen",
+        "WhatsApp openstaand · 14 chats",
+        "\"Ik bel later wel terug\""
+      ]
+    },
+    "after": {
+      "label": "Met LOQORA®",
+      "tag": "Gecoördineerde operatie",
+      "inboxTitle": "Communicatietijdlijn",
+      "agendaTitle": "Gesynchroniseerde agenda",
+      "messages": [
+        {
+          "from": "Systeem",
+          "text": "Bevestiging verstuurd naar Anna · WhatsApp",
+          "time": "09:32"
+        },
+        {
+          "from": "Systeem",
+          "text": "Herinnering gepland · 24u vooraf",
+          "time": "auto"
+        },
+        {
+          "from": "Systeem",
+          "text": "Follow-up bezorgd aan Pedro",
+          "time": "11:05"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Bevestigd"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "status": "Bevestigd"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "status": "Verzet"
+        }
+      ],
+      "notes": [
+        "Alle kanalen gesynchroniseerd",
+        "0 handmatige herinneringen vandaag",
+        "Operationeel inzicht · live"
+      ]
+    },
+    "metrics": [
+      "Minder no-shows",
+      "Snellere reactietijden",
+      "Minder operationele stress",
+      "Meer bevestigde afspraken"
+    ]
+  },
+  "liveEcosystem": {
+    "eyebrow": "Connected operations",
+    "title": "Eén operationeel ecosysteem. Elke interactie verbonden.",
+    "subtitle": "LOQORA® verbindt communicatie, planning, workflows en coördinatie in één operationeel ecosysteem.",
+    "core": {
+      "label": "LOQORA® Core",
+      "status": "Operationele laag · live"
+    },
+    "nodes": [
+      {
+        "key": "whatsapp",
+        "label": "WhatsApp-communicatie",
+        "status": "Verbonden"
+      },
+      {
+        "key": "web",
+        "label": "Websiteaanvragen",
+        "status": "Luistert"
+      },
+      {
+        "key": "scheduling",
+        "label": "Afsprakenplanning",
+        "status": "Gesynchroniseerd"
+      },
+      {
+        "key": "team",
+        "label": "Teamcoördinatie",
+        "status": "Actief"
+      },
+      {
+        "key": "crm",
+        "label": "CRM & leadbeheer",
+        "status": "Verbonden"
+      },
+      {
+        "key": "reminders",
+        "label": "Klantherinneringen",
+        "status": "Auto"
+      },
+      {
+        "key": "notifications",
+        "label": "Interne meldingen",
+        "status": "Live"
+      },
+      {
+        "key": "analytics",
+        "label": "Analytics & inzicht",
+        "status": "Streaming"
+      }
+    ],
+    "events": [
+      {
+        "type": "appointment",
+        "text": "Nieuwe afspraak · Anna M."
+      },
+      {
+        "type": "reminder",
+        "text": "Herinnering verstuurd · 24u vooraf"
+      },
+      {
+        "type": "visit",
+        "text": "Bezoek bevestigd · 16:30"
+      },
+      {
+        "type": "calendar",
+        "text": "Agenda gesynchroniseerd · team"
+      },
+      {
+        "type": "lead",
+        "text": "Lead toegewezen · Pedro G."
+      },
+      {
+        "type": "followup",
+        "text": "Follow-up afgerond · Sophie L."
+      }
+    ],
+    "footnote": "Ontworpen voor bedrijven waar afspraken, coördinatie en klantcommunicatie direct invloed hebben op de omzet.",
+    "feed": {
+      "title": "Live operationele stroom",
+      "synced": "gesynchroniseerd",
+      "modules": "8 modules · 1 operationele laag",
+      "latency": "gem. latentie · 240 ms"
+    }
+  },
+  "scenarios": {
+    "eyebrow": "Echte scenario's",
+    "title": "Gebouwd rond echte operationele workflows",
+    "subtitle": "LOQORA® past zich aan hoe moderne bedrijven echt werken.",
+    "scenarios": [
+      {
+        "key": "clinic",
+        "label": "Privékliniek",
+        "subtitle": "Patiëntcoördinatie · ontlasting van receptie",
+        "description": "Van afspraakbevestiging tot herinneringen en herplanningen — LOQORA® houdt de patiëntagenda kalm en gesynchroniseerd tussen receptie en artsen.",
+        "pains": [
+          "Gemiste afspraken",
+          "Handmatige bevestigingen",
+          "Overbelaste receptie",
+          "Chaos in de planning"
+        ],
+        "outcome": "Betere patiëntervaring met minder operationele druk.",
+        "ui": {
+          "title": "Vandaag · Receptie",
+          "doctorLabel": "Dr. Martín · Gesynchroniseerd",
+          "slots": [
+            {
+              "time": "09:30",
+              "name": "Anna Müller",
+              "tag": "Bevestigd",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "10:15",
+              "name": "Pedro García",
+              "tag": "Herinnering 24u",
+              "channel": "Auto"
+            },
+            {
+              "time": "11:00",
+              "name": "Sophie Laurent",
+              "tag": "Verzet",
+              "channel": "Patiënt"
+            },
+            {
+              "time": "12:30",
+              "name": "Marc Vidal",
+              "tag": "Bevestigd",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Bevestiging verstuurd · 09:32"
+        }
+      },
+      {
+        "key": "realestate",
+        "label": "Makelaarskantoor",
+        "subtitle": "Bezichtigingen · leads · makelaarscoördinatie",
+        "description": "LOQORA® kwalificeert leads, plant bezichtigingen en houdt makelaars, klanten en CRM gecoördineerd — zonder handmatige follow-ups na te jagen.",
+        "pains": [
+          "Verloren leads",
+          "Vertraagde reacties",
+          "Handmatige follow-up",
+          "Gefragmenteerde communicatie"
+        ],
+        "outcome": "Snellere reacties en meer bevestigde bezichtigingen.",
+        "ui": {
+          "title": "Pipeline · Vandaag",
+          "doctorLabel": "Makelaarsteam · 4 actief",
+          "slots": [
+            {
+              "time": "Nieuw",
+              "name": "Aragónstraat 142",
+              "tag": "Gekwalificeerd",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "16:00",
+              "name": "Bezichtiging · Anna M.",
+              "tag": "Bevestigd",
+              "channel": "Makelaar · L."
+            },
+            {
+              "time": "17:30",
+              "name": "Bezichtiging · Pedro G.",
+              "tag": "Herinnering",
+              "channel": "Auto"
+            },
+            {
+              "time": "19:00",
+              "name": "Follow-up · Sophie",
+              "tag": "Gepland",
+              "channel": "CRM"
+            }
+          ],
+          "event": "Lead toegewezen · makelaar L."
+        }
+      },
+      {
+        "key": "hospitality",
+        "label": "Horeca & dienstverlening",
+        "subtitle": "Reserveringen · serviceflow · teamsynchronisatie",
+        "description": "Reserveringen, interne meldingen en servicecoördinatie blijven afgestemd — communicatie komt op tijd, elke keer.",
+        "pains": [
+          "Gefragmenteerde coördinatie",
+          "Vertraagde communicatie",
+          "Operationele knelpunten",
+          "Inconsistente klantervaring"
+        ],
+        "outcome": "Soepele coördinatie door de hele serviceflow.",
+        "ui": {
+          "title": "Service · Vanavond",
+          "doctorLabel": "Vloerteam · gesynchroniseerd",
+          "slots": [
+            {
+              "time": "19:30",
+              "name": "Reservering · Müller",
+              "tag": "Bevestigd",
+              "channel": "Email"
+            },
+            {
+              "time": "20:00",
+              "name": "Reservering · García",
+              "tag": "Herinnering",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "20:30",
+              "name": "Service · tafel 12",
+              "tag": "Toegewezen",
+              "channel": "Team"
+            },
+            {
+              "time": "21:15",
+              "name": "Reservering · Laurent",
+              "tag": "Bevestigd",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Agenda gesynchroniseerd · team"
+        }
+      }
+    ],
+    "liveLabel": "Live operationele gebeurtenissen",
+    "events": [
+      "Bevestiging verstuurd",
+      "Afspraak bijgewerkt",
+      "Herinnering bezorgd",
+      "Klant heeft gereageerd",
+      "Agenda gesynchroniseerd"
+    ]
+  },
+  "clinics": {
+    "eyebrow": "Klinieken",
+    "titlePre": "Operationele coördinatie",
+    "titlePost": "voor moderne klinieken.",
+    "subtitle": "WhatsApp, agenda, herinneringen en patiëntopvolging werken samen in één gecoördineerd systeem.",
+    "dash": {
+      "label": "Agenda van vandaag",
+      "title": "Clínica Sant Martí · 12 geplande afspraken",
+      "auto": "Auto",
+      "footer": "WhatsApp-herinneringen · Dagelijks om 08:00",
+      "rows": [
+        {
+          "name": "Laura Martínez",
+          "initials": "LM",
+          "time": "09:30",
+          "detail": "Algemene controle",
+          "status": "Bevestigd",
+          "ok": true
+        },
+        {
+          "name": "Juan Rodríguez",
+          "initials": "JR",
+          "time": "10:15",
+          "detail": "Herinnering verstuurd · WhatsApp",
+          "status": "Wacht op bevestiging",
+          "ok": false
+        },
+        {
+          "name": "Anna Puig",
+          "initials": "AP",
+          "time": "11:00",
+          "detail": "Eerste bezoek",
+          "status": "Bevestigd",
+          "ok": true
+        },
+        {
+          "name": "Marc Esteve",
+          "initials": "ME",
+          "time": "12:30",
+          "detail": "Verplaatst · Gesynchroniseerd",
+          "status": "Gesynchroniseerd",
+          "ok": true
+        }
+      ]
+    },
+    "wa": {
+      "label": "WhatsApp-herinnering",
+      "delivered": "Bezorgd",
+      "messagePre": "Hallo Laura, dit is een herinnering voor je afspraak morgen om ",
+      "messagePost": " in Clínica Sant Martí.",
+      "confirm": "Bevestigen",
+      "reschedule": "Verplaatsen",
+      "responseTime": "Gem. responstijd · 3 min",
+      "confirmationRate": "98% bevestigingspercentage"
+    },
+    "metrics": {
+      "label": "Operatie · Laatste 30 dagen",
+      "items": [
+        {
+          "v": "−42%",
+          "l": "No-shows"
+        },
+        {
+          "v": "+27%",
+          "l": "Bevestigingen"
+        },
+        {
+          "v": "6.4h",
+          "l": "Bespaarde admin-uren"
+        },
+        {
+          "v": "100%",
+          "l": "Synchronisatie"
+        }
+      ]
+    },
+    "before": {
+      "label": "Voor",
+      "note": "Gefragmenteerde operatie",
+      "items": [
+        "Handmatige afspraakbevestigingen",
+        "Patiënten die bezoeken vergeten",
+        "Overbelaste receptie",
+        "Onregelmatige patiëntopvolging"
+      ]
+    },
+    "after": {
+      "label": "Na",
+      "note": "Gecoördineerd met LOQORA®",
+      "items": [
+        "Geautomatiseerde bevestigingen",
+        "Gesynchroniseerde herinneringen",
+        "Gecoördineerde agenda",
+        "Consistente dagelijkse operatie"
+      ]
+    },
+    "impact": {
+      "eyebrow": "Impact op de business",
+      "items": [
+        "Minder no-shows",
+        "Minder handwerk",
+        "Meer operationele zichtbaarheid",
+        "Betere patiëntervaring",
+        "Soepelere operatie"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Patiëntervaring",
+      "titlePre": "Betere coördinatie.",
+      "titlePost": "Betere patiëntervaring. Meer operationele controle.",
+      "items": [
+        "Een soepeler afspraakproces",
+        "Meer vertrouwen bij de patiënt",
+        "Heldere communicatie",
+        "Gestructureerde feedback na het bezoek"
+      ]
+    },
+    "feedback": {
+      "label": "Feedback na het bezoek",
+      "sent": "Verzonden",
+      "question": "Hoe was je ervaring vandaag?",
+      "placeholder": "Optionele opmerking",
+      "channel": "WhatsApp · 1 tik",
+      "rate": "94% responspercentage"
+    },
+    "cta": {
+      "button": "Vraag een privé-review aan",
+      "note": "Verbeter de coördinatie van je kliniek zonder je huidige planningssysteem te veranderen."
+    }
+  },
+  "notAnother": {
+    "eyebrow": "Positionering",
+    "titleSuffix": "is geen extra tool.",
+    "description": "Moderne bedrijven hebben niet meer losse software nodig. Ze hebben operationele coördinatie nodig.",
+    "left": {
+      "eyebrow": "Gefragmenteerde operatie",
+      "today": "Vandaag",
+      "title": "Losse tools. Versnipperde processen.",
+      "items": [
+        "Repetitief handwerk",
+        "Losgekoppelde processen",
+        "Nog een login",
+        "Nog een notificatie",
+        "Operationele knelpunten"
+      ]
+    },
+    "transition": "LOQORA® Gecoördineerd",
+    "right": {
+      "eyebrow": "LOQORA® operationele laag",
+      "synced": "Gesynchroniseerd",
+      "title": "Een gecoördineerd operationeel ecosysteem",
+      "items": [
+        "Geautomatiseerd ecosysteem",
+        "Operationele coördinatie",
+        "Gesynchroniseerde processen",
+        "Verbonden systemen",
+        "Minder operationele wrijving"
+      ]
+    },
+    "bottom": "LOQORA® verbindt communicatie, agenda, processen en coördinatie in één operationeel ecosysteem.",
+    "bottomLabel": "Operationele infrastructuur"
+  },
+  "opFriction": {
+    "eyebrow": "De kosten van operationele wrijving",
+    "title": "De kleine operationele frictiepunten die bedrijven stilletjes vertragen",
+    "subtitle": "De meeste operationele problemen zijn onzichtbaar. Ze stapelen zich beetje bij beetje op via losgekoppelde processen en gefragmenteerde coördinatie.",
+    "visuals": {
+      "delay": {
+        "received": "Aanvraag ontvangen",
+        "drafted": "Antwoord opgesteld",
+        "fading": "Interesse neemt af"
+      },
+      "manual": {
+        "tasks": [
+          "Bevestig dhr. Vidal",
+          "Herinner kliniekbezoek",
+          "Formulier opnieuw sturen",
+          "Gesprek verplaatsen"
+        ],
+        "pending": "in afwachting",
+        "repeat": "herhalen"
+      },
+      "channels": {
+        "whatsapp": "WhatsApp",
+        "email": "E-mail",
+        "call": "Telefoon",
+        "calendar": "Agenda"
+      },
+      "missed": {
+        "incoming": "Inkomende aanvragen",
+        "unanswered": "3 onbeantwoord"
+      },
+      "confusion": {
+        "overlap": "overlap",
+        "ok": "ok"
+      }
+    },
+    "scenarios": [
+      {
+        "title": "Trage reactie op een nieuwe aanvraag",
+        "text": "Tegen de tijd dat iemand handmatig reageert, neemt de interesse van de klant al af."
+      },
+      {
+        "title": "Handmatige bevestigingen en herinneringen",
+        "text": "Teams verliezen waardevolle uren met het keer op keer herhalen van operationele taken."
+      },
+      {
+        "title": "Gefragmenteerde communicatie",
+        "text": "WhatsApp, e-mail, telefoon en agenda werken losgekoppeld van elkaar."
+      },
+      {
+        "title": "Aanvragen zonder opvolging",
+        "text": "Zonder gecoördineerde processen kunnen aanvragen, afspraken en opvolging verloren gaan of vertraging oplopen."
+      },
+      {
+        "title": "Verwarring in de planning",
+        "text": "De operationele druk neemt toe naarmate processen complexer worden."
+      },
+      {
+        "title": "Geen operationele zichtbaarheid",
+        "text": "Zonder centrale coördinatie blijven knelpunten onzichtbaar."
+      }
+    ],
+    "transitionEyebrow": "Van wrijving naar helderheid",
+    "transitionText": "LOQORA® vermindert operationele wrijving door communicatie, agenda en processen te verbinden in één gecoördineerd systeem.",
+    "transitionLabel": "Gecoördineerd"
+  },
+  "opEcosystem": {
+    "title": "Een operationeel ecosysteem",
+    "subtitle": "Voor bedrijven waar afspraken, communicatie en coördinatie direct impact hebben op de omzet.",
+    "coreSublabel": "Coördinatielaag",
+    "nodes": [
+      {
+        "title": "WhatsApp",
+        "subtitle": "Klantcommunicatie"
+      },
+      {
+        "title": "Google Calendar",
+        "subtitle": "Afspraaksynchronisatie"
+      },
+      {
+        "title": "CRM-systemen",
+        "subtitle": "Klantdata en beheer"
+      },
+      {
+        "title": "Dashboards",
+        "subtitle": "Operationeel overzicht in real time"
+      },
+      {
+        "title": "E-mail",
+        "subtitle": "Opvolging en communicatie"
+      },
+      {
+        "title": "Agenda",
+        "subtitle": "Tijden, reserveringen en beschikbaarheid"
+      }
+    ],
+    "edit": "Bewerken"
+  },
+  "hosteleria": {
+    "eyebrow": "RESTAURANTS",
+    "titleA": "Operationele coördinatie",
+    "titleB": "voor moderne restaurants.",
+    "subtitle": "Reserveringen, bevestigingen, tafelbeheer en gastcommunicatie werken samen in één gecoördineerd systeem.",
+    "dashboard": {
+      "today": "RESERVERINGEN VANDAAG",
+      "venue": "Maison Laurent · 12 reserveringen",
+      "sync": "Sync",
+      "footnote": "Automatische bevestigingen · 24 uur voor elke reservering",
+      "rows": [
+        {
+          "name": "Andersen · Tafel voor 2",
+          "time": "13:30",
+          "detail": "Terras · Geen allergenen",
+          "status": "BEVESTIGD",
+          "ok": true
+        },
+        {
+          "name": "Laurent · Tafel voor 4",
+          "time": "20:00",
+          "detail": "Binnen · Kinderstoel gevraagd",
+          "status": "WACHT OP ANTWOORD",
+          "ok": false
+        },
+        {
+          "name": "Moretti · Tafel voor 2",
+          "time": "21:30",
+          "detail": "Drempelvrije toegang",
+          "status": "GESYNCHRONISEERD",
+          "ok": true
+        },
+        {
+          "name": "Petrova · Tafel voor 6",
+          "time": "22:00",
+          "detail": "Privé dineren · Aankomst 22:15",
+          "status": "BEVESTIGD",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "GASTBERICHT",
+      "delivered": "Bezorgd",
+      "bodyA": "Hallo dhr. Andersen, uw tafel voor twee is bevestigd voor vandaag om",
+      "bodyB": ". Uw voorkeursplek is gereed.",
+      "confirm": "Bevestigen",
+      "change": "Wijziging aanvragen",
+      "avg": "Gem. responstijd · 4 min",
+      "rate": "96 % bevestigingsratio"
+    },
+    "metrics": {
+      "title": "OPERATIES · LAATSTE 30 DAGEN",
+      "items": [
+        {
+          "v": "−38 %",
+          "l": "Annuleringen"
+        },
+        {
+          "v": "+31 %",
+          "l": "Bevestigingen"
+        },
+        {
+          "v": "4 min",
+          "l": "Gem. responstijd"
+        },
+        {
+          "v": "100 %",
+          "l": "Synchronisatie"
+        }
+      ]
+    },
+    "before": {
+      "label": "Voor",
+      "note": "Gefragmenteerde operatie",
+      "items": [
+        "Lege tafels door no-shows",
+        "Last-minute annuleringen met weinig reactietijd",
+        "Handmatige reserveringsbevestigingen",
+        "Lastige tijdwijzigingen",
+        "Klantinformatie verspreid over meerdere kanalen"
+      ]
+    },
+    "after": {
+      "label": "Na",
+      "note": "Gecoördineerd met LOQORA®",
+      "items": [
+        "Automatische reserveringsbevestigingen",
+        "Minder annuleringen en minder no-shows",
+        "Vroege zichtbaarheid van wijzigingen en vertragingen",
+        "Gecentraliseerde gastvoorkeuren en historie",
+        "Voorspelbaarder dagelijkse operatie"
+      ]
+    },
+    "benefitsTitle": "Bedrijfsimpact",
+    "benefits": [
+      "Minder no-shows",
+      "Minder handmatig reserveringsbeheer",
+      "Betere voorbereiding voor elke aankomst",
+      "Betere gastervaring",
+      "Stabielere reserveringsstroom"
+    ],
+    "cx": {
+      "eyebrow": "Klantbeleving",
+      "titleA": "Betere coördinatie.",
+      "titleB": "Betere gastervaring. Betere zichtbaarheid.",
+      "items": [
+        "Vlottere reservering",
+        "Betere communicatie met elke gast",
+        "Consistentere service",
+        "Feedback die de operatie helpt verbeteren"
+      ]
+    },
+    "feedback": {
+      "label": "POSTBEZOEK FEEDBACK",
+      "sent": "Verzonden",
+      "question": "Hoe was uw ervaring bij ons vandaag?",
+      "comment": "Optioneel commentaar",
+      "whatsapp": "WhatsApp · 1 tik",
+      "rate": "91 % responsratio"
+    },
+    "cta": {
+      "button": "Vraag een privé-review aan",
+      "note": "Soepelere operatie zonder uw huidige reserveringssysteem te veranderen."
+    }
+  },
+  "inmobiliarias": {
+    "eyebrow": "Vastgoed",
+    "titleA": "Operationele coördinatie",
+    "titleB": "voor moderne vastgoedkantoren.",
+    "subtitle": "Leads, bezichtigingen, bevestigingen en opvolging werken samen in één gecoördineerd systeem.",
+    "dashboard": {
+      "today": "Bezichtigingen vandaag",
+      "venue": "Eixample-kantoor · 7 ingeplande bezichtigingen",
+      "crm": "CRM",
+      "footnote": "WhatsApp-herinneringen · 2 uur voor elke bezichtiging",
+      "rows": [
+        {
+          "initials": "AM",
+          "name": "Anna Müller · Taxatie",
+          "time": "16:30",
+          "place": "C/ Mallorca 245",
+          "status": "Bevestigd",
+          "ok": true
+        },
+        {
+          "initials": "PG",
+          "name": "Pedro García · Koper",
+          "time": "18:00",
+          "place": "C/ Provença 88",
+          "status": "Wacht op antwoord",
+          "ok": false
+        },
+        {
+          "initials": "LB",
+          "name": "Laura Bonet · Tweede bezichtiging",
+          "time": "19:15",
+          "place": "Av. Diagonal 412",
+          "status": "Bevestigd",
+          "ok": true
+        },
+        {
+          "initials": "JR",
+          "name": "Jordi Roca · Investeerder",
+          "time": "20:00",
+          "place": "C/ Aribau 156 · Verzet",
+          "status": "Gesynchroniseerd",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "WhatsApp · Bezichtiging bevestiging",
+      "delivered": "Bezorgd",
+      "bodyA": "Hallo Anna, uw bezichtiging op",
+      "address": "C/ Mallorca 245",
+      "bodyB": "is vandaag om 16:30 bevestigd. Uw makelaar Marc verwacht u.",
+      "confirm": "Bevestigen",
+      "reschedule": "Verplaatsen",
+      "avg": "Gem. respons · 4 min",
+      "rate": "94 % bevestigingsratio"
+    },
+    "metrics": {
+      "title": "Operaties · Laatste 30 dagen",
+      "items": [
+        {
+          "v": "−47 %",
+          "l": "Gemiste bezichtigingen"
+        },
+        {
+          "v": "+34 %",
+          "l": "Bevestigingen"
+        },
+        {
+          "v": "3,1 min",
+          "l": "Gem. responstijd"
+        },
+        {
+          "v": "100 %",
+          "l": "CRM-synchronisatie"
+        }
+      ]
+    },
+    "before": {
+      "label": "Voor",
+      "note": "Gefragmenteerde operatie",
+      "items": [
+        "Inconsistente lead-opvolging",
+        "Gemiste bezichtigingen",
+        "Handmatige bevestigingsberichten",
+        "Leads die tussen wal en schip vallen"
+      ]
+    },
+    "after": {
+      "label": "Na",
+      "note": "Gecoördineerd met LOQORA®",
+      "items": [
+        "Geautomatiseerde bezichtigingsbevestigingen",
+        "Gecoördineerde bezichtigingen",
+        "Consistente lead-opvolging",
+        "Stabielere verkoopoperatie"
+      ]
+    },
+    "benefitsTitle": "Bedrijfsimpact",
+    "benefits": [
+      "Minder gemiste bezichtigingen",
+      "Minder handmatig werk",
+      "Snellere responstijden",
+      "Beter pipeline-overzicht",
+      "Georganiseerdere operatie"
+    ],
+    "cx": {
+      "eyebrow": "Klantbeleving",
+      "titleA": "Betere coördinatie.",
+      "titleB": "Betere klantbeleving. Betere zichtbaarheid.",
+      "items": [
+        "Vlottere bezichtigingservaring",
+        "Professionelere opvolging",
+        "Duidelijkere communicatie",
+        "Gestructureerde post-bezichtiging feedback"
+      ]
+    },
+    "feedback": {
+      "label": "Post-bezichtiging feedback",
+      "sent": "Verzonden",
+      "question": "Hoe was uw bezichtiging?",
+      "comment": "Optioneel commentaar",
+      "whatsapp": "WhatsApp · 1 tik",
+      "rate": "89 % responsratio"
+    },
+    "cta": {
+      "button": "Vraag een privé-review aan",
+      "note": "Meer bevestigde bezichtigingen zonder een extra platform aan uw team toe te voegen."
+    }
+  },
+  "cxLayer": {
+    "eyebrow": "Klantbeleving",
+    "titleA": "Elke interactie wordt",
+    "titleB": "operationele intelligentie.",
+    "subtitle": "LOQORA® coördineert niet alleen afspraken, reserveringen en bezichtigingen. Het verzamelt continu klantfeedback, signalen over servicekwaliteit en inzichten in de klantbeleving na elke voltooide interactie.",
+    "kicker": "Van operatie naar ervaringsintelligentie",
+    "step1": {
+      "step": "Stap 1",
+      "tag": "Voltooid",
+      "title": "Afspraak · Bezichtiging · Reservering",
+      "items": [
+        "Behandeling in kliniek voltooid",
+        "Restaurantbezoek voltooid",
+        "Bezichtiging voltooid"
+      ]
+    },
+    "step2": {
+      "step": "Stap 2",
+      "tag": "WhatsApp",
+      "title": "Automatisch feedbackverzoek",
+      "body": "Bedankt voor uw bezoek.\nHoe was uw ervaring?",
+      "note": "Automatisch verzonden · 1 tik om te reageren"
+    },
+    "step3": {
+      "step": "Stap 3",
+      "tag": "Geregistreerd",
+      "title": "Klantfeedback geregistreerd",
+      "quote": "Uitstekende communicatie en zeer professionele service."
+    },
+    "step4": {
+      "step": "Stap 4",
+      "tag": "Dashboard",
+      "title": "Operationeel inzicht",
+      "metrics": [
+        {
+          "v": "4,8/5",
+          "l": "Klanttevredenheid"
+        },
+        {
+          "v": "87 %",
+          "l": "Responsratio"
+        },
+        {
+          "v": "+14 %",
+          "l": "Trend servicekwaliteit"
+        },
+        {
+          "v": "+22 %",
+          "l": "Intentie tot terugkeer"
+        }
+      ]
+    },
+    "final": {
+      "kicker": "Continue verbetering",
+      "title": "Klantbeleving wordt meetbaar.",
+      "body": "Elke afspraak, reservering en bezichtiging levert operationeel inzicht op dat bedrijven helpt servicekwaliteit, klanttevredenheid en groei op lange termijn te verbeteren."
+    }
+  },
+  "howItWorksV2": {
+    "eyebrow": "Klantbeleving",
+    "title": "Elke interactie creëert de volgende kans.",
+    "subtitle": "LOQORA® stopt niet zodra een afspraak bevestigd is. Het coördineert het volledige klantpad — van eerste contact tot dienstverlening, feedbackverzameling, reputatiegroei en toekomstige business.",
+    "journey": [
+      "Lead",
+      "Contact",
+      "Afspraak",
+      "Service",
+      "Feedback",
+      "Reputatie",
+      "Nieuwe lead"
+    ],
+    "cards": [
+      {
+        "title": "Bevestigde ervaringen",
+        "desc": "Afspraken, reserveringen en bezichtigingen verlopen met minder wrijving en meer betrouwbaarheid."
+      },
+      {
+        "title": "Automatische feedbackverzameling",
+        "desc": "Na het bezoek, de behandeling of reservering kunnen klanten automatisch een kort feedbackverzoek ontvangen."
+      },
+      {
+        "title": "Operationele intelligentie",
+        "desc": "Commentaren en tevredenheidsdata helpen serviceverbeteringen en operationele knelpunten te identificeren."
+      },
+      {
+        "title": "Reputatie & groei",
+        "desc": "Positieve ervaringen worden reviews, verwijzingen en toekomstige zakelijke kansen."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "Klinieken",
+        "desc": "Na de afspraak ontvangt de patiënt een professioneel feedbackverzoek met optioneel commentaarveld."
+      },
+      {
+        "name": "Restaurants",
+        "desc": "Na de reservering kunnen gasten hun ervaring beoordelen en opmerkingen achterlaten voor toekomstige bezoeken."
+      },
+      {
+        "name": "Vastgoed",
+        "desc": "Na de bezichtiging kunnen kopers indrukken en interesseniveau delen, zodat de makelaar de opvolging kan prioriteren."
+      }
+    ]
+  },
+  "caseStudiesV2": {
+    "eyebrow": "Operationele cases",
+    "title": "Eén platform. Meerdere sectoren.",
+    "subtitle": "Elke sector vereist een andere operationele aanpak. LOQORA® is daarop ontworpen.",
+    "clinic": {
+      "industry": "Klinieken",
+      "title": "Rustigere receptie, minder gemiste afspraken",
+      "improvements": [
+        "Minder no-show afspraken",
+        "Minder druk op receptie",
+        "Geautomatiseerde herinneringen",
+        "Gesynchroniseerde agenda"
+      ]
+    },
+    "restaurant": {
+      "industry": "Restaurants",
+      "title": "Vlottere reserveringen, betere coördinatie",
+      "improvements": [
+        "Vlottere reserveringen",
+        "Betere interne coördinatie",
+        "Betere klantbeleving",
+        "Geautomatiseerde reserveringsherinneringen"
+      ]
+    },
+    "realEstate": {
+      "industry": "Vastgoed",
+      "title": "Snellere leadrespons, meer bevestigde bezichtigingen",
+      "improvements": [
+        "Snelle leadrespons",
+        "Meer bevestigde bezichtigingen",
+        "Gestructureerde opvolging",
+        "Gecoördineerde makelaarsagenda"
+      ]
+    }
+  },
+  "roiV2": {
+    "eyebrow": "Operationele transformatie",
+    "title": "Van operationele wrijving naar operationele helderheid",
+    "subtitle": "LOQORA® voegt geen extra tool toe. Het verbindt communicatie, planning en klantinteracties tot één gecoördineerde operationele stroom.",
+    "beforeLabel": "Voor",
+    "afterLabel": "Na",
+    "before": [
+      "Handmatige herinneringen",
+      "Gemiste bevestigingen",
+      "Verwarring in de agenda",
+      "Inconsistente opvolging",
+      "Gefragmenteerde communicatie"
+    ],
+    "after": [
+      "Geautomatiseerde coördinatie",
+      "Gesynchroniseerde agenda",
+      "Gecentraliseerde zichtbaarheid",
+      "Consistente communicatie",
+      "Operationele helderheid"
+    ]
+  },
+  "contactV2": {
+    "eyebrow": "Privé operationele review",
+    "title": "Zie precies hoe LOQORA® bij uw bedrijf past.",
+    "subtitle": "Een sessie geleid door de oprichter, ontworpen om uw operatie te begrijpen voordat we iets voorstellen.",
+    "steps": [
+      {
+        "k": "Huidige operaties",
+        "v": "Hoe uw bedrijf vandaag draait."
+      },
+      {
+        "k": "Operationele wrijving",
+        "v": "De stille knelpunten die u afremmen."
+      },
+      {
+        "k": "Operationele review",
+        "v": "Coördinatiehiaten en gemiste kansen."
+      },
+      {
+        "k": "Helderheid",
+        "v": "Een helder beeld van wat werkt en wat niet."
+      }
+    ],
+    "quote": "Elke implementatie begint met begrijpen hoe uw bedrijf al werkt.",
+    "deliverablesTitle": "Wat u ontvangt",
+    "deliverables": [
+      "Review van operationele workflow",
+      "Communicatie-evaluatie",
+      "Identificatie van knelpunten",
+      "Praktische aanbevelingen",
+      "Geschatte operationele impact",
+      "Persoonlijke roadmap voor volgende stappen"
+    ],
+    "trust": [
+      "Door oprichter geleide review",
+      "Geen verplichting",
+      "Persoonlijke aanbevelingen",
+      "Vertrouwelijke conversatie"
+    ],
+    "successTitle": "Aanvraag ontvangen",
+    "successBody": "We nemen binnenkort contact op om uw privé-review in te plannen.",
+    "limited": "Beperkte beschikbaarheid",
+    "formTitle": "Vraag uw privé-review aan",
+    "formSubtitle": "Vertel ons kort over uw bedrijf zodat we de sessie goed kunnen voorbereiden.",
+    "labels": {
+      "name": "Naam",
+      "company": "Bedrijf",
+      "email": "E-mail",
+      "phone": "Telefoon",
+      "volume": "Maandelijks operationeel volume"
+    },
+    "placeholders": {
+      "name": "Uw volledige naam",
+      "company": "Uw bedrijf",
+      "email": "u@bedrijf.com",
+      "phone": "+34 …",
+      "volume": "Selecteer volume"
+    },
+    "volumes": {
+      "a": "Minder dan 50",
+      "b": "50 – 200",
+      "c": "200 – 500",
+      "d": "Meer dan 500"
+    },
+    "submit": "Vraag mijn Privé Operationele Review aan",
+    "sending": "Verzenden…",
+    "contactBtn": "Neem contact op",
+    "consent": "Door te verzenden gaat u akkoord met contact via e-mail, WhatsApp of telefoon.",
+    "toastError": "Vul alle velden correct in.",
+    "toastSuccess": "Aanvraag ontvangen. We nemen spoedig contact op.",
+    "toastSendError": "We konden je verzoek niet verzenden. Probeer het opnieuw."
+  },
+  "footerV2": {
+    "tagline": "Operationele coördinatie",
+    "industriesLine": "Klinieken · Restaurants · Vastgoed",
+    "contactTitle": "Contact",
+    "location": "Barcelona · Spanje",
+    "exploreTitle": "Ontdek",
+    "exploreLinks": [
+      {
+        "label": "Home",
+        "href": "#top"
+      },
+      {
+        "label": "Klinieken",
+        "href": "#clinicas"
+      },
+      {
+        "label": "Restaurants",
+        "href": "#restaurantes"
+      },
+      {
+        "label": "Vastgoed",
+        "href": "#inmobiliarias"
+      },
+      {
+        "label": "Privé Operationele Review",
+        "href": "#contact"
+      },
+      {
+        "label": "FAQ",
+        "href": "#faq"
+      }
+    ],
+    "legalTitle": "Juridisch",
+    "legalLinks": [
+      {
+        "label": "Juridische kennisgeving",
+        "href": "/legal-notice"
+      },
+      {
+        "label": "Privacybeleid",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Algemene voorwaarden",
+        "href": "/terms-and-conditions"
+      },
+      {
+        "label": "Cookiebeleid",
+        "href": "/cookie-policy"
+      }
+    ],
+    "followTitle": "Volg LOQORA®",
+    "rights": "Alle rechten voorbehouden",
+    "backToTop": "Naar boven"
+  },
+  "legal": {
+    "back": "← Terug naar LOQORA",
+    "updated": "Laatst bijgewerkt: juni 2026",
+    "privacy": {
+      "title": "Privacybeleid",
+      "intro": "Dit Privacybeleid beschrijft hoe LOQORA® (\"wij\", \"ons\") informatie verzamelt, gebruikt en beschermt wanneer u onze website bezoekt of gebruikmaakt van onze operationele coördinatiediensten.",
+      "sections": [
+        {
+          "h2": "Informatie die wij verzamelen",
+          "body": "Wij verzamelen de informatie die u rechtstreeks verstrekt — zoals uw naam, e-mailadres, bedrijf en de inhoud van een bericht — wanneer u contact met ons opneemt of een privé-review aanvraagt."
+        },
+        {
+          "h2": "Hoe wij informatie gebruiken",
+          "body": "Wij gebruiken deze informatie om vragen te beantwoorden, adviesgesprekken in te plannen, onze diensten te verbeteren en te voldoen aan wettelijke verplichtingen onder de EU-AVG en de Spaanse LOPDGDD."
+        },
+        {
+          "h2": "Uw rechten",
+          "bodyHtml": "U heeft het recht op toegang, rectificatie, wissing, beperking of bezwaar tegen de verwerking van uw persoonsgegevens, evenals het recht op gegevensoverdraagbaarheid. Neem voor het uitoefenen van deze rechten contact op via <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Algemene Voorwaarden",
+      "intro": "Deze Algemene Voorwaarden regelen uw toegang tot en gebruik van de LOQORA®-website (loqora.es) en de hierin beschreven diensten. Door toegang te krijgen tot of gebruik te maken van deze website, gaat u ermee akkoord volledig gebonden te zijn aan deze voorwaarden. Als u niet akkoord gaat met enig onderdeel van deze voorwaarden, verzoeken wij u geen gebruik te maken van de website.",
+      "sections": [
+        {
+          "h2": "1. Inleiding",
+          "body": "Het doel van deze Algemene Voorwaarden is het vaststellen van de regels die de toegang tot en het gebruik van de LOQORA®-website regelen, evenals de rechten en verplichtingen van gebruikers en LOQORA. Deze voorwaarden zijn bedoeld om een transparant, rechtmatig en verantwoordelijk gebruik van de website en de door haar verstrekte informatie te waarborgen."
+        },
+        {
+          "h2": "2. Toepassingsgebied",
+          "body": "Deze Algemene Voorwaarden zijn van toepassing op alle bezoekers, gebruikers en klanten die toegang krijgen tot of gebruikmaken van de LOQORA®-website. Zij regelen elke interactie met de site, inclusief browsen, het indienen van formulieren, het downloaden van inhoud en alle andere activiteiten die worden uitgevoerd via het domein loqora.es."
+        },
+        {
+          "h2": "3. Diensten",
+          "bodyHtml": "LOQORA biedt professionele diensten op het gebied van operationeel advies, automatisering van bedrijfsprocessen, systeemintegratie, optimalisatie van workflows en technologische oplossingen voor bedrijven.<br/><br/>De specifieke omvang, deliverables, termijnen en commerciële voorwaarden van elk project worden individueel met elke klant vastgesteld door middel van afzonderlijke voorstellen, contracten, werkverklaringen, offertes of serviceovereenkomsten. Niets op deze website vormt een bindend aanbod tot het verlenen van diensten."
+        },
+        {
+          "h2": "4. Informatief karakter van de website",
+          "body": "De informatie die op de LOQORA®-website wordt gepubliceerd, wordt uitsluitend ter informatie en voor commerciële doeleinden verstrekt. Zij vormt geen professioneel advies, een bindend contractueel aanbod of een garantie op specifieke resultaten. Gebruikers dienen geen zakelijke beslissingen uitsluitend te nemen op basis van de op deze site gepubliceerde inhoud zonder gepersonaliseerd professioneel advies in te winnen."
+        },
+        {
+          "h2": "5. Voorstellen en overeenkomsten",
+          "body": "Elke dienstverlening door LOQORA is onderworpen aan het aangaan van een afzonderlijke schriftelijke overeenkomst, voorstel, werkverklaring of offerte waarin de specifieke voorwaarden, prijzen, omvang en condities van die dienstverlening worden vastgelegd. In geval van een conflict tussen deze Algemene Voorwaarden en een specifieke schriftelijke overeenkomst, prevaleren de bepalingen van de specifieke schriftelijke overeenkomst."
+        },
+        {
+          "h2": "6. Verplichtingen van de gebruiker",
+          "bodyHtml": "Door gebruik te maken van deze website, gaat de gebruiker ermee akkoord om:<br/><br/>• De website rechtmatig, verantwoordelijk en te goeder trouw te gebruiken.<br/>• Niet te proberen de normale werking van de website of de onderliggende systemen te verstoren, beschadigen of belemmeren.<br/>• Geen toegang te krijgen tot systemen, gegevens of delen van de website waarvoor hij niet is geautoriseerd.<br/>• De website niet te gebruiken om onrechtmatig, schadelijk, bedreigend, beledigend of anderszins aanstootgevend materiaal te verzenden.<br/>• Geen enkel deel van de website te reproduceren, dupliceren, kopiëren, verkopen of exploiteren voor commerciële doeleinden zonder uitdrukkelijke schriftelijke toestemming.<br/>• Te zorgen dat alle via contactformulieren of andere kanalen verstrekte informatie juist en waarheidsgetrouw is."
+        },
+        {
+          "h2": "7. Intellectuele en industriële eigendom",
+          "bodyHtml": "Alle inhoud op de LOQORA®-website — inclusief maar niet beperkt tot teksten, afbeeldingen, logo's, iconen, beelden, audiovisueel materiaal, software, broncode, ontwerpen, lay-outs en de naam en het merk LOQORA® — is het exclusieve eigendom van Dennis Melvin Hensen (handelend onder de handelsnaam LOQORA) of van derden die toestemming hebben gegeven voor het gebruik ervan.<br/><br/>Deze inhoud wordt beschermd door de Spaanse en internationale wetgeving inzake intellectuele en industriële eigendom. Reproductie, distributie, publieke mededeling, bewerking of enige andere vorm van exploitatie, geheel of gedeeltelijk, zonder de uitdrukkelijke voorafgaande schriftelijke toestemming van de eigenaar is strikt verboden."
+        },
+        {
+          "h2": "8. Beperking van aansprakelijkheid",
+          "bodyHtml": "LOQORA garandeert niet de continue, ononderbroken of foutloze beschikbaarheid van de website. De site wordt aangeboden \"zoals deze is\" en \"zoals beschikbaar\".<br/><br/>Voor zover toegestaan door de toepasselijke wetgeving, is LOQORA niet aansprakelijk voor:<br/><br/>• Enige directe, indirecte, incidentele, bijzondere of gevolgschade die voortvloeit uit het gebruik of de onmogelijkheid om de website te gebruiken.<br/>• Enig verlies van winst, inkomsten, gegevens, zakelijke kansen of goodwill als gevolg van het gebruik of de downtime van de website.<br/>• Enige onnauwkeurigheden, fouten of weglatingen in de op de website gepubliceerde inhoud.<br/>• Enige beslissingen die door gebruikers worden genomen op basis van de op de website verstrekte informatie.<br/><br/>De gebruiker draagt de volledige verantwoordelijkheid voor beslissingen die worden genomen op basis van de inhoud van deze website."
+        },
+        {
+          "h2": "9. Diensten van derden",
+          "bodyHtml": "De LOQORA®-website kan links, verwijzingen of integraties bevatten naar websites, platforms of diensten van derden. Deze worden uitsluitend verstrekt voor gemak en informatieve doeleinden.<br/><br/>LOQORA heeft geen controle over, onderschrijft noch aanvaardt enige verantwoordelijkheid voor de inhoud, privacypraktijken, gebruiksvoorwaarden, beschikbaarheid of veiligheid van dergelijke diensten van derden. De opname van een link impliceert geen associatie, samenwerking, sponsoring of goedkeuring door LOQORA. Gebruikers hebben toegang tot diensten van derden op eigen risico en dienen de toepasselijke voorwaarden en beleidsregels van die diensten te raadplegen."
+        },
+        {
+          "h2": "10. Privacy en gegevensbescherming",
+          "bodyHtml": "LOQORA is toegewijd aan de bescherming van de persoonsgegevens van haar gebruikers in overeenstemming met Verordening (EU) 2016/679 (AVG), de Spaanse Organieke Wet 3/2018 (LOPDGDD) en andere toepasselijke gegevensbeschermingswetgeving.<br/><br/>Voor gedetailleerde informatie over hoe persoonsgegevens worden verzameld, verwerkt, bewaard en beschermd, evenals over de rechten van gebruikers en hoe deze uit te oefenen, raadpleegt u ons <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Privacybeleid</a> en ons <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Cookiebeleid</a>."
+        },
+        {
+          "h2": "11. Wijzigingen",
+          "body": "LOQORA behoudt zich het recht voor deze Algemene Voorwaarden op elk moment en zonder voorafgaande kennisgeving te actualiseren, wijzigen of vervangen. Wijzigingen treden onmiddellijk in werking na publicatie op deze pagina. De datum van de laatste update wordt altijd onderaan de pagina vermeld. Voortgezet gebruik van de website na dergelijke wijzigingen vormt aanvaarding van de herziene voorwaarden. Gebruikers worden aangemoedigd deze pagina regelmatig te bekijken."
+        },
+        {
+          "h2": "12. Toepasselijk recht en bevoegde rechter",
+          "body": "Deze Algemene Voorwaarden worden beheerst door en geïnterpreteerd in overeenstemming met de wetgeving van Spanje. Elk geschil, meningsverschil of vordering voortvloeiend uit of verband houdend met deze voorwaarden, of met het gebruik van de LOQORA®-website, wordt voorgelegd aan de exclusieve jurisdictie van de rechtbanken van de stad Barcelona, Spanje, waaraan de partijen zich uitdrukkelijk onderwerpen, met afstand van elke andere bevoegde rechtbank, behoudens voor zover dwingende consumentenbeschermingsregels anders bepalen."
+        },
+        {
+          "h2": "13. Contact",
+          "bodyHtml": "Voor vragen, verzoeken of berichten met betrekking tot deze Algemene Voorwaarden kunt u contact opnemen met:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, Spanje<br/>E-mail: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Cookiebeleid",
+      "intro": "Dit Cookiebeleid legt uit hoe LOQORA® cookies en vergelijkbare technologieën op onze website gebruikt. Het wordt verstrekt in overeenstemming met Verordening (EU) 2016/679 (AVG), Spaanse Wet 34/2002 inzake diensten van de informatiemaatschappij (LSSI-CE) en Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Wat zijn cookies",
+          "body": "Cookies zijn kleine tekstbestanden die worden opgeslagen op uw apparaat (computer, tablet, smartphone of ander) wanneer u een website bezoekt. Ze stellen de site in staat om uw acties en voorkeuren (zoals taal, weergave-instellingen en andere keuzes) gedurende een bepaalde tijd te onthouden, zodat u ze niet elke keer opnieuw hoeft in te voeren wanneer u terugkeert. Cookies verbeteren de functionaliteit, veiligheid en gebruikerservaring van de website door functies zoals taalgeheugen, loadbalancing en sessiebeheer mogelijk te maken."
+        },
+        {
+          "h2": "2. Verantwoordelijke voor de verwerking",
+          "bodyHtml": "Handelsnaam: LOQORA<br/>Eigenaar: Dennis Melvin Hensen<br/>Locatie: Barcelona, Spanje<br/>E-mail: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        },
+        {
+          "h2": "3. Soorten cookies",
+          "bodyHtml": "LOQORA gebruikt uitsluitend de cookies die strikt noodzakelijk zijn voor het correct functioneren en de continue verbetering van de website en haar diensten. De categorieën zijn:<br/><br/>• Strikt Noodzakelijke Cookies — Essentieel voor het functioneren van de website. Ze maken kernfuncties mogelijk zoals het onthouden van uw taalvoorkeur, beveiligingstokens en sessiebeheer. De site kan niet correct functioneren zonder deze cookies.<br/>• Functionele Cookies — Helpen bij het bieden van verbeterde functionaliteit en personalisatie, zoals het onthouden van uw voorkeuren en instellingen tussen bezoeken.<br/>• Analytische Cookies — Stellen LOQORA in staat te begrijpen hoe bezoekers met de website omgaan, welke pagina's het meest worden bezocht en hoe de gebruikerservaring kan worden verbeterd. Deze cookies worden uitsluitend op opt-in basis gebruikt.<br/>• Prestatiecookies — Verzamelen informatie over hoe bezoekers de website gebruiken, zoals foutrapportage en laadtijden, om te garanderen dat de site efficiënt presteert."
+        },
+        {
+          "h2": "4. Huidig gebruikte cookies",
+          "body": "De specifieke cookies die op uw apparaat worden geplaatst, kunnen variëren afhankelijk van de actieve website-diensten, integraties en tools die op een bepaald moment worden gebruikt. Naarmate LOQORA diensten toevoegt of bijwerkt — zoals hostingverbeteringen, CRM-integraties, agenda-platforms, analyse-tools, communicatieplatforms of automatiseringssystemen — kunnen de bijbehorende cookies dienovereenkomstig veranderen. LOQORA zal dit beleid up-to-date houden om eventuele materiële wijzigingen weer te geven."
+        },
+        {
+          "h2": "5. Diensten van derden",
+          "bodyHtml": "Sommige geïntegreerde diensten en platforms die LOQORA gebruikt, kunnen cookies plaatsen of vergelijkbare trackingtechnologieën op uw apparaat gebruiken. Deze providers opereren onder hun eigen privacy- en cookiebeleid. Categorieën van diensten van derden die cookies kunnen gebruiken zijn onder andere:<br/><br/>• Hostingproviders<br/>• CRM-systemen<br/>• Agenda-platforms<br/>• Analyse-tools<br/>• Communicatieplatforms<br/>• Automatiseringsplatforms<br/><br/>LOQORA selecteert providers die passende gegevensbeschermingsnormen handhaven, maar wij raden aan de individuele beleidsregels van elke dienst te bekijken voor volledige details."
+        },
+        {
+          "h2": "6. Cookie-toestemming",
+          "body": "Wanneer u de LOQORA-website voor het eerst bezoekt, kan een cookietoestemmingsbanner worden weergegeven waarmee u uw cookievoorkeuren kunt accepteren, weigeren of aanpassen. U kunt uw voorkeuren op elk gewenst moment wijzigen. Strikt noodzakelijke cookies kunnen niet worden uitgeschakeld, omdat ze nodig zijn voor de basiswerking van de site."
+        },
+        {
+          "h2": "7. Beheer via de browser",
+          "bodyHtml": "U kunt cookies op elk moment controleren, beperken, blokkeren of verwijderen via de instellingen van uw browser. Het proces verschilt per browser. Raadpleeg voor hulp de helpsectie van uw browser:<br/><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.google.com/chrome/answer/95647\" target=\"_blank\" rel=\"noopener noreferrer\">Google Chrome</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.mozilla.org/nl/kb/verbeterde-bescherming-tegen-volgen-firefox-bureau\" target=\"_blank\" rel=\"noopener noreferrer\">Mozilla Firefox</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.apple.com/nl-nl/guide/safari/sfri11471/mac\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Safari</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.microsoft.com/nl-nl/microsoft-edge/cookies-verwijderen-in-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Edge</a><br/><br/>Houd er rekening mee dat het uitschakelen van bepaalde cookies de functionaliteit en gebruikerservaring van de website kan beïnvloeden."
+        },
+        {
+          "h2": "8. Internationale overdrachten",
+          "body": "Sommige externe providers kunnen gegevens verwerken, inclusief cookiegegevens, buiten de Europese Economische Ruimte (EER). In dergelijke gevallen zorgt LOQORA ervoor dat passende waarborgen worden toegepast in overeenstemming met AVG-vereisten, zoals Standaardcontractuele Bedingen (SCB's) goedgekeurd door de Europese Commissie, of beroep op adequaatheidsbesluiten waar van toepassing."
+        },
+        {
+          "h2": "9. Wijzigingen in dit beleid",
+          "body": "LOQORA kan dit Cookiebeleid van tijd tot tijd bijwerken om wijzigingen in wettelijke vereisten, technologie, operationele praktijken of de op de website gebruikte diensten en integraties weer te geven. Gebruikers worden aangemoedigd om deze pagina regelmatig te bekijken. Belangrijke wijzigingen zullen waar passend worden gecommuniceerd."
+        },
+        {
+          "h2": "10. Contact",
+          "bodyHtml": "Als u vragen heeft over dit Cookiebeleid of over hoe cookies worden gebruikt op de LOQORA-website, neem dan contact met ons op:<br/><br/><a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    },
+    "notice": {
+      "title": "Juridische Kennisgeving",
+      "intro": "Deze Juridische Kennisgeving bevat de algemene informatie over de eigenaar van deze website en de voorwaarden voor het gebruik ervan, in overeenstemming met Wet 34/2002 van 11 juli inzake diensten van de informatiemaatschappij en elektronische handel (LSSI-CE), Verordening (EU) 2016/679 (AVG) en de Spaanse Organieke Wet 3/2018 inzake de bescherming van persoonsgegevens en de waarborging van digitale rechten (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Gegevens van de eigenaar",
+          "bodyHtml": "Overeenkomstig artikel 10 van Wet 34/2002 (LSSI-CE) is de eigenaar van deze website:<br/><br/>Eigenaar: Dennis Melvin Hensen<br/>NIE: X3731132A<br/>Handelsnaam: LOQORA<br/>Vestigingsplaats: Barcelona, Spanje<br/>E-mail: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Website: loqora.es"
+        },
+        {
+          "h2": "2. Doel van de website",
+          "body": "Deze website heeft tot doel de professionele activiteit van LOQORA te presenteren, de aangeboden diensten te beschrijven en een contactkanaal te bieden voor potentiële klanten en partners die geïnteresseerd zijn in operationeel advies, automatisering van bedrijfsprocessen, systeemintegratie, optimalisatie van workflows en technologische oplossingen voor bedrijven."
+        },
+        {
+          "h2": "3. Gebruiksvoorwaarden van de website",
+          "body": "De toegang tot en het gebruik van deze website verlenen de hoedanigheid van gebruiker en impliceren de volledige aanvaarding van de in deze Juridische Kennisgeving opgenomen voorwaarden. De gebruiker verbindt zich ertoe de website en de inhoud ervan te gebruiken in overeenstemming met de wet, de openbare orde en de goede trouw, en zich te onthouden van elk gedrag dat de normale werking van de site, de rechten van LOQORA of die van derden kan schaden."
+        },
+        {
+          "h2": "4. Intellectuele en industriële eigendom",
+          "body": "Alle inhoud van deze website — met inbegrip van, maar niet beperkt tot, teksten, afbeeldingen, logo's, iconen, beelden, audiovisueel materiaal, software, broncode en ontwerp — evenals de naam en het merk LOQORA, zijn eigendom van Dennis Melvin Hensen of, in voorkomend geval, van derden die toestemming hebben gegeven voor het gebruik ervan, en worden beschermd door de Spaanse en internationale wetgeving inzake intellectuele en industriële eigendom. Reproductie, distributie, publieke mededeling, bewerking of enige andere vorm van exploitatie zonder uitdrukkelijke schriftelijke toestemming van de eigenaar is verboden."
+        },
+        {
+          "h2": "5. Beperking van aansprakelijkheid",
+          "body": "LOQORA garandeert niet de continue beschikbaarheid noch de afwezigheid van fouten of onderbrekingen van de website en is niet aansprakelijk voor directe of indirecte schade die voortvloeit uit het gebruik ervan, de onmogelijkheid om er toegang toe te krijgen of het gebrek aan juistheid, volledigheid of actualiteit van de informatie. De gebruiker draagt de uitsluitende verantwoordelijkheid voor beslissingen die worden genomen op basis van de inhoud van de website."
+        },
+        {
+          "h2": "6. Externe links",
+          "body": "Deze website kan links bevatten naar websites van derden. LOQORA heeft geen controle over en is niet verantwoordelijk voor de inhoud, het privacybeleid of de werking van die externe sites. Het opnemen van dergelijke links impliceert geen enkele goedkeuring of samenwerking met de exploitanten ervan."
+        },
+        {
+          "h2": "7. Gegevensbescherming",
+          "bodyHtml": "De verwerking van persoonsgegevens via deze website voldoet aan Verordening (EU) 2016/679 (AVG) en de Spaanse Organieke Wet 3/2018 (LOPDGDD). Voor volledige informatie over hoe persoonsgegevens worden verzameld, gebruikt, bewaard en beschermd, evenals over de rechten van betrokkenen en de wijze waarop deze kunnen worden uitgeoefend, raadpleegt u ons <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Privacybeleid</a>."
+        },
+        {
+          "h2": "8. Aangeboden diensten",
+          "body": "LOQORA biedt professionele diensten op het gebied van operationeel advies, automatisering van bedrijfsprocessen, systeemintegratie, optimalisatie van workflows en technologische oplossingen voor bedrijven. De specifieke omvang, deliverables en voorwaarden van elk project worden afzonderlijk met elke klant overeengekomen in een aparte schriftelijke overeenkomst."
+        },
+        {
+          "h2": "9. Toepasselijk recht en bevoegde rechter",
+          "body": "Deze Juridische Kennisgeving wordt beheerst door Spaans recht. Voor de beslechting van geschillen die voortvloeien uit de toegang tot of het gebruik van deze website onderwerpen partijen zich uitdrukkelijk aan de rechtbanken van de stad Barcelona, Spanje, met afstand van elke andere bevoegde rechtbank, behoudens voor zover dwingende consumentenbeschermingsregels anders bepalen."
+        },
+        {
+          "h2": "10. Contactgegevens",
+          "bodyHtml": "Voor vragen, verzoeken of berichten met betrekking tot deze Juridische Kennisgeving kunt u contact opnemen met de eigenaar van de website via:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, Spanje<br/>E-mail: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    }
+  }
+}

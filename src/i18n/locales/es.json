@@ -1,0 +1,3270 @@
+{
+  "nav": {
+    "clinics": "Clínicas",
+    "hospitality": "Restaurantes",
+    "realEstate": "Inmobiliarias",
+    "how": "Cómo funciona",
+    "pricing": "Revisión Operativa Privada",
+    "faq": "FAQ",
+    "seeLiveDemo": "Ver el sistema",
+    "bookStrategy": "Revisión Operativa Privada",
+    "contactUs": "Contactar"
+  },
+  "midCta": {
+    "eyebrow": "Revisión operativa",
+    "title": "Si esto ya refleja cómo opera, hablemos.",
+    "description": "Una conversación breve y consultiva sobre su coordinación actual — donde la estructura mejoraría de forma natural. Sin presentación, sin presión.",
+    "button": "Hablemos"
+  },
+  "hero": {
+    "label": "La capa de coordinación",
+    "headline": "Claridad operativa para clínicas, restaurantes e inmobiliarias.",
+    "subtitle": "LOQORA® conecta comunicación, agenda y atención al cliente en una única capa operativa coordinada, para que tu equipo gestione el negocio y no el caos operativo.",
+    "benefits": [
+      "Comunicación sincronizada",
+      "Agenda coordinada",
+      "Continuidad operativa",
+      "Visibilidad de flujos",
+      "Operaciones diarias en calma"
+    ],
+    "ctaPrimary": "Hablemos",
+    "ctaSecondary": "Ver cómo funciona",
+    "trusted": "Conectando personas, sistemas y operaciones diarias.",
+    "panel": {
+      "title": "Hoy · Operaciones",
+      "live": "En vivo",
+      "appointments": "Citas",
+      "confirmed": "confirmadas",
+      "pending": "pendientes",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "channel": "WhatsApp confirmado",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "channel": "Recordatorio enviado · esperando respuesta",
+          "status": "pending"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "channel": "Reprogramada automáticamente",
+          "status": "reschedule"
+        },
+        {
+          "time": "16:30",
+          "name": "Marco Rossi",
+          "channel": "WhatsApp confirmado · CRM sincronizado",
+          "status": "confirmed"
+        }
+      ],
+      "sync": "CRM sincronizado",
+      "channels": "WhatsApp · Calendario · CRM"
+    },
+    "industries": "Para clínicas · inmobiliarias · hostelería",
+    "intro": "Diseñado para",
+    "pillars": {
+      "clinics": {
+        "title": "Clínicas",
+        "desc": "Citas, recordatorios y comunicación con pacientes, sincronizados."
+      },
+      "restaurants": {
+        "title": "Restaurantes",
+        "desc": "Reservas, confirmaciones y flujo de clientes sin ruido."
+      },
+      "realEstate": {
+        "title": "Inmobiliarias",
+        "desc": "Leads, visitas y seguimientos coordinados en cada canal."
+      }
+    },
+    "exploreCta": "Ver solución",
+    "impact": "Menos coordinación manual. Menos citas perdidas. Más tiempo para atender clientes."
+  },
+  "flows": {
+    "eyebrow": "Sectores",
+    "title": "Diseñado para negocios basados en citas",
+    "subtitle": "Cada workflow de LOQORA® se adapta a la realidad operativa de tu sector.",
+    "cards": {
+      "clinics": {
+        "title": "Clínicas y Salud",
+        "tags": [
+          "Confirmaciones",
+          "Recordatorios",
+          "Reprogramación",
+          "Reducción de ausencias",
+          "Flujos de recepción",
+          "Comunicación con pacientes"
+        ],
+        "desc": "Reduce citas perdidas y mejora la coordinación de pacientes sin aumentar la carga administrativa."
+      },
+      "hospitality": {
+        "title": "Hostelería y Gestión de Huéspedes",
+        "tags": [
+          "Coordinación de reservas",
+          "Comunicación con huéspedes",
+          "Confirmaciones",
+          "Organización de agenda",
+          "Experiencia del huésped",
+          "Eficiencia operativa"
+        ],
+        "desc": "Mantén reservas, comunicación con huéspedes y coordinación operativa funcionando sin problemas."
+      },
+      "realEstate": {
+        "title": "Inmobiliaria y Visitas a Propiedades",
+        "tags": [
+          "Agenda de visitas",
+          "Seguimiento de leads",
+          "Confirmaciones de comprador",
+          "Recordatorios automáticos",
+          "Coordinación de visitas",
+          "Menos trabajo manual"
+        ],
+        "desc": "Automatiza la coordinación de visitas a propiedades y reduce oportunidades perdidas por seguimiento manual."
+      }
+    }
+  },
+  "system": {
+    "title": "Un recorrido de cliente coordinado.",
+    "subtitle": "No herramientas desconectadas.",
+    "footer": "Desde el primer contacto hasta relaciones a largo plazo — conectado, automatizado y medible.",
+    "steps": {
+      "Discovery": "Descubrimiento",
+      "Contact": "Contacto",
+      "Confirmation": "Confirmación",
+      "Visit": "Visita",
+      "Followup": "Seguimiento",
+      "Retention": "Retención"
+    }
+  },
+  "problem": {
+    "eyebrow": "El problema oculto",
+    "title": "El Problema Operativo Oculto",
+    "p1": "La mayoría de negocios no pierden oportunidades por calidad o precio. Las pierden por brechas de comunicación, fricción en la agenda, respuestas tardías y flujos de trabajo fragmentados.",
+    "p2": "Estos puntos de fricción invisibles erosionan ingresos, dañan la confianza del cliente y agotan la energía del equipo — antes de que nadie se dé cuenta de qué salió mal.",
+    "p3": "LOQORA® elimina esos huecos operativos conectando comunicación, agenda, automatización y seguimiento de clientes en un único sistema inteligente.",
+    "trust": "Una imagen profesional genera confianza en tus clientes.",
+    "items": [
+      {
+        "title": "Citas perdidas y no-shows",
+        "desc": "Cada cita perdida significa tiempo perdido, ingresos perdidos e ineficiencia operativa."
+      },
+      {
+        "title": "Confirmaciones manuales y comunicación repetitiva",
+        "desc": "Tu equipo pierde horas valiosas repitiendo las mismas confirmaciones, recordatorios y mensajes de seguimiento en lugar de centrarse en clientes y crecimiento."
+      },
+      {
+        "title": "Leads cualificados que pierden interés",
+        "desc": "Los clientes potenciales suelen desaparecer porque las respuestas, el seguimiento o la agenda no fueron lo bastante rápidos."
+      },
+      {
+        "title": "Agendas desorganizadas y cambios de última hora",
+        "desc": "Reservas duplicadas, cancelaciones y calendarios fragmentados generan estrés innecesario y reducen el control operativo."
+      },
+      {
+        "title": "Oportunidades de respuesta retrasadas",
+        "desc": "Las empresas pierden oportunidades valiosas simplemente porque otra empresa respondió más rápido y de forma más consistente."
+      },
+      {
+        "title": "Comunicación y datos dispersos en plataformas",
+        "desc": "Formularios web, WhatsApp, email, redes sociales y plataformas de reservas a menudo funcionan por separado, creando confusión y una gestión de cliente desconectada."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Flujo operativo",
+    "title": "Cómo funciona LOQORA®",
+    "subtitle": "Desde las solicitudes entrantes hasta las citas confirmadas, los seguimientos automáticos y la claridad operativa.",
+    "step": "PASO",
+    "steps": [
+      {
+        "title": "Solicitud entrante",
+        "desc": "Consultas desde la web, WhatsApp, Instagram, email o teléfono entran al sistema."
+      },
+      {
+        "title": "Calificación inteligente",
+        "desc": "LOQORA® organiza, prioriza y enruta cada solicitud de forma automática."
+      },
+      {
+        "title": "Comunicación con el cliente",
+        "desc": "Confirmaciones, recordatorios y seguimientos automáticos sin trabajo manual."
+      },
+      {
+        "title": "Sincronización de agenda y equipo",
+        "desc": "Citas, horarios y coordinación interna permanecen sincronizados."
+      },
+      {
+        "title": "Visibilidad operativa",
+        "desc": "Su negocio funciona con menos cuellos de botella, menos no-shows y mejor experiencia del cliente."
+      }
+    ],
+    "kpis": [
+      {
+        "value": "−68%",
+        "label": "Coordinación manual"
+      },
+      {
+        "value": "3,4×",
+        "label": "Respuestas más rápidas"
+      },
+      {
+        "value": "+27%",
+        "label": "Más citas confirmadas"
+      }
+    ]
+  },
+  "demo": {
+    "eyebrow": "Demo en vivo VisitFlow",
+    "title": "Diseñado para agentes. Adoptado desde el primer día.",
+    "subtitle": "WhatsApp, llamadas, mapas y CRM con un solo toque. Pensado para que cualquier agente — junior o sénior — lo domine en minutos.",
+    "tabs": {
+      "today": "Visitas de hoy",
+      "upcoming": "Próximas",
+      "confirmed": "Confirmadas",
+      "pending": "Pendientes",
+      "reschedule": "Reprogramar",
+      "collaboration": "Colaboración"
+    },
+    "status": {
+      "confirmed": "Confirmada",
+      "pending": "Pendiente",
+      "reschedule": "Reprogramar",
+      "collaboration": "Colaboración"
+    },
+    "empty": "Sin visitas en esta vista.",
+    "connected": "Conectado:"
+  },
+  "workflow": {
+    "eyebrow": "Flujo en vivo",
+    "title": "Ve LOQORA® en acción",
+    "subtitle": "Flujos operativos reales diseñados para reducir citas perdidas, automatizar la comunicación y simplificar la coordinación.",
+    "states": {
+      "pending": "Cita",
+      "reminder": "Recordatorio",
+      "waiting": "En espera",
+      "confirmed": "Confirmada"
+    },
+    "dashboard": {
+      "today": "Hoy · Operaciones",
+      "title": "Citas",
+      "confirmed": "Confirmadas",
+      "pending": "Pendientes",
+      "activity": "Actividad",
+      "synced": "Sincronizado",
+      "row1desc": "09:30 · Revisión · WhatsApp confirmado",
+      "row2desc": "11:00 · Consulta · esperando respuesta",
+      "row3desc": "13:15 · Reprogramada automáticamente",
+      "row4desc": "16:30 · CRM sincronizado",
+      "live": "En vivo"
+    },
+    "activity": {
+      "confirmation": "Confirmación enviada",
+      "reminder": "Recordatorio enviado",
+      "calendar": "Calendario actualizado",
+      "crm": "CRM sincronizado"
+    },
+    "phone": {
+      "label": "Experiencia del cliente · WhatsApp"
+    },
+    "micro": {
+      "confirmation": "Confirmación enviada",
+      "reminder": "Recordatorio automático",
+      "sync": "Agenda sincronizada",
+      "crm": "CRM actualizado",
+      "confirmed": "Cita confirmada"
+    },
+    "badge": {
+      "live": "En vivo",
+      "confirmed": "Confirmada",
+      "updating": "Actualizando",
+      "reminderSent": "Recordatorio enviado",
+      "pending": "Pendiente",
+      "new": "Nuevo"
+    },
+    "feed": {
+      "reminder": "Recordatorio enviado a Marta García",
+      "confirmed": "Marta García confirmó la cita",
+      "updated": "Estado de la cita actualizado"
+    },
+    "chat": {
+      "today": "HOY",
+      "encryption": "🔒 Los mensajes están cifrados de extremo a extremo.",
+      "online": "en línea",
+      "botName": "Clínica Barcelona",
+      "greetingPre": "Hola Marta 👋 Te recordamos tu cita de hoy a las ",
+      "greetingPost": ".",
+      "replyHelp": "Responde abajo para confirmar o reprogramar.",
+      "confirm": "Confirmar",
+      "reschedule": "Reprogramar",
+      "cancel": "Cancelar",
+      "userReply": "Confirmar ✅",
+      "confirmedTitle": "Cita confirmada",
+      "confirmedDesc": "Te esperamos hoy a las 09:30.",
+      "placeholder": "Mensaje"
+    }
+  },
+  "stack": {
+    "eyebrow": "Stack de automatización",
+    "title": "Sistemas inteligentes. Construidos para empresas modernas.",
+    "subtitle": "LOQORA® desarrolla sistemas de automatización orientados al futuro, construidos sobre tecnologías modernas y plataformas digitales líderes — en evolución continua con la forma en que las empresas se comunican, se organizan y crecen.",
+    "items": {
+      "Database": "Base de datos",
+      "Automation": "Automatización",
+      "CRM": "CRM",
+      "Schedule": "Agenda",
+      "Messaging": "Mensajería",
+      "AI": "IA"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Niveles operativos",
+    "title": "Sistemas operativos diseñados a la medida de tu negocio",
+    "subtitle": "Cada implementación de LOQORA® se adapta a la realidad operativa de tu empresa.",
+    "mostChosen": "Más elegido",
+    "tiers": [
+      {
+        "name": "Operaciones Esenciales",
+        "audienceLabel": "Diseñado para",
+        "audience": "Equipos pequeños y negocios en crecimiento",
+        "summary": "Aporta estructura y calma a las citas y la comunicación con el cliente.",
+        "focus": [
+          "Automatización de citas",
+          "Confirmaciones y recordatorios automáticos",
+          "Organización operativa",
+          "Menos coordinación manual"
+        ],
+        "cta": "Hablar de este nivel"
+      },
+      {
+        "name": "Crecimiento Coordinado",
+        "audienceLabel": "Diseñado para",
+        "audience": "Negocios con flujos operativos más amplios",
+        "summary": "Coordina canales, equipos y flujos en una sola capa operativa.",
+        "focus": [
+          "Comunicación multicanal",
+          "Sincronización con CRM",
+          "Coordinación interna del equipo",
+          "Visibilidad del flujo de trabajo",
+          "Organización estructurada del equipo"
+        ],
+        "cta": "Hablar de este nivel"
+      },
+      {
+        "name": "Capa Operativa Completa",
+        "audienceLabel": "Diseñado para",
+        "audience": "Clínicas premium, agencias y negocios de servicios modernos",
+        "summary": "Un ecosistema operativo totalmente conectado, adaptado a tu negocio.",
+        "focus": [
+          "Ecosistema operativo totalmente conectado",
+          "Automatización avanzada de flujos",
+          "Analítica y visibilidad operativa",
+          "Infraestructura operativa escalable",
+          "Optimización operativa continua"
+        ],
+        "cta": "Hablar con el equipo"
+      }
+    ],
+    "comparison": {
+      "label": "Resultados operativos",
+      "items": [
+        "Respuestas más rápidas",
+        "Menos no-shows",
+        "Menor carga de coordinación",
+        "Mejor experiencia del cliente",
+        "Visibilidad operativa",
+        "Flujos escalables"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Onboarding consultivo",
+      "title": "Hablemos",
+      "subtitle": "Analizamos tu flujo operativo actual e identificamos dónde LOQORA® genera mayor impacto.",
+      "button": "Hablemos",
+      "note": "Implementación a medida · Sin permanencia"
+    }
+  },
+  "ecosystemTransition": {
+    "title": "Un flujo operativo. Múltiples sistemas conectados.",
+    "subtitle": "LOQORA® sincroniza la comunicación, la agenda y la coordinación operativa entre las herramientas que tu negocio ya utiliza."
+  },
+  "roi": {
+    "eyebrow": "Resultados operativos",
+    "title": "Eficiencia operativa que los equipos realmente sienten",
+    "subtitle": "LOQORA® está diseñado para reducir la coordinación manual, mejorar los flujos de comunicación y recuperar tiempo operativo en negocios basados en citas.",
+    "blocks": [
+      {
+        "title": "Recupera horas operativas",
+        "desc": "Reduce la coordinación manual repetitiva relacionada con confirmaciones, recordatorios y actualizaciones de agenda.",
+        "impact": "Menos tiempo en coordinación repetitiva."
+      },
+      {
+        "title": "Reduce citas perdidas",
+        "desc": "Los recordatorios y confirmaciones automatizadas ayudan a las empresas a mejorar la fiabilidad de las citas y la consistencia de la agenda.",
+        "impact": "Menos no-shows y agenda más fluida."
+      },
+      {
+        "title": "Mejora la experiencia del cliente",
+        "desc": "Los clientes reciben comunicación, confirmaciones y actualizaciones puntuales de forma automática.",
+        "impact": "Comunicación más profesional y consistente."
+      },
+      {
+        "title": "Reduce el estrés operativo",
+        "desc": "LOQORA® ayuda a los equipos a gestionar citas, comunicación y flujos de agenda con mayor visibilidad y menos fricción.",
+        "impact": "Más claridad en las operaciones diarias."
+      }
+    ],
+    "compare": {
+      "title": "Antes y después de LOQORA®",
+      "subtitle": "Una visión más clara de cómo evolucionan los flujos operativos.",
+      "withoutLabel": "Sin LOQORA®",
+      "withLabel": "Con LOQORA®",
+      "without": [
+        "Recordatorios manuales",
+        "Confirmaciones perdidas",
+        "Confusión en la agenda",
+        "Seguimiento inconsistente",
+        "Comunicación fragmentada"
+      ],
+      "with": [
+        "Coordinación automatizada",
+        "Agenda sincronizada",
+        "Visibilidad centralizada",
+        "Comunicación más fluida",
+        "Claridad operativa"
+      ],
+      "footer": "Diseñado en torno a flujos reales de negocio — no promesas abstractas de software."
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Confían las mejores agencias",
+    "title": "La elección de las agencias que no tienen tiempo que perder.",
+    "subtitle": "Desde brokers boutique hasta grupos multioficina — Visit Flow es la ventaja silenciosa detrás de sus mejores meses.",
+    "items": [
+      {
+        "name": "Laura Fernández",
+        "role": "Fundadora · Casa Premium Barcelona",
+        "quote": "Redujimos los no-shows a más de la mitad en el primer mes. Por fin nuestros agentes llegan a las visitas preparados, puntuales y con el cliente correcto."
+      },
+      {
+        "name": "Marco Bianchi",
+        "role": "Agente Sénior · Milano Living",
+        "quote": "Es como tener un asistente silencioso detrás de cada agente. Mi pipeline por fin está bajo control y cierro más visitas que nunca."
+      },
+      {
+        "name": "Sophie Laurent",
+        "role": "Directora · Paris Real Estate Group",
+        "quote": "Visit Flow es el primer sistema que entiende de verdad cómo trabaja una agencia. Dejamos de perder valoraciones de vendedor por seguimientos lentos."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Reserva tu demo privada",
+    "title": "Ve exactamente cómo Visit Flow encaja en tu agencia.",
+    "subtitle": "Una sesión liderada por los fundadores, adaptada a tu cartera, tus portales y la forma en que ya trabajan tus agentes — sin discurso genérico.",
+    "bullets": [
+      "Sesión privada de 30 minutos con nuestro equipo",
+      "Demostración en vivo adaptada a tu agencia",
+      "Proyección de ROI personalizada para tu volumen de visitas",
+      "Sin diapositivas, sin presión — solo claridad"
+    ],
+    "integration": "Integración Calendly + Airtable + Make lista — tu envío del formulario activa todo el flujo de seguimiento.",
+    "successTitle": "Estás en buenas manos.",
+    "successBody": "Nuestro equipo te contactará personalmente por WhatsApp y email en menos de 24 horas para agendar tu demo privada.",
+    "fields": {
+      "name": "Nombre",
+      "namePh": "Tu nombre completo",
+      "agency": "Agencia",
+      "agencyPh": "Tu agencia",
+      "email": "Email",
+      "emailPh": "tu@agencia.com",
+      "phone": "Teléfono",
+      "phonePh": "+34 ...",
+      "volume": "Volumen mensual de visitas",
+      "volumePh": "Selecciona volumen"
+    },
+    "volumes": {
+      "lt50": "Menos de 50 / mes",
+      "50_200": "50 – 200 / mes",
+      "200_500": "200 – 500 / mes",
+      "gt500": "500+ / mes"
+    },
+    "submit": "Reservar Demo",
+    "sending": "Enviando...",
+    "talkSales": "Hablar con Ventas",
+    "consent": "Al enviar, aceptas ser contactado por email, WhatsApp o teléfono.",
+    "toastSuccess": "Gracias — nuestro equipo te contactará en menos de 24h.",
+    "toastError": "Por favor, revisa el formulario"
+  },
+  "finalCta": {
+    "eyebrow": "Coordinación operativa",
+    "title": "Cada empresa moderna depende de la coordinación operativa",
+    "subtitle": "LOQORA® ayuda a estructurar la comunicación, la agenda y los flujos de trabajo en una única capa operativa conectada.",
+    "visualEyebrow": "Capa operativa conectada",
+    "visualSubtitle": "Comunicación · Agenda · Flujos de trabajo",
+    "visualStatus": "Sincronizado",
+    "liveStates": [
+      "Cita confirmada",
+      "Recordatorio enviado",
+      "Flujo de trabajo sincronizado",
+      "Cliente respondió",
+      "Agenda actualizada"
+    ],
+    "ctaEyebrow": "Revisión Operativa Privada",
+    "ctaTitle": "Si esto le resulta familiar, hablemos.",
+    "ctaBody": "Una conversación breve y consultiva sobre su operativa actual — y sobre dónde una mejor coordinación podría generar mejoras inmediatas.",
+    "ctaPrimary": "Hablemos",
+    "ctaSecondary": "Explorar escenarios operativos",
+    "ctaSmallLine": "Sin presión. Sin venta agresiva.",
+    "trustTitle": "Qué ocurre después de solicitarla",
+    "trustSteps": [
+      {
+        "title": "Análisis operativo.",
+        "desc": "Mapeamos su comunicación, agenda y puntos de flujo de trabajo actuales."
+      },
+      {
+        "title": "Evaluación de flujos.",
+        "desc": "Identificamos dónde se rompe la coordinación y dónde se pierde tiempo."
+      },
+      {
+        "title": "Guía de implementación.",
+        "desc": "Un plan estructurado adaptado a su operación — sin obligación."
+      }
+    ],
+    "trustFooter": "Consultivo · Confidencial · Sin presión comercial",
+    "closing": "LOQORA® — la capa de coordinación operativa para empresas de servicios modernas. Infraestructura silenciosa para la comunicación, la agenda y la continuidad operativa."
+  },
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Preguntas que suelen hacer las empresas",
+    "subtitle": "LOQORA® está diseñado para simplificar la coordinación operativa — no para añadir complejidad.",
+    "items": [
+      {
+        "q": "¿Qué tan difícil es implementar LOQORA®?",
+        "a": "LOQORA® está diseñado para adaptarse a las operaciones existentes. No pedimos a las empresas que reconstruyan su forma de trabajar. En su lugar, LOQORA® crea puentes operativos entre la comunicación, la agenda y los flujos diarios, ayudando a los equipos a mantenerse coordinados con menos fricción y mayor claridad."
+      },
+      {
+        "q": "¿LOQORA® reemplaza nuestras herramientas actuales?",
+        "a": "Normalmente no. LOQORA® conecta las herramientas que las empresas ya utilizan y las ayuda a funcionar juntas de forma más efectiva. El objetivo es una mejor coordinación, no reemplazar sistemas que ya funcionan."
+      },
+      {
+        "q": "¿Los clientes pueden comunicarse por su canal preferido?",
+        "a": "Sí. LOQORA® ayuda a las empresas a coordinar la comunicación entre canales como WhatsApp, SMS y email, manteniendo la visibilidad operativa en un solo lugar."
+      },
+      {
+        "q": "¿Para qué empresas está diseñado LOQORA®?",
+        "a": "LOQORA® está diseñado para empresas donde las citas, la comunicación y el seguimiento impactan directamente en la experiencia del cliente y el rendimiento operativo. Esto incluye clínicas, restaurantes, agencias inmobiliarias y otros negocios de servicios."
+      },
+      {
+        "q": "¿Esto reducirá la coordinación manual de mi equipo?",
+        "a": "Ese es exactamente el objetivo. LOQORA® reduce el trabajo de coordinación repetitivo para que los equipos dediquen menos tiempo a perseguir confirmaciones y más tiempo a centrarse en los clientes y las operaciones diarias."
+      },
+      {
+        "q": "¿Qué tan rápido pueden operar los flujos de trabajo?",
+        "a": "Cada empresa es diferente, pero las mejoras operativas suelen ser visibles rápidamente una vez que los flujos de comunicación, agenda y seguimiento comienzan a funcionar juntos de forma coordinada."
+      },
+      {
+        "q": "¿Qué resultados suelen notar primero las empresas?",
+        "a": "La mayoría de las empresas notan primero tiempos de respuesta más rápidos, menos citas perdidas, menos coordinación manual y una experiencia de cliente más consistente. A medida que la comunicación y la agenda se coordinan mejor, los equipos ganan mayor claridad y control operativo."
+      },
+      {
+        "q": "¿Por qué no contratar simplemente a otro empleado?",
+        "a": "Contratar más personas suele aumentar la complejidad de la coordinación. LOQORA® ayuda a los equipos existentes a operar de forma más eficiente antes de que sea necesario personal adicional."
+      }
+    ],
+    "trust": {
+      "title": "Diseñado para desafíos operativos reales",
+      "desc": "LOQORA® está diseñado en torno a los desafíos operativos reales que enfrentan las empresas modernas — reduciendo fricción, mejorando la comunicación y ayudando a los equipos a trabajar con mayor claridad."
+    }
+  },
+  "footer": {
+    "statement": "La capa de coordinación operativa para negocios de servicios modernos.",
+    "rights": "Todos los derechos reservados.",
+    "tagline": "Coordinación operativa que mejora silenciosamente cómo operan los negocios modernos.",
+    "getStarted": "Empieza ahora",
+    "whatsapp": "Chatea por WhatsApp",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "terms": "Términos",
+    "col": {
+      "industriesTitle": "Sectores",
+      "platformTitle": "Plataforma",
+      "companyTitle": "Empresa"
+    }
+  },
+  "industrySwitch": {
+    "eyebrow": "Pensado para tu sector",
+    "title": "Una plataforma. Adaptada a cómo opera realmente tu negocio.",
+    "subtitle": "Cambia entre sectores para ver cómo LOQORA® adapta paneles, comunicación y agenda a flujos operativos reales.",
+    "tabs": {
+      "clinics": "Clínicas",
+      "hospitality": "Hostelería",
+      "realEstate": "Inmobiliaria"
+    },
+    "live": "En vivo",
+    "synced": "Sincronizado",
+    "viaWhatsapp": "Automatizado · WhatsApp",
+    "delivered": "Entregado",
+    "routed": "Enviado a recepción",
+    "status": {
+      "confirmed": "Confirmado",
+      "pending": "Pendiente",
+      "reschedule": "Reprogramado"
+    },
+    "clinics": {
+      "dashboardEyebrow": "Hoy · Operativa de pacientes",
+      "dashboardTitle": "Citas de pacientes",
+      "phoneLabel": "Paciente · Anna Müller",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "detail": "Revisión · confirmada por WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "10:15",
+          "name": "Pedro García",
+          "detail": "Seguimiento · recordatorio enviado",
+          "status": "pending"
+        },
+        {
+          "time": "11:45",
+          "name": "Sophie Laurent",
+          "detail": "Reprogramada a las 16:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "14:00",
+          "name": "Marco Rossi",
+          "detail": "Consulta · CRM sincronizado",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hola Anna, le recordamos su cita mañana a las 09:30. Responda 1 para confirmar o 2 para reprogramar."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Confirmado. Le esperamos mañana a las 09:30. Gracias."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−42%",
+          "label": "Ausencias",
+          "sub": "últimos 30 días"
+        },
+        {
+          "value": "6.2h",
+          "label": "Recuperadas",
+          "sub": "por semana"
+        },
+        {
+          "value": "98%",
+          "label": "Confirmadas",
+          "sub": "recordatorios auto."
+        }
+      ]
+    },
+    "hospitality": {
+      "dashboardEyebrow": "Hoy · Operativa de huéspedes",
+      "dashboardTitle": "Reservas",
+      "phoneLabel": "Huésped · Laura Bianchi",
+      "rows": [
+        {
+          "time": "12:30",
+          "name": "Laura Bianchi · mesa para 4",
+          "detail": "Confirmada · franja de llegada enviada",
+          "status": "confirmed"
+        },
+        {
+          "time": "13:15",
+          "name": "Henrik Olsen · check-in suite",
+          "detail": "Mensaje de pre-llegada enviado",
+          "status": "pending"
+        },
+        {
+          "time": "19:00",
+          "name": "Carla Mendes · mesa para 2",
+          "detail": "Movida a 19:30 · huésped notificado",
+          "status": "reschedule"
+        },
+        {
+          "time": "20:45",
+          "name": "James Carter · mesa para 6",
+          "detail": "Confirmada · solicitud registrada",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hola Laura, su mesa para 4 está confirmada hoy a las 12:30. Responda 1 para confirmar o 2 para cambiar."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Gracias. Su mesa está lista. Le esperamos."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−38%",
+          "label": "Ausencias",
+          "sub": "mesas y suites"
+        },
+        {
+          "value": "4.8h",
+          "label": "Recuperadas",
+          "sub": "por semana"
+        },
+        {
+          "value": "95%",
+          "label": "Confirmadas",
+          "sub": "antes de la llegada"
+        }
+      ]
+    },
+    "realEstate": {
+      "dashboardEyebrow": "Hoy · Visitas",
+      "dashboardTitle": "Visitas a inmuebles",
+      "phoneLabel": "Comprador · Daniel Martín",
+      "rows": [
+        {
+          "time": "10:00",
+          "name": "Daniel Martín · Calle Aragó 280",
+          "detail": "Visita confirmada por WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:30",
+          "name": "Emma Schneider · Av. Diagonal 411",
+          "detail": "Recordatorio enviado · sin respuesta",
+          "status": "pending"
+        },
+        {
+          "time": "13:00",
+          "name": "Luca Romano · Passeig de Gràcia 78",
+          "detail": "Reprogramada al jueves 17:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "17:30",
+          "name": "Sara Johansson · Carrer Balmes 145",
+          "detail": "Visita confirmada · agente asignado",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hola Daniel, su visita en Calle Aragó 280 es hoy a las 10:00. Responda 1 para confirmar o 2 para reprogramar."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Confirmado. Su agente Marc le esperará en la entrada."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−45%",
+          "label": "Ausencias",
+          "sub": "en visitas"
+        },
+        {
+          "value": "7.4h",
+          "label": "Recuperadas",
+          "sub": "agente / semana"
+        },
+        {
+          "value": "+31%",
+          "label": "Seguimiento",
+          "sub": "tasa de cierre"
+        }
+      ]
+    }
+  },
+  "trust": {
+    "eyebrow": "Confianza",
+    "title": "Diseñado en torno a desafíos operativos reales",
+    "subtitle": "LOQORA® está diseñado para simplificar la coordinación, reducir la fricción y apoyar la realidad operativa diaria de las empresas modernas.",
+    "principles": [
+      {
+        "title": "Diseñado para la claridad operativa",
+        "desc": "LOQORA® ayuda a las empresas a organizar confirmaciones, recordatorios y flujos de programación de una manera más estructurada y visible."
+      },
+      {
+        "title": "Diseñado para reducir la fricción",
+        "desc": "La comunicación automatizada y la coordinación de flujos de trabajo reducen las tareas operativas repetitivas y el seguimiento manual innecesario."
+      },
+      {
+        "title": "Centrado en la usabilidad real",
+        "desc": "LOQORA® está diseñado en torno a flujos de trabajo operativos prácticos que las empresas ya comprenden y utilizan a diario."
+      },
+      {
+        "title": "Automatización centrada en el ser humano",
+        "desc": "La automatización debe mejorar la comunicación y la claridad operativa, no eliminar la experiencia humana."
+      }
+    ],
+    "microLabel": "Nuestra filosofía",
+    "microText": "LOQORA® no está diseñado como software futurista. Está diseñado como una capa operativa práctica que las empresas pueden usar realmente cada día."
+  },
+  "daily": {
+    "eyebrow": "Dentro del día operativo",
+    "title": "Un día operativo más fluido",
+    "subtitle": "LOQORA® ayuda a las empresas a coordinar citas, comunicación y flujos de agenda con menos fricción y mayor claridad operativa.",
+    "footer": "Un día más tranquilo, organizado en torno a lo que realmente importa — tus clientes y tu equipo.",
+    "moments": {
+      "morning": {
+        "label": "Mañana",
+        "title": "Citas ya confirmadas",
+        "desc": "Los clientes reciben automáticamente confirmaciones y recordatorios antes de que comience el día.",
+        "feeling": "Un inicio de día organizado."
+      },
+      "midday": {
+        "label": "Mediodía",
+        "title": "La comunicación sigue coordinada",
+        "desc": "Actualizaciones de agenda, recordatorios y comunicación de seguimiento continúan automáticamente durante el día.",
+        "feeling": "Menos interrupciones y menos coordinación manual."
+      },
+      "afternoon": {
+        "label": "Tarde",
+        "title": "Menos cuellos de botella operativos",
+        "desc": "Los equipos dedican menos tiempo a perseguir confirmaciones y gestionar tareas de agenda repetitivas.",
+        "feeling": "Operaciones más tranquilas y mejor continuidad de flujo."
+      },
+      "evening": {
+        "label": "Fin del día",
+        "title": "Más claridad en las operaciones",
+        "desc": "Citas, comunicación y actividad del flujo permanecen visibles y organizadas desde una sola vista operativa.",
+        "feeling": "Control, visibilidad y menos estrés."
+      }
+    },
+    "morning": {
+      "eyebrow": "Hoy · Operaciones",
+      "dashboardTitle": "Agenda de la mañana",
+      "confirmed": "confirmadas",
+      "pending": "pendiente",
+      "synced": "Calendario sincronizado durante la noche",
+      "ready": "Listo para el día",
+      "r1": "Revisión · WhatsApp confirmado",
+      "r2": "Consulta · recordatorio entregado",
+      "r3": "Seguimiento · esperando respuesta",
+      "r4": "Consulta · CRM sincronizado"
+    },
+    "midday": {
+      "client": "Sophie Laurent",
+      "via": "Automatizado · WhatsApp",
+      "activity": "Actividad en vivo",
+      "b1": "Hola Sophie, tu cita es hoy a las 14:00. Responde 1 para confirmar o 2 para reprogramar.",
+      "b2": "2 — ¿podemos moverla a las 16:00?",
+      "b3": "Hecho. Movida a las 16:00 — ¡nos vemos entonces!",
+      "a1": "Confirmación entregada",
+      "a2": "Agenda actualizada · 16:00",
+      "a3": "Recordatorio en cola · 1h antes"
+    },
+    "afternoon": {
+      "s1": "Completadas",
+      "s1sub": "esta tarde",
+      "s2": "Pendientes",
+      "s2sub": "esperando respuesta",
+      "s3": "Confirmación",
+      "s3sub": "tasa de hoy",
+      "chart": "Tareas pendientes · hora por hora",
+      "trend": "tendencia a la baja",
+      "note": "La coordinación repetitiva disminuye en silencio a medida que avanza el día."
+    },
+    "evening": {
+      "title": "Fin del día · Resumen operativo",
+      "logs": "Actividad de hoy",
+      "k1": "Agendadas",
+      "k2": "Completadas",
+      "k3": "Confirmadas",
+      "k4": "Recuperadas",
+      "l1": "Todas las citas cerradas",
+      "l2": "Calendario de mañana sincronizado",
+      "l3": "Mensajes de seguimiento en cola"
+    }
+  },
+  "transform": {
+    "eyebrow": "Transformación operativa",
+    "title": "Del caos operativo al flujo operativo",
+    "subtitle": "LOQORA® ayuda a las empresas a reducir la fricción en citas, comunicación y flujos de programación.",
+    "before": {
+      "label": "Antes",
+      "tag": "Fragmentado",
+      "title": "Sin flujos coordinados",
+      "description": "Las operaciones dependen del seguimiento manual, mensajes dispersos y coordinación reactiva entre el equipo.",
+      "items": {
+        "b1": {
+          "title": "Recordatorios manuales",
+          "note": "Enviados uno a uno, a menudo olvidados."
+        },
+        "b2": {
+          "title": "Confirmaciones perdidas",
+          "note": "Sin un estado claro en la agenda."
+        },
+        "b3": {
+          "title": "Comunicación fragmentada",
+          "note": "Hilos repartidos entre teléfono, email y chat."
+        },
+        "b4": {
+          "title": "Seguimiento repetitivo",
+          "note": "El equipo persiguiendo las mismas respuestas."
+        },
+        "b5": {
+          "title": "Interrupciones operativas",
+          "note": "Los cambios rompen el flujo de trabajo."
+        }
+      },
+      "stats": {
+        "pending": {
+          "value": "32%",
+          "label": "Acciones pendientes"
+        },
+        "missed": {
+          "value": "1 de 5",
+          "label": "Confirmaciones perdidas"
+        },
+        "delays": {
+          "value": "+18m",
+          "label": "Coordinación diaria"
+        }
+      }
+    },
+    "after": {
+      "label": "Con LOQORA®",
+      "tag": "Sincronizado",
+      "title": "Con operaciones coordinadas",
+      "description": "Confirmaciones, recordatorios y actualizaciones fluyen automáticamente — tu equipo trabaja con claridad, sin presión.",
+      "items": {
+        "a1": {
+          "title": "Confirmaciones automáticas",
+          "note": "Enviadas a tiempo, todo en una vista."
+        },
+        "a2": {
+          "title": "Comunicación centralizada",
+          "note": "Cada conversación en un único hilo operativo."
+        },
+        "a3": {
+          "title": "Programación sincronizada",
+          "note": "Calendarios y recordatorios siempre alineados."
+        },
+        "a4": {
+          "title": "Estado claro del flujo",
+          "note": "Cada cita visible y actualizada."
+        },
+        "a5": {
+          "title": "Coordinación más calmada",
+          "note": "Menos interrupciones, operaciones fluidas."
+        }
+      },
+      "stats": {
+        "confirmed": {
+          "value": "94%",
+          "label": "Confirmadas a tiempo"
+        },
+        "saved": {
+          "value": "−7h",
+          "label": "Coordinación semanal"
+        },
+        "clarity": {
+          "value": "100%",
+          "label": "Claridad operativa"
+        }
+      }
+    },
+    "moments": {
+      "m1": "Confirmación enviada automáticamente a las 09:12",
+      "m2": "Cita actualizada en todo el equipo al instante",
+      "m3": "Recordatorio entregado a tiempo — sin acción manual",
+      "m4": "Calendario sincronizado — menos acciones pendientes"
+    }
+  },
+  "why": {
+    "eyebrow": "Por qué LOQORA®",
+    "title": "Por qué LOQORA® se siente diferente",
+    "subtitle": "Diseñado en torno a la claridad operativa, la coordinación fluida y los flujos de trabajo reales del negocio.",
+    "principles": {
+      "operations": {
+        "eyebrow": "Realidad operativa",
+        "title": "Construido en torno a operaciones reales",
+        "description": "LOQORA® está diseñado en torno a los retos diarios de coordinación que las empresas realmente afrontan — citas, recordatorios, comunicación y continuidad de la agenda."
+      },
+      "clarity": {
+        "eyebrow": "Menos complejidad",
+        "title": "Claridad operativa sobre complejidad",
+        "description": "En lugar de añadir más ruido de software, LOQORA® ayuda a las empresas a organizar la comunicación y la coordinación de forma más simple y visible."
+      },
+      "human": {
+        "eyebrow": "Tono humano",
+        "title": "Automatización que se siente humana",
+        "description": "Los flujos de comunicación se mantienen claros, naturales y cercanos al cliente, reduciendo la presión operativa repetitiva sobre los equipos."
+      },
+      "longterm": {
+        "eyebrow": "Flujo sostenible",
+        "title": "Diseñado para el flujo operativo a largo plazo",
+        "description": "LOQORA® se centra en una coordinación operativa sostenible, no en automatización pasajera."
+      }
+    },
+    "micro": {
+      "eyebrow": "Menos ruido, más flujo",
+      "statement": "LOQORA® está diseñado para reducir el ruido operativo y que las empresas puedan centrarse en la coordinación, el servicio y la continuidad diaria del trabajo.",
+      "tags": {
+        "a": "Claridad operativa",
+        "b": "Coordinación fluida",
+        "c": "Continuidad a largo plazo"
+      }
+    }
+  },
+  "os": {
+    "eyebrow": "Capa operativa",
+    "title": "La capa operativa detrás de empresas más fluidas",
+    "subtitle": "LOQORA® ayuda a las empresas a coordinar citas, comunicación y flujos operativos a través de un único sistema conectado.",
+    "hub": {
+      "label": "Núcleo operativo",
+      "status": "Sincronizado"
+    },
+    "nodes": {
+      "appointments": "Citas",
+      "reminders": "Recordatorios",
+      "confirmations": "Confirmaciones",
+      "whatsapp": "WhatsApp",
+      "crm": "Sincronización CRM",
+      "scheduling": "Agenda",
+      "visibility": "Visibilidad",
+      "team": "Equipo"
+    },
+    "principles": {
+      "connected": {
+        "title": "Flujos operativos conectados",
+        "description": "Las citas, la comunicación y los flujos de agenda permanecen coordinados a través de una estructura operativa única."
+      },
+      "fragmentation": {
+        "title": "Menos fragmentación operativa",
+        "description": "LOQORA® ayuda a reducir la comunicación dispersa y las tareas de coordinación repetitivas."
+      },
+      "visibility": {
+        "title": "Visibilidad continua del flujo",
+        "description": "La actividad operativa se mantiene visible y organizada en citas, recordatorios y flujos de agenda."
+      },
+      "continuity": {
+        "title": "Diseñado para la continuidad operativa",
+        "description": "LOQORA® apoya unas operaciones diarias más fluidas con comunicación sincronizada y coordinación de flujos."
+      }
+    },
+    "micro": "LOQORA® está diseñado para coordinar discretamente los flujos operativos para que las empresas puedan centrarse en el servicio, la comunicación y las operaciones diarias."
+  },
+  "regain": {
+    "eyebrow": "Beneficios operativos",
+    "title": "Lo que las empresas recuperan con LOQORA®",
+    "subtitle": "Una mejor coordinación crea operaciones más calmadas, flujos más claros y un ritmo de negocio más consistente.",
+    "blocks": {
+      "time": {
+        "title": "Tiempo operativo recuperado",
+        "description": "Reduce las tareas repetitivas de coordinación de confirmaciones, recordatorios y cambios en la agenda.",
+        "feeling": "Menos tiempo perdido en coordinación repetitiva."
+      },
+      "communication": {
+        "title": "Comunicación más clara",
+        "description": "Los clientes se mantienen informados automáticamente con recordatorios, confirmaciones y actualizaciones coordinadas.",
+        "feeling": "Menos fricción en la comunicación."
+      },
+      "visibility": {
+        "title": "Más visibilidad operativa",
+        "description": "Citas, actividad del flujo y comunicación permanecen visibles en una única vista operativa.",
+        "feeling": "Mayor control y claridad."
+      },
+      "bottlenecks": {
+        "title": "Menos cuellos de botella diarios",
+        "description": "LOQORA® ayuda a reducir interrupciones en la agenda y la coordinación fragmentada.",
+        "feeling": "Menos presión operativa."
+      },
+      "rhythm": {
+        "title": "Ritmo de negocio más calmado",
+        "description": "Flujos más coordinados crean operaciones diarias más fluidas para equipos, clientes y agendas.",
+        "feeling": "Un día operativo más calmado y organizado."
+      }
+    },
+    "micro": {
+      "eyebrow": "La sensación",
+      "statement": "Cuando los flujos operativos se vuelven más claros, las empresas recuperan tiempo, visibilidad y calma operativa."
+    }
+  },
+  "hidden": {
+    "eyebrow": "Transformación operativa",
+    "title": "De la fricción operativa a la claridad operativa",
+    "subtitle": "LOQORA® no añade otra herramienta.\nConecta comunicación, agenda e interacciones con clientes en un único flujo operativo coordinado.",
+    "beforeLabel": "Antes",
+    "afterLabel": "Después",
+    "cards": {
+      "c1": {
+        "before": "Los equipos dedican horas a perseguir confirmaciones.",
+        "after": "Confirmaciones y recordatorios automáticos mantienen al cliente informado sin seguimiento manual.",
+        "result": "Más tiempo para el cliente"
+      },
+      "c2": {
+        "before": "Los cambios de última hora alteran el día a día.",
+        "after": "Actualizaciones y cambios de agenda se comunican automáticamente a las personas adecuadas.",
+        "result": "Menos estrés operativo"
+      },
+      "c3": {
+        "before": "La información del cliente está dispersa entre canales.",
+        "after": "Citas, mensajes e interacciones con el cliente quedan conectadas en un único flujo de trabajo.",
+        "result": "Mejor experiencia de cliente"
+      },
+      "c4": {
+        "before": "Los problemas se hacen visibles demasiado tarde.",
+        "after": "La actividad operativa se hace visible a través de un sistema coordinado.",
+        "result": "Mejor control operativo"
+      }
+    }
+  },
+  "rhythm": {
+    "eyebrow": "Ritmo operativo",
+    "title": "Diseñado para un ritmo de negocio más fluido",
+    "subtitle": "LOQORA® ayuda a las empresas a crear un flujo operativo más coordinado mediante comunicación, agenda y continuidad de trabajo sincronizadas.",
+    "flow": {
+      "label": "Flujo operativo",
+      "title": "Un día coordinado, de principio a fin",
+      "live": "En vivo"
+    },
+    "beats": {
+      "b1": "Citas abiertas",
+      "b2": "Recordatorios enviados",
+      "b3": "Coordinación con cliente",
+      "b4": "Confirmaciones completadas",
+      "b5": "Agenda actualizada",
+      "b6": "Día cerrado con claridad"
+    },
+    "stats": {
+      "synced": {
+        "label": "Sincronizado",
+        "value": "100%"
+      },
+      "confirmed": {
+        "label": "Confirmadas",
+        "value": "94%"
+      },
+      "pending": {
+        "label": "Pendientes",
+        "value": "3"
+      },
+      "load": {
+        "label": "Carga operativa",
+        "value": "Calma"
+      }
+    },
+    "principles": {
+      "interruptions": {
+        "tag": "Menos fricción",
+        "title": "Menos interrupciones",
+        "description": "La coordinación automatizada reduce interrupciones operativas repetitivas en agenda y comunicación.",
+        "feeling": "Menos fricción diaria."
+      },
+      "flow": {
+        "tag": "Más claridad",
+        "title": "Flujo operativo más claro",
+        "description": "Citas, confirmaciones y actualizaciones se mantienen visibles y sincronizadas en las operaciones.",
+        "feeling": "Más claridad y estructura."
+      },
+      "communication": {
+        "tag": "Coordinada",
+        "title": "Comunicación más coordinada",
+        "description": "Los clientes reciben recordatorios, confirmaciones y actualizaciones a tiempo a través de flujos de comunicación más fluidos.",
+        "feeling": "Menos presión de comunicación."
+      },
+      "tempo": {
+        "tag": "Tempo calmado",
+        "title": "Tempo operativo más calmado",
+        "description": "LOQORA® ayuda a mantener un ritmo operativo más fluido durante todo el día.",
+        "feeling": "Menos estrés operativo y mejor ritmo."
+      }
+    },
+    "micro": "Cuando los flujos operativos se sincronizan, las empresas recuperan claridad, ritmo y continuidad."
+  },
+  "control": {
+    "eyebrow": "Vista operativa",
+    "title": "Una sola vista operativa",
+    "subtitle": "LOQORA® ayuda a las empresas a coordinar citas, comunicación y actividad de workflows a través de un sistema operativo centralizado.",
+    "chrome": {
+      "search": "Buscar citas, clientes, flujos…",
+      "live": "En vivo"
+    },
+    "sidebar": {
+      "appointments": "Citas",
+      "messages": "Mensajes",
+      "reminders": "Recordatorios",
+      "workflows": "Flujos",
+      "sync": "Sincronización CRM"
+    },
+    "side": {
+      "confirmed": {
+        "label": "Confirmadas",
+        "value": "47"
+      },
+      "pending": {
+        "label": "Pendientes",
+        "value": "3"
+      },
+      "load": {
+        "label": "Carga",
+        "value": "Calma"
+      }
+    },
+    "kpi": {
+      "scheduled": {
+        "label": "Agendadas hoy",
+        "value": "52",
+        "delta": "+4"
+      },
+      "confirmed": {
+        "label": "Confirmadas",
+        "value": "94%",
+        "delta": "+6%"
+      },
+      "reminders": {
+        "label": "Recordatorios",
+        "value": "128",
+        "delta": "auto"
+      },
+      "pending": {
+        "label": "Acciones pendientes",
+        "value": "3",
+        "delta": "−12"
+      }
+    },
+    "table": {
+      "title": "Citas de hoy",
+      "today": "Hoy"
+    },
+    "status": {
+      "confirmed": "Confirmada",
+      "pending": "Pendiente",
+      "reschedule": "Reprogramada"
+    },
+    "chat": {
+      "title": "Coordinación con cliente",
+      "m1": "Hola Anna, confirmamos tu cita para el jueves a las 11:00.",
+      "m2": "Confirmado ✓",
+      "m3": "Gracias — enviaremos un recordatorio el día anterior."
+    },
+    "activity": {
+      "title": "Actividad operativa",
+      "a1": "Confirmación completada — Anna Müller",
+      "a2": "Conversación actualizada — Pedro García",
+      "a3": "Recordatorio enviado — cita 14:00",
+      "a4": "Agenda sincronizada con el CRM",
+      "a5": "Reprogramación confirmada — Sophie Laurent"
+    },
+    "blocks": {
+      "visibility": {
+        "title": "Visibilidad operativa centralizada",
+        "description": "Citas, recordatorios y comunicación se mantienen visibles a través de una vista operativa coordinada."
+      },
+      "scheduling": {
+        "title": "Flujos de agenda sincronizados",
+        "description": "Actualizaciones, confirmaciones y reprogramaciones se mantienen coordinadas automáticamente."
+      },
+      "realtime": {
+        "title": "Coordinación de flujo en tiempo real",
+        "description": "La actividad operativa se actualiza continuamente a través de comunicación y flujos sincronizados."
+      },
+      "fragmentation": {
+        "title": "Menos fragmentación operativa",
+        "description": "LOQORA® ayuda a reducir la comunicación desconectada y la coordinación dispersa."
+      }
+    },
+    "micro": {
+      "eyebrow": "Control calmado",
+      "statement": "Cuando los flujos se mantienen coordinados y visibles, las empresas operan con más calma, continuidad y control."
+    }
+  },
+  "future": {
+    "eyebrow": "El futuro de las operaciones",
+    "title": "El futuro de unas operaciones más fluidas",
+    "subtitle": "Las empresas modernas dependen cada vez más de flujos coordinados, comunicación sincronizada y claridad operativa para reducir la fricción y mejorar la continuidad.",
+    "core": {
+      "label": "Núcleo operativo"
+    },
+    "layers": {
+      "l1": "Citas",
+      "l2": "Comunicación",
+      "l3": "Recordatorios",
+      "l4": "Confirmaciones"
+    },
+    "caption": "Coordinado · Sincronizado · Calmado",
+    "principles": {
+      "continuity": {
+        "title": "Continuidad operativa",
+        "description": "Las empresas modernas dependen cada vez más de una continuidad más fluida en agenda, comunicación y citas."
+      },
+      "coordination": {
+        "title": "Coordinación más inteligente",
+        "description": "Una coordinación operativa más clara reduce interrupciones, seguimiento repetitivo y comunicación fragmentada."
+      },
+      "calm": {
+        "title": "Entornos operativos más calmados",
+        "description": "Flujos más organizados crean un mejor ritmo para equipos, comunicación y coordinación con clientes."
+      },
+      "human": {
+        "title": "Sistemas operativos que apoyan a las personas",
+        "description": "La coordinación moderna debe reducir la fricción y mejorar la experiencia operativa de equipos y clientes."
+      }
+    },
+    "vision": {
+      "eyebrow": "Nuestra visión",
+      "line1": "El futuro de las operaciones de negocio no es más complejidad.",
+      "line2": "Es coordinación más clara, comunicación más fluida y un ritmo operativo más calmado."
+    }
+  },
+  "teams": {
+    "eyebrow": "Pensado para equipos reales",
+    "title": "Diseñado para apoyar a equipos reales",
+    "subtitle": "LOQORA® ayuda a reducir la presión operativa repetitiva para que los equipos puedan centrarse en la comunicación, el servicio y la coordinación diaria.",
+    "panel": {
+      "title": "Vista operativa del equipo",
+      "subtitle": "Hoy · coordinación en vivo",
+      "status": "Todo sincronizado",
+      "footer": {
+        "left": "Tareas repetitivas reducidas",
+        "right": "Coordinado por LOQORA®"
+      }
+    },
+    "members": {
+      "m1": {
+        "name": "Anna Reyes",
+        "activity": "Con un cliente — consulta en curso",
+        "tag": "En sesión"
+      },
+      "m2": {
+        "name": "Marc Caldera",
+        "activity": "Respondiendo mensajes de clientes",
+        "tag": "Comunicación"
+      },
+      "m3": {
+        "name": "Julia Linden",
+        "activity": "Preparando las citas de la tarde",
+        "tag": "Recepción"
+      },
+      "m4": {
+        "name": "Sergi Pons",
+        "activity": "Haciendo seguimiento a dos clientes",
+        "tag": "Seguimiento"
+      }
+    },
+    "side": {
+      "eyebrow": "Funcionando en segundo plano",
+      "title": "Gestionado por LOQORA®",
+      "handled": "Auto",
+      "caption": "Para que el equipo se centre en las personas",
+      "ops": {
+        "op1": {
+          "label": "Confirmaciones de citas",
+          "detail": "Enviadas a 12 clientes esta mañana"
+        },
+        "op2": {
+          "label": "Enrutamiento de mensajes",
+          "detail": "Organizados entre canales"
+        },
+        "op3": {
+          "label": "Recordatorios y notificaciones",
+          "detail": "Programados y entregados"
+        },
+        "op4": {
+          "label": "Comprobaciones de coordinación",
+          "detail": "Sincronizadas continuamente"
+        }
+      }
+    },
+    "principles": {
+      "less": {
+        "title": "Menos coordinación repetitiva",
+        "description": "Los equipos dedican menos tiempo a confirmar citas, perseguir actualizaciones y repetir comunicación operativa."
+      },
+      "focus": {
+        "title": "Más foco en las personas",
+        "description": "Cuando la comunicación y la agenda están coordinadas, los equipos pueden centrarse más en el servicio y en el cliente."
+      },
+      "clarity": {
+        "title": "Coordinación diaria más clara",
+        "description": "Las citas, los recordatorios y la actividad operativa se mantienen más visibles y organizadas durante el día."
+      },
+      "continuity": {
+        "title": "Mejor continuidad operativa",
+        "description": "LOQORA® ayuda a reducir interrupciones y a mantener una coordinación más fluida en los flujos diarios."
+      }
+    },
+    "micro": {
+      "eyebrow": "Flujo humano",
+      "line1": "Los buenos sistemas operativos deberían apoyar a las personas, no abrumarlas.",
+      "line2": "LOQORA® gestiona en silencio la coordinación repetitiva para que tu equipo se centre en lo que realmente importa: clientes, servicio y el lado humano del negocio."
+    }
+  },
+  "presence": {
+    "eyebrow": "Presencia operativa",
+    "title": "La sensación de unas operaciones más fluidas",
+    "subtitle": "LOQORA® ayuda a las empresas a crear una coordinación más serena, una comunicación más clara y un ritmo operativo más estable durante todo el día.",
+    "atmos": {
+      "title": "Atmósfera operativa",
+      "subtitle": "Pulso diario de coordinación",
+      "metrics": {
+        "calm": "Flujo sereno",
+        "sync": "Sincronizado",
+        "load": "Carga estable"
+      },
+      "footer": {
+        "left": "Estable durante todo el día",
+        "right": "Coordinado por LOQORA®"
+      }
+    },
+    "day": {
+      "morning": {
+        "label": "Mañana",
+        "note": "Ritmo de apertura"
+      },
+      "midday": {
+        "label": "Mediodía",
+        "note": "Coordinación estable"
+      },
+      "afternoon": {
+        "label": "Tarde",
+        "note": "Relevo fluido"
+      },
+      "evening": {
+        "label": "Noche",
+        "note": "Cierre sereno"
+      }
+    },
+    "principles": {
+      "stress": {
+        "title": "Menos estrés operativo invisible",
+        "description": "Los flujos coordinados ayudan a reducir las pequeñas interrupciones constantes que generan presión operativa a lo largo del día."
+      },
+      "rhythm": {
+        "title": "Un ritmo de trabajo más natural",
+        "description": "Citas, recordatorios y comunicación se mantienen sincronizados de una forma fluida y operativamente natural."
+      },
+      "coordination": {
+        "title": "Una coordinación de negocio más clara",
+        "description": "La visibilidad operativa mejora cuando los sistemas de comunicación y agenda permanecen conectados y organizados."
+      },
+      "continuity": {
+        "title": "Continuidad operativa profesional",
+        "description": "Los clientes viven confirmaciones, recordatorios y comunicación más fluidos a lo largo de todo el recorrido operativo."
+      }
+    },
+    "micro": {
+      "eyebrow": "La atmósfera de unas operaciones serenas",
+      "line1": "Cuando la coordinación operativa se vuelve más fluida, las empresas se sienten más serenas, claras y en control.",
+      "line2": "No es solo lo que cambia dentro del flujo de trabajo, sino la atmósfera que crea alrededor de todo el negocio."
+    }
+  },
+  "confidence": {
+    "eyebrow": "Confianza operativa",
+    "title": "Confianza operativa a través de una coordinación más clara",
+    "subtitle": "LOQORA® ayuda a las empresas a crear un ritmo operativo más fiable mediante comunicación sincronizada, agenda y continuidad de flujos.",
+    "core": {
+      "eyebrow": "Fiabilidad operativa",
+      "title": "Índice de coordinación",
+      "metric": "Fiabilidad",
+      "status": "Estable",
+      "caption": "Una señal compuesta de flujos sincronizados, comunicación puntual y continuidad operativa constante."
+    },
+    "metrics": {
+      "title": "Señales operativas",
+      "subtitle": "Últimas 24 horas",
+      "footer": "Todo coordinado",
+      "uptime": {
+        "label": "Continuidad del servicio",
+        "note": "Estable durante el día"
+      },
+      "sync": {
+        "label": "Sincronización de flujos",
+        "note": "Coordinada continuamente"
+      },
+      "delivery": {
+        "label": "Entrega de recordatorios",
+        "note": "Enviados a tiempo"
+      },
+      "errors": {
+        "label": "Incidencias de coordinación",
+        "note": "Sin interrupciones detectadas"
+      }
+    },
+    "stability": {
+      "title": "Estabilidad durante la semana",
+      "range": "Últimos 5 días",
+      "days": {
+        "d1": "Lun",
+        "d2": "Mar",
+        "d3": "Mié",
+        "d4": "Jue",
+        "d5": "Vie"
+      },
+      "footerLeft": "Continuidad operativa verificada",
+      "footerRight": "Coordinado por LOQORA®"
+    },
+    "principles": {
+      "reliable": {
+        "title": "Continuidad de flujo fiable",
+        "description": "Citas, recordatorios y comunicación se mantienen coordinados a lo largo de la actividad operativa diaria."
+      },
+      "visibility": {
+        "title": "Visibilidad operativa clara",
+        "description": "Los equipos mantienen una visión más clara de la agenda, la actividad de los flujos y la coordinación de la comunicación."
+      },
+      "communication": {
+        "title": "Comunicación más fiable",
+        "description": "Los clientes reciben confirmaciones, recordatorios y actualizaciones de agenda mediante una coordinación más fluida."
+      },
+      "structure": {
+        "title": "Estructura operativa más serena",
+        "description": "Los flujos coordinados reducen la fragmentación operativa y crean una continuidad de negocio más suave."
+      }
+    },
+    "micro": {
+      "eyebrow": "Operar con confianza",
+      "line1": "Cuando los flujos se vuelven más coordinados, las empresas operan con mayor claridad, continuidad y confianza.",
+      "line2": "La fiabilidad no es una característica: es el resultado silencioso de unas operaciones coordinadas de forma constante."
+    }
+  },
+  "infrastructure": {
+    "eyebrow": "Infraestructura operativa",
+    "title": "Construida como infraestructura operativa",
+    "subtitle": "LOQORA® ayuda a las empresas a coordinar la comunicación, la agenda y la continuidad de flujos a través de una capa operativa conectada.",
+    "layer": {
+      "title": "Capa operativa",
+      "subtitle": "Sistemas conectados",
+      "core": "Capa operativa LOQORA®",
+      "status": "Sincronizada",
+      "caption": "Coordinando flujos continuamente",
+      "footerLeft": "Infraestructura funcionando en segundo plano",
+      "footerRight": "Coordinado por LOQORA®",
+      "nodes": {
+        "appointments": "Citas",
+        "communication": "Comunicación",
+        "reminders": "Recordatorios",
+        "scheduling": "Agenda"
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Sistemas operativos conectados",
+        "description": "Las citas, recordatorios y flujos de comunicación se mantienen coordinados a través de una estructura operativa conectada."
+      },
+      "continuous": {
+        "title": "Coordinación continua de flujos",
+        "description": "Los flujos operativos se mantienen sincronizados durante todo el día sin comunicación fragmentada ni agenda desconectada."
+      },
+      "visibility": {
+        "title": "Visibilidad operativa fiable",
+        "description": "Los equipos mantienen visibilidad sobre las citas, la actividad de los flujos y la coordinación de la comunicación desde una vista operativa única."
+      },
+      "sustainable": {
+        "title": "Diseñado para operaciones sostenibles",
+        "description": "LOQORA® apoya la continuidad operativa a largo plazo mediante una estructura de flujos más serena y sistemas de comunicación coordinados."
+      }
+    },
+    "micro": {
+      "eyebrow": "Infraestructura que apoya",
+      "line1": "Los sistemas operativos más sólidos son a menudo los que crean continuidad en silencio en segundo plano.",
+      "line2": "LOQORA® está diseñado para sentirse como una infraestructura estable: serena, coordinada y continuamente fiable."
+    }
+  },
+  "evolution": {
+    "eyebrow": "Evolución operativa",
+    "title": "Un nuevo estándar para la coordinación operativa",
+    "subtitle": "Las empresas modernas dependen cada vez más de la comunicación sincronizada, una agenda más clara y flujos conectados para reducir la fricción operativa.",
+    "standard": {
+      "title": "Estándar operativo",
+      "subtitle": "Evolución de la coordinación",
+      "status": {
+        "connected": "Conectado",
+        "coordinated": "Coordinado",
+        "continuous": "Continuo"
+      },
+      "footerLeft": "Estándar operativo más fluido",
+      "footerRight": "Coordinado por LOQORA®",
+      "stages": {
+        "scheduling": {
+          "label": "Agenda",
+          "note": "Sincronizada"
+        },
+        "reminders": {
+          "label": "Recordatorios",
+          "note": "Automatizados"
+        },
+        "communication": {
+          "label": "Comunicación",
+          "note": "Coordinada"
+        },
+        "visibility": {
+          "label": "Visibilidad",
+          "note": "Unificada"
+        }
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Flujos operativos conectados",
+        "description": "Las citas, recordatorios y la comunicación operan cada vez más a través de sistemas de flujo conectados y coordinados."
+      },
+      "communication": {
+        "title": "Coordinación de comunicación más clara",
+        "description": "Las empresas modernas dependen cada vez más de una comunicación más fluida y actualizaciones operativas sincronizadas."
+      },
+      "visibility": {
+        "title": "Visibilidad operativa como estándar",
+        "description": "La actividad de agenda, las actualizaciones de flujos y la coordinación operativa requieren cada vez más una visibilidad centralizada."
+      },
+      "rhythm": {
+        "title": "Ritmo operativo sostenible",
+        "description": "Los flujos más coordinados ayudan a las empresas a crear operaciones diarias más serenas y sostenibles."
+      }
+    },
+    "micro": {
+      "eyebrow": "La dirección de las operaciones",
+      "line1": "El futuro de las operaciones no es más complejidad, sino una coordinación más fluida, una comunicación más clara y una continuidad de flujos más serena.",
+      "line2": "LOQORA® representa un estándar operativo más sereno y conectado para empresas modernas listas para evolucionar."
+    }
+  },
+  "continuity": {
+    "eyebrow": "Continuidad operativa",
+    "title": "Construido para la continuidad operativa",
+    "subtitle": "LOQORA® ayuda a las empresas a mantener una coordinación más fluida entre citas, comunicación y flujos de agenda cada día.",
+    "loop": {
+      "title": "Ciclo de continuidad",
+      "subtitle": "Ciclo operativo diario",
+      "core": "Núcleo Operativo",
+      "coreStatus": "Continuo",
+      "status": {
+        "stable": "Estable",
+        "continuous": "Continuo",
+        "coordinated": "Coordinado"
+      },
+      "footerLeft": "Funcionando de forma fiable durante todo el día",
+      "footerRight": "Coordinado por LOQORA®",
+      "nodes": {
+        "confirm": "Confirmar",
+        "remind": "Recordar",
+        "sync": "Sincronizar",
+        "flow": "Fluir"
+      },
+      "timeline": {
+        "morning": "Mañana",
+        "midday": "Mediodía",
+        "afternoon": "Tarde",
+        "evening": "Noche"
+      }
+    },
+    "principles": {
+      "consistent": {
+        "title": "Coordinación de flujos consistente",
+        "description": "Las citas, recordatorios y la comunicación operativa se mantienen sincronizados a lo largo de las operaciones diarias."
+      },
+      "timing": {
+        "title": "Comunicación con timing fiable",
+        "description": "Los clientes reciben confirmaciones, recordatorios y actualizaciones a través de una coordinación de comunicación más fluida."
+      },
+      "visibility": {
+        "title": "Visibilidad operativa fiable",
+        "description": "La actividad de agenda y la coordinación de flujos se mantienen visibles y organizadas a través de sistemas operativos centralizados."
+      },
+      "continuity": {
+        "title": "Continuidad de negocio más fluida",
+        "description": "Los flujos más coordinados ayudan a las empresas a mantener un ritmo operativo más sereno y sostenible."
+      }
+    },
+    "micro": {
+      "eyebrow": "El efecto continuidad",
+      "line1": "La continuidad operativa se crea a través de una coordinación más clara, una comunicación sincronizada y una estructura de flujos más fluida.",
+      "line2": "LOQORA® está diseñado para ayudar a las empresas a sentirse más estables, más coordinadas y más fiables — cada día."
+    }
+  },
+  "simplicity": {
+    "eyebrow": "Simplicidad operativa",
+    "title": "Operaciones complejas. Coordinación más simple.",
+    "subtitle": "LOQORA® ayuda a las empresas a simplificar la comunicación, la agenda y la coordinación de flujos de trabajo a través de sistemas operativos conectados.",
+    "view": {
+      "title": "Vista de coordinación simplificada",
+      "subtitle": "Solo operaciones esenciales",
+      "status": {
+        "organized": "Organizado",
+        "coordinated": "Coordinado",
+        "clear": "Claro"
+      },
+      "hub": {
+        "label": "LOQORA®",
+        "status": "Simplificado"
+      },
+      "items": {
+        "appointments": {
+          "label": "Citas",
+          "note": "Organizadas y visibles"
+        },
+        "communication": {
+          "label": "Comunicación",
+          "note": "Conectada y clara"
+        },
+        "reminders": {
+          "label": "Recordatorios",
+          "note": "Automatizados y calmados"
+        },
+        "scheduling": {
+          "label": "Agenda",
+          "note": "Sincronizada y fluida"
+        }
+      },
+      "footerLeft": "Coordinación esencial, simplificada",
+      "footerRight": "Coordinado por LOQORA®"
+    },
+    "principles": {
+      "structure": {
+        "title": "Estructura de flujo más clara",
+        "description": "Las citas, confirmaciones y flujos de agenda permanecen más organizados y fáciles de coordinar."
+      },
+      "communication": {
+        "title": "Menos comunicación fragmentada",
+        "description": "Los recordatorios, actualizaciones y confirmaciones permanecen conectados a través de flujos de comunicación operativa más fluidos."
+      },
+      "understandable": {
+        "title": "Operaciones más comprensibles",
+        "description": "La visibilidad operativa mejora cuando los flujos de trabajo permanecen centralizados y coordinados."
+      },
+      "coordination": {
+        "title": "Sistemas de coordinación más calmados",
+        "description": "LOQORA® ayuda a reducir la fricción operativa innecesaria para que los flujos diarios se sientan más fluidos y fáciles de gestionar."
+      }
+    },
+    "micro": {
+      "eyebrow": "El efecto simplicidad",
+      "line1": "Los mejores sistemas operativos a menudo hacen que la coordinación compleja se sienta más simple, más calmada y más natural.",
+      "line2": "LOQORA® está diseñado para simplificar cómo se sienten las operaciones — no añadir complejidad a cómo funcionan."
+    }
+  },
+  "clientExperience": {
+    "eyebrow": "Experiencia del cliente",
+    "title": "La diferencia operativa que notan los clientes",
+    "subtitle": "Una coordinación más clara crea una comunicación más fluida, una agenda más fiable y una experiencia operativa más profesional.",
+    "journey": {
+      "title": "Viaje de coordinación del cliente",
+      "subtitle": "Lo que experimentan los clientes",
+      "status": {
+        "professional": "Profesional",
+        "reliable": "Fiable",
+        "smooth": "Fluido"
+      },
+      "steps": {
+        "confirm": {
+          "label": "Confirmación",
+          "note": "Clara y puntual",
+          "timing": "Tras la reserva"
+        },
+        "remind": {
+          "label": "Recordatorio",
+          "note": "Suave y útil",
+          "timing": "Día anterior"
+        },
+        "update": {
+          "label": "Actualización",
+          "note": "Oportuna y precisa",
+          "timing": "Cuando se necesita"
+        },
+        "followup": {
+          "label": "Seguimiento",
+          "note": "Cálido y coordinado",
+          "timing": "Tras la visita"
+        }
+      },
+      "footerLeft": "Cada contacto, coordinado fluidamente",
+      "footerRight": "Experimentado por cada cliente"
+    },
+    "principles": {
+      "communication": {
+        "title": "Comunicación más fiable",
+        "description": "Los clientes reciben confirmaciones, recordatorios y actualizaciones a través de flujos de comunicación más fluidos y coordinados."
+      },
+      "scheduling": {
+        "title": "Experiencia de agenda más fluida",
+        "description": "Las citas y actualizaciones de agenda permanecen más claras y organizadas a lo largo de todo el recorrido operativo."
+      },
+      "interactions": {
+        "title": "Interacciones operativas más calmadas",
+        "description": "Los flujos de trabajo más coordinados reducen la fricción en la comunicación y la coordinación de citas."
+      },
+      "rhythm": {
+        "title": "Ritmo operativo más profesional",
+        "description": "Una coordinación de flujos más clara crea una experiencia operativa más estructurada y fiable para los clientes."
+      }
+    },
+    "micro": {
+      "eyebrow": "La sensación del cliente",
+      "line1": "Los clientes quizás nunca vean los sistemas operativos detrás de un negocio — pero siempre sienten la diferencia cuando la coordinación se vuelve más fluida.",
+      "line2": "LOQORA® está diseñado para hacer sentir esa diferencia a través de experiencias operativas más calmadas, más fiables y más profesionales."
+    }
+  },
+  "maturity": {
+    "eyebrow": "Madurez operativa",
+    "title": "Diseñado para la madurez operativa",
+    "subtitle": "LOQORA® ayuda a las empresas a crear una coordinación de flujos más estructurada a través de la comunicación sincronizada, la agenda y la visibilidad operativa.",
+    "stack": {
+      "title": "Pila de madurez",
+      "subtitle": "Operaciones estructuradas",
+      "status": {
+        "structured": "Estructurado",
+        "coordinated": "Coordinado",
+        "mature": "Maduro"
+      },
+      "layers": {
+        "visibility": {
+          "label": "Visibilidad operativa"
+        },
+        "coordination": {
+          "label": "Coordinación de flujos"
+        },
+        "foundation": {
+          "label": "Sistemas conectados"
+        }
+      },
+      "footerLeft": "Evolucionando hacia operaciones más calmadas",
+      "footerRight": "Coordinado por LOQORA®"
+    },
+    "principles": {
+      "structured": {
+        "title": "Coordinación de flujos estructurada",
+        "description": "Las citas, recordatorios y comunicación operativa permanecen conectados a través de sistemas de flujo más organizados."
+      },
+      "consistent": {
+        "title": "Comunicación más consistente",
+        "description": "Los clientes y equipos experimentan una temporización de comunicación más fluida a través de flujos operativos coordinados."
+      },
+      "oversight": {
+        "title": "Supervisión operativa más clara",
+        "description": "La actividad de agenda y la coordinación de flujos permanecen visibles y organizadas en las operaciones diarias."
+      },
+      "calm": {
+        "title": "Sistemas operativos más calmados",
+        "description": "Una coordinación operativa más madura reduce la fricción y crea una continuidad de negocio más fluida."
+      }
+    },
+    "micro": {
+      "eyebrow": "El efecto madurez",
+      "line1": "Las operaciones maduras no se definen por la complejidad — sino por una coordinación más clara, una continuidad más fluida y una estructura de flujos más calmada.",
+      "line2": "LOQORA® está diseñado para ayudar a las empresas a evolucionar hacia sistemas operativos más calmados, más claros y más maduros."
+    }
+  },
+  "reliability": {
+    "eyebrow": "Fiabilidad operativa",
+    "title": "Fiabilidad integrada en las operaciones diarias",
+    "subtitle": "LOQORA® ayuda a las empresas a crear una comunicación más fluida, una agenda más fiable y una continuidad de flujos más clara en las operaciones diarias.",
+    "signals": {
+      "title": "Señales operativas",
+      "subtitle": "Resumen diario de fiabilidad",
+      "status": {
+        "stable": "Estable",
+        "consistent": "Consistente",
+        "reliable": "Fiable"
+      },
+      "bars": {
+        "communication": {
+          "label": "Comunicación",
+          "status": "A tiempo"
+        },
+        "scheduling": {
+          "label": "Agenda",
+          "status": "Sincronizada"
+        },
+        "visibility": {
+          "label": "Visibilidad",
+          "status": "Clara"
+        },
+        "continuity": {
+          "label": "Continuidad",
+          "status": "Estable"
+        }
+      },
+      "footerLeft": "Cada señal, coordinada con fiabilidad",
+      "footerRight": "Sentida por cada cliente"
+    },
+    "principles": {
+      "timing": {
+        "title": "Temporización de comunicación consistente",
+        "description": "Los clientes reciben confirmaciones, recordatorios y actualizaciones a través de flujos de comunicación operativa coordinados."
+      },
+      "scheduling": {
+        "title": "Coordinación de agenda fiable",
+        "description": "Las citas, actualizaciones y reprogramaciones permanecen conectadas a través de una continuidad de flujos más fluida."
+      },
+      "visibility": {
+        "title": "Visibilidad operativa clara",
+        "description": "La actividad operativa permanece visible y organizada en la agenda, la comunicación y la coordinación de flujos."
+      },
+      "continuity": {
+        "title": "Continuidad operativa profesional",
+        "description": "Los flujos coordinados ayudan a las empresas a crear experiencias operativas más fluidas y profesionales cada día."
+      }
+    },
+    "micro": {
+      "eyebrow": "El efecto fiabilidad",
+      "line1": "La fiabilidad operativa a menudo se crea a través de los pequeños momentos que los clientes nunca notan — pero siempre sienten.",
+      "line2": "LOQORA® está diseñado para hacer que la fiabilidad se sienta natural, calmada y genuinamente profesional — cada día."
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Antes / Después",
+    "title": "Del caos operativo a la claridad operativa",
+    "subtitle": "LOQORA® reemplaza la coordinación manual fragmentada por flujos automatizados y estructurados.",
+    "before": {
+      "label": "Antes de LOQORA®",
+      "tag": "Operaciones fragmentadas",
+      "inboxTitle": "Bandeja · sin leer",
+      "agendaTitle": "Agenda de hoy",
+      "messages": [
+        {
+          "from": "Anna M.",
+          "text": "Hola, sigo esperando confirmación…",
+          "time": "2h"
+        },
+        {
+          "from": "Pedro G.",
+          "text": "¿Puedo reprogramar mi visita?",
+          "time": "4h"
+        },
+        {
+          "from": "Sophie L.",
+          "text": "Ayer nadie respondió.",
+          "time": "1d"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Sin confirmar"
+        },
+        {
+          "time": "09:30",
+          "name": "Pedro García",
+          "status": "Doble reserva"
+        },
+        {
+          "time": "11:00",
+          "name": "—",
+          "status": "Ausencia"
+        }
+      ],
+      "notes": [
+        "Nota: devolver llamada a Marc",
+        "WhatsApp pendiente · 14 chats",
+        "\"Le escribo más tarde\""
+      ]
+    },
+    "after": {
+      "label": "Con LOQORA®",
+      "tag": "Operaciones coordinadas",
+      "inboxTitle": "Línea de comunicación",
+      "agendaTitle": "Calendario sincronizado",
+      "messages": [
+        {
+          "from": "Sistema",
+          "text": "Confirmación enviada a Anna · WhatsApp",
+          "time": "09:32"
+        },
+        {
+          "from": "Sistema",
+          "text": "Recordatorio programado · 24h antes",
+          "time": "auto"
+        },
+        {
+          "from": "Sistema",
+          "text": "Seguimiento entregado a Pedro",
+          "time": "11:05"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Confirmada"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "status": "Confirmada"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "status": "Reprogramada"
+        }
+      ],
+      "notes": [
+        "Todos los canales sincronizados",
+        "0 recordatorios manuales hoy",
+        "Visibilidad operativa · en vivo"
+      ]
+    },
+    "metrics": [
+      "Menos no-shows",
+      "Respuestas más rápidas",
+      "Menos estrés operativo",
+      "Más citas confirmadas"
+    ]
+  },
+  "liveEcosystem": {
+    "eyebrow": "Operaciones conectadas",
+    "title": "Un ecosistema operativo. Cada interacción conectada.",
+    "subtitle": "LOQORA® conecta comunicación, agenda, flujos de trabajo y coordinación en un único ecosistema operativo.",
+    "core": {
+      "label": "LOQORA® Core",
+      "status": "Capa operativa · en vivo"
+    },
+    "nodes": [
+      {
+        "key": "whatsapp",
+        "label": "Comunicación WhatsApp",
+        "status": "Conectado"
+      },
+      {
+        "key": "web",
+        "label": "Solicitudes web",
+        "status": "Escuchando"
+      },
+      {
+        "key": "scheduling",
+        "label": "Agenda de citas",
+        "status": "Sincronizado"
+      },
+      {
+        "key": "team",
+        "label": "Coordinación de equipo",
+        "status": "Activo"
+      },
+      {
+        "key": "crm",
+        "label": "CRM y gestión de leads",
+        "status": "Conectado"
+      },
+      {
+        "key": "reminders",
+        "label": "Recordatorios al cliente",
+        "status": "Auto"
+      },
+      {
+        "key": "notifications",
+        "label": "Notificaciones internas",
+        "status": "En vivo"
+      },
+      {
+        "key": "analytics",
+        "label": "Analítica y visibilidad",
+        "status": "En streaming"
+      }
+    ],
+    "events": [
+      {
+        "type": "appointment",
+        "text": "Cita entrante · Anna M."
+      },
+      {
+        "type": "reminder",
+        "text": "Recordatorio enviado · 24h antes"
+      },
+      {
+        "type": "visit",
+        "text": "Visita confirmada · 16:30"
+      },
+      {
+        "type": "calendar",
+        "text": "Calendario sincronizado · equipo"
+      },
+      {
+        "type": "lead",
+        "text": "Lead asignado · Pedro G."
+      },
+      {
+        "type": "followup",
+        "text": "Seguimiento completado · Sophie L."
+      }
+    ],
+    "footnote": "Diseñado para negocios donde las citas, la coordinación y la comunicación con el cliente impactan directamente en los ingresos.",
+    "feed": {
+      "title": "Flujo operativo en vivo",
+      "synced": "sincronizado",
+      "modules": "8 módulos · 1 capa operativa",
+      "latency": "latencia media · 240 ms"
+    }
+  },
+  "scenarios": {
+    "eyebrow": "Escenarios reales",
+    "title": "Diseñado para flujos de trabajo reales",
+    "subtitle": "LOQORA® se adapta a cómo operan realmente los negocios modernos.",
+    "scenarios": [
+      {
+        "key": "clinic",
+        "label": "Clínica privada",
+        "subtitle": "Coordinación de pacientes · alivio en recepción",
+        "description": "Desde la confirmación de la cita hasta recordatorios y reprogramaciones — LOQORA® mantiene la agenda del paciente calmada y sincronizada entre recepción y doctores.",
+        "pains": [
+          "Citas perdidas",
+          "Confirmaciones manuales",
+          "Recepción saturada",
+          "Caos en la agenda"
+        ],
+        "outcome": "Mejor experiencia del paciente con menos presión operativa.",
+        "ui": {
+          "title": "Hoy · Recepción",
+          "doctorLabel": "Dr. Martín · Sincronizado",
+          "slots": [
+            {
+              "time": "09:30",
+              "name": "Anna Müller",
+              "tag": "Confirmada",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "10:15",
+              "name": "Pedro García",
+              "tag": "Recordatorio 24h",
+              "channel": "Auto"
+            },
+            {
+              "time": "11:00",
+              "name": "Sophie Laurent",
+              "tag": "Reprogramada",
+              "channel": "Paciente"
+            },
+            {
+              "time": "12:30",
+              "name": "Marc Vidal",
+              "tag": "Confirmada",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Confirmación enviada · 09:32"
+        }
+      },
+      {
+        "key": "realestate",
+        "label": "Agencia inmobiliaria",
+        "subtitle": "Visitas · leads · coordinación de brokers",
+        "description": "LOQORA® califica leads, programa visitas y mantiene a brokers, clientes y CRM coordinados — sin perseguir seguimientos manuales.",
+        "pains": [
+          "Leads perdidos",
+          "Respuestas tardías",
+          "Seguimiento manual",
+          "Comunicación fragmentada"
+        ],
+        "outcome": "Respuestas más rápidas y más visitas confirmadas.",
+        "ui": {
+          "title": "Pipeline · Hoy",
+          "doctorLabel": "Equipo broker · 4 activos",
+          "slots": [
+            {
+              "time": "Nuevo",
+              "name": "Calle Aragón 142",
+              "tag": "Calificado",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "16:00",
+              "name": "Visita · Anna M.",
+              "tag": "Confirmada",
+              "channel": "Broker · L."
+            },
+            {
+              "time": "17:30",
+              "name": "Visita · Pedro G.",
+              "tag": "Recordatorio",
+              "channel": "Auto"
+            },
+            {
+              "time": "19:00",
+              "name": "Seguimiento · Sophie",
+              "tag": "Programado",
+              "channel": "CRM"
+            }
+          ],
+          "event": "Lead asignado · broker L."
+        }
+      },
+      {
+        "key": "hospitality",
+        "label": "Hostelería y servicios",
+        "subtitle": "Reservas · flujo de servicio · equipo",
+        "description": "Reservas, notificaciones internas y coordinación de servicio permanecen alineadas — la comunicación llega a tiempo, siempre.",
+        "pains": [
+          "Coordinación fragmentada",
+          "Comunicación tardía",
+          "Cuellos de botella operativos",
+          "Experiencia de cliente inconsistente"
+        ],
+        "outcome": "Coordinación fluida en todo el flujo de servicio.",
+        "ui": {
+          "title": "Servicio · Esta noche",
+          "doctorLabel": "Equipo sala · sincronizado",
+          "slots": [
+            {
+              "time": "19:30",
+              "name": "Reserva · Müller",
+              "tag": "Confirmada",
+              "channel": "Email"
+            },
+            {
+              "time": "20:00",
+              "name": "Reserva · García",
+              "tag": "Recordatorio",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "20:30",
+              "name": "Servicio · mesa 12",
+              "tag": "Asignado",
+              "channel": "Equipo"
+            },
+            {
+              "time": "21:15",
+              "name": "Reserva · Laurent",
+              "tag": "Confirmada",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Calendario sincronizado · equipo"
+        }
+      }
+    ],
+    "liveLabel": "Eventos operativos en vivo",
+    "events": [
+      "Confirmación enviada",
+      "Cita actualizada",
+      "Recordatorio entregado",
+      "Cliente respondió",
+      "Calendario sincronizado"
+    ]
+  },
+  "clinics": {
+    "eyebrow": "Clínicas",
+    "titlePre": "Coordinación operativa",
+    "titlePost": "para clínicas modernas.",
+    "subtitle": "WhatsApp, agenda, recordatorios y seguimiento de pacientes trabajando juntos en un único sistema coordinado.",
+    "dash": {
+      "label": "Agenda de hoy",
+      "title": "Clínica Sant Martí · 12 citas programadas",
+      "auto": "Auto",
+      "footer": "Recordatorios WhatsApp · Diariamente a las 08:00",
+      "rows": [
+        {
+          "name": "Laura Martínez",
+          "initials": "LM",
+          "time": "09:30",
+          "detail": "Revisión general",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "name": "Juan Rodríguez",
+          "initials": "JR",
+          "time": "10:15",
+          "detail": "Recordatorio enviado · WhatsApp",
+          "status": "Pendiente de confirmación",
+          "ok": false
+        },
+        {
+          "name": "Anna Puig",
+          "initials": "AP",
+          "time": "11:00",
+          "detail": "Primera visita",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "name": "Marc Esteve",
+          "initials": "ME",
+          "time": "12:30",
+          "detail": "Reprogramada · Sincronizada",
+          "status": "Sincronizada",
+          "ok": true
+        }
+      ]
+    },
+    "wa": {
+      "label": "Recordatorio WhatsApp",
+      "delivered": "Entregado",
+      "messagePre": "Hola Laura, te recordamos que tienes una cita mañana a las ",
+      "messagePost": " en Clínica Sant Martí.",
+      "confirm": "Confirmar",
+      "reschedule": "Reprogramar",
+      "responseTime": "Tiempo medio de respuesta · 3 min",
+      "confirmationRate": "98% tasa de confirmación"
+    },
+    "metrics": {
+      "label": "Operativa · Últimos 30 días",
+      "items": [
+        {
+          "v": "−42%",
+          "l": "Ausencias"
+        },
+        {
+          "v": "+27%",
+          "l": "Confirmaciones"
+        },
+        {
+          "v": "6.4h",
+          "l": "Horas administrativas ahorradas"
+        },
+        {
+          "v": "100%",
+          "l": "Sincronización"
+        }
+      ]
+    },
+    "before": {
+      "label": "Antes",
+      "note": "Operativa fragmentada",
+      "items": [
+        "Confirmaciones manuales de citas",
+        "Pacientes que olvidan sus visitas",
+        "Recepción sobrecargada",
+        "Seguimiento irregular de pacientes"
+      ]
+    },
+    "after": {
+      "label": "Después",
+      "note": "Coordinado con LOQORA®",
+      "items": [
+        "Confirmaciones automáticas",
+        "Recordatorios sincronizados",
+        "Agenda coordinada",
+        "Operativa diaria consistente"
+      ]
+    },
+    "impact": {
+      "eyebrow": "Impacto en el negocio",
+      "items": [
+        "Menos ausencias",
+        "Menos trabajo manual",
+        "Mayor visibilidad operativa",
+        "Mejor experiencia del paciente",
+        "Operativa más fluida"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Experiencia del cliente",
+      "titlePre": "Mejor coordinación.",
+      "titlePost": "Mejor experiencia para el paciente. Mayor control operativo.",
+      "items": [
+        "Un proceso de cita más fluido",
+        "Mayor confianza del paciente",
+        "Comunicación más clara",
+        "Feedback estructurado tras la visita"
+      ]
+    },
+    "feedback": {
+      "label": "Feedback post-visita",
+      "sent": "Enviado",
+      "question": "¿Cómo fue tu experiencia hoy?",
+      "placeholder": "Comentario opcional",
+      "channel": "WhatsApp · 1 toque",
+      "rate": "94% tasa de respuesta"
+    },
+    "cta": {
+      "button": "Hablemos",
+      "note": "Mejore la coordinación de su clínica sin cambiar su sistema actual de gestión de citas."
+    }
+  },
+  "notAnother": {
+    "eyebrow": "Posicionamiento",
+    "titleSuffix": "no es otra herramienta.",
+    "description": "Las empresas modernas no necesitan más software desconectado. Necesitan coordinación operativa.",
+    "left": {
+      "eyebrow": "Operación fragmentada",
+      "today": "Hoy",
+      "title": "Herramientas desconectadas. Procesos dispersos.",
+      "items": [
+        "Trabajo manual repetitivo",
+        "Procesos desconectados",
+        "Otro acceso",
+        "Otra notificación",
+        "Cuellos de botella operativos"
+      ]
+    },
+    "transition": "LOQORA® Coordinado",
+    "right": {
+      "eyebrow": "Capa operativa LOQORA®",
+      "synced": "Sincronizado",
+      "title": "Un ecosistema operativo coordinado",
+      "items": [
+        "Ecosistema automatizado",
+        "Coordinación operativa",
+        "Procesos sincronizados",
+        "Sistemas conectados",
+        "Menos fricción operativa"
+      ]
+    },
+    "bottom": "LOQORA® conecta comunicación, agenda, procesos y coordinación en un único ecosistema operativo.",
+    "bottomLabel": "Infraestructura operativa"
+  },
+  "opFriction": {
+    "eyebrow": "El coste de la fricción operativa",
+    "title": "Las pequeñas fricciones operativas que frenan silenciosamente a las empresas",
+    "subtitle": "La mayoría de los problemas operativos no son visibles. Se acumulan poco a poco a través de procesos desconectados y una coordinación fragmentada.",
+    "visuals": {
+      "delay": {
+        "received": "Solicitud recibida",
+        "drafted": "Respuesta preparada",
+        "fading": "Interés disminuyendo"
+      },
+      "manual": {
+        "tasks": [
+          "Confirmar cita Sr. Vidal",
+          "Recordar visita clínica",
+          "Reenviar formulario",
+          "Reprogramar llamada"
+        ],
+        "pending": "pendiente",
+        "repeat": "repetir"
+      },
+      "channels": {
+        "whatsapp": "WhatsApp",
+        "email": "Correo",
+        "call": "Llamada",
+        "calendar": "Agenda"
+      },
+      "missed": {
+        "incoming": "Solicitudes entrantes",
+        "unanswered": "3 sin respuesta"
+      },
+      "confusion": {
+        "overlap": "solapada",
+        "ok": "correcta"
+      }
+    },
+    "scenarios": [
+      {
+        "title": "Respuesta tardía a una nueva solicitud",
+        "text": "Cuando llega una respuesta manual, el interés del cliente ya está disminuyendo."
+      },
+      {
+        "title": "Confirmaciones y recordatorios manuales",
+        "text": "Los equipos pierden horas valiosas repitiendo tareas operativas una y otra vez."
+      },
+      {
+        "title": "Comunicación fragmentada",
+        "text": "WhatsApp, correo electrónico, llamadas y agenda funcionan de forma desconectada."
+      },
+      {
+        "title": "Solicitudes sin seguimiento",
+        "text": "Sin procesos coordinados, las solicitudes, citas y seguimientos pueden perderse o retrasarse."
+      },
+      {
+        "title": "Confusión en la gestión de agendas",
+        "text": "La presión operativa aumenta a medida que los procesos se vuelven más complejos."
+      },
+      {
+        "title": "Sin visibilidad operativa",
+        "text": "Sin una coordinación centralizada, los cuellos de botella permanecen ocultos."
+      }
+    ],
+    "transitionEyebrow": "De la fricción a la claridad",
+    "transitionText": "LOQORA® reduce la fricción operativa conectando comunicación, agenda y procesos en un sistema coordinado.",
+    "transitionLabel": "Coordinado"
+  },
+  "opEcosystem": {
+    "title": "Un ecosistema operativo",
+    "subtitle": "Para empresas donde las citas, la comunicación y la coordinación impactan directamente en los ingresos.",
+    "coreSublabel": "Capa de Coordinación",
+    "nodes": [
+      {
+        "title": "WhatsApp",
+        "subtitle": "Comunicación con clientes"
+      },
+      {
+        "title": "Google Calendar",
+        "subtitle": "Sincronización de citas"
+      },
+      {
+        "title": "Sistemas CRM",
+        "subtitle": "Datos y gestión de clientes"
+      },
+      {
+        "title": "Paneles",
+        "subtitle": "Visión operativa en tiempo real"
+      },
+      {
+        "title": "Email",
+        "subtitle": "Seguimiento y comunicación"
+      },
+      {
+        "title": "Agenda",
+        "subtitle": "Tiempos, reservas y disponibilidad"
+      }
+    ],
+    "edit": "Editar"
+  },
+  "hosteleria": {
+    "eyebrow": "RESTAURANTES",
+    "titleA": "Coordinación operativa",
+    "titleB": "para restaurantes modernos.",
+    "subtitle": "Reservas, confirmaciones, gestión de mesas y comunicación con el cliente funcionando juntas en un único sistema coordinado.",
+    "dashboard": {
+      "today": "RESERVAS DE HOY",
+      "venue": "Maison Laurent · 12 reservas",
+      "sync": "Sinc.",
+      "footnote": "Confirmaciones automáticas · 24 horas antes de cada reserva",
+      "rows": [
+        {
+          "name": "Andersen · Mesa para 2",
+          "time": "13:30",
+          "detail": "Terraza · Sin alérgenos",
+          "status": "CONFIRMADA",
+          "ok": true
+        },
+        {
+          "name": "Laurent · Mesa para 4",
+          "time": "20:00",
+          "detail": "Interior · Trona solicitada",
+          "status": "PENDIENTE DE RESPUESTA",
+          "ok": false
+        },
+        {
+          "name": "Moretti · Mesa para 2",
+          "time": "21:30",
+          "detail": "Acceso sin escalones",
+          "status": "SINCRONIZADA",
+          "ok": true
+        },
+        {
+          "name": "Petrova · Mesa para 6",
+          "time": "22:00",
+          "detail": "Reservado privado · Llegada 22:15",
+          "status": "CONFIRMADA",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "MENSAJE AL CLIENTE",
+      "delivered": "Entregado",
+      "bodyA": "Hola Sr. Andersen, su mesa para dos está confirmada hoy a las",
+      "bodyB": ". Hemos preparado su zona preferida.",
+      "confirm": "Confirmar",
+      "change": "Solicitar cambio",
+      "avg": "Tiempo medio de respuesta · 4 min",
+      "rate": "96 % de confirmaciones"
+    },
+    "metrics": {
+      "title": "OPERACIONES · ÚLTIMOS 30 DÍAS",
+      "items": [
+        {
+          "v": "−38 %",
+          "l": "Cancelaciones"
+        },
+        {
+          "v": "+31 %",
+          "l": "Confirmaciones"
+        },
+        {
+          "v": "4 min",
+          "l": "Tiempo medio de respuesta"
+        },
+        {
+          "v": "100 %",
+          "l": "Sincronización"
+        }
+      ]
+    },
+    "before": {
+      "label": "Antes",
+      "note": "Operativa fragmentada",
+      "items": [
+        "Mesas vacías por ausencias",
+        "Cancelaciones de última hora con poco margen de reacción",
+        "Confirmaciones de reserva manuales",
+        "Cambios de horario complicados",
+        "Información del cliente dispersa entre varios canales"
+      ]
+    },
+    "after": {
+      "label": "Después",
+      "note": "Coordinado con LOQORA®",
+      "items": [
+        "Confirmaciones de reserva automáticas",
+        "Menos cancelaciones y menos ausencias",
+        "Visibilidad temprana de cambios y retrasos",
+        "Preferencias e histórico del cliente centralizados",
+        "Operativa diaria más previsible"
+      ]
+    },
+    "benefitsTitle": "Impacto en el negocio",
+    "benefits": [
+      "Menos ausencias",
+      "Menos gestión manual de reservas",
+      "Mejor preparación para cada llegada",
+      "Mejor experiencia del cliente",
+      "Flujo de reservas más estable"
+    ],
+    "cx": {
+      "eyebrow": "Experiencia del cliente",
+      "titleA": "Mejor coordinación.",
+      "titleB": "Mejor experiencia del cliente. Mejor visibilidad.",
+      "items": [
+        "Reserva más fluida",
+        "Mejor comunicación con cada cliente",
+        "Servicio más consistente",
+        "Feedback que ayuda a mejorar la operativa"
+      ]
+    },
+    "feedback": {
+      "label": "FEEDBACK POST-VISITA",
+      "sent": "Enviado",
+      "question": "¿Cómo ha sido su experiencia con nosotros hoy?",
+      "comment": "Comentario opcional",
+      "whatsapp": "WhatsApp · 1 toque",
+      "rate": "91 % de respuestas"
+    },
+    "cta": {
+      "button": "Hablemos",
+      "note": "Mejore la coordinación de su restaurante sin cambiar su sistema actual de reservas."
+    }
+  },
+  "inmobiliarias": {
+    "eyebrow": "Inmobiliarias",
+    "titleA": "Coordinación operativa",
+    "titleB": "para agencias inmobiliarias modernas.",
+    "subtitle": "Leads, visitas a inmuebles, confirmaciones y seguimiento funcionando juntos en un único sistema coordinado.",
+    "dashboard": {
+      "today": "Visitas de hoy",
+      "venue": "Agencia Eixample · 7 visitas programadas",
+      "crm": "CRM",
+      "footnote": "Recordatorios por WhatsApp · 2 horas antes de cada visita",
+      "rows": [
+        {
+          "initials": "AM",
+          "name": "Anna Müller · Valoración",
+          "time": "16:30",
+          "place": "C/ Mallorca 245",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "initials": "PG",
+          "name": "Pedro García · Comprador",
+          "time": "18:00",
+          "place": "C/ Provença 88",
+          "status": "Pendiente de respuesta",
+          "ok": false
+        },
+        {
+          "initials": "LB",
+          "name": "Laura Bonet · Segunda visita",
+          "time": "19:15",
+          "place": "Av. Diagonal 412",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "initials": "JR",
+          "name": "Jordi Roca · Inversor",
+          "time": "20:00",
+          "place": "C/ Aribau 156 · Reprogramada",
+          "status": "Sincronizada",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "WhatsApp · Confirmación de visita",
+      "delivered": "Entregado",
+      "bodyA": "Hola Anna, su visita en",
+      "address": "C/ Mallorca 245",
+      "bodyB": "está confirmada hoy a las 16:30. Su agente Marc le estará esperando.",
+      "confirm": "Confirmar",
+      "reschedule": "Reprogramar",
+      "avg": "Resp. media · 4 min",
+      "rate": "94 % de confirmaciones"
+    },
+    "metrics": {
+      "title": "Operaciones · Últimos 30 días",
+      "items": [
+        {
+          "v": "−47 %",
+          "l": "Visitas perdidas"
+        },
+        {
+          "v": "+34 %",
+          "l": "Confirmaciones"
+        },
+        {
+          "v": "3,1 min",
+          "l": "Tiempo medio de respuesta"
+        },
+        {
+          "v": "100 %",
+          "l": "Sincronización con CRM"
+        }
+      ]
+    },
+    "before": {
+      "label": "Antes",
+      "note": "Operativa fragmentada",
+      "items": [
+        "Seguimiento de leads inconsistente",
+        "Visitas perdidas",
+        "Mensajes de confirmación manuales",
+        "Leads que se quedan por el camino"
+      ]
+    },
+    "after": {
+      "label": "Después",
+      "note": "Coordinado con LOQORA®",
+      "items": [
+        "Confirmaciones de visita automatizadas",
+        "Visitas coordinadas",
+        "Seguimiento de leads consistente",
+        "Operativa comercial más estable"
+      ]
+    },
+    "benefitsTitle": "Impacto en el negocio",
+    "benefits": [
+      "Menos visitas perdidas",
+      "Menos trabajo manual",
+      "Tiempos de respuesta más rápidos",
+      "Mayor visibilidad del pipeline",
+      "Operativa más organizada"
+    ],
+    "cx": {
+      "eyebrow": "Experiencia del cliente",
+      "titleA": "Mejor coordinación.",
+      "titleB": "Mejor experiencia del cliente. Mejor visibilidad.",
+      "items": [
+        "Experiencia de visita más fluida",
+        "Seguimiento más profesional",
+        "Comunicación más clara",
+        "Feedback post-visita estructurado"
+      ]
+    },
+    "feedback": {
+      "label": "Feedback post-visita",
+      "sent": "Enviado",
+      "question": "¿Cómo ha sido su visita al inmueble?",
+      "comment": "Comentario opcional",
+      "whatsapp": "WhatsApp · 1 toque",
+      "rate": "89 % de respuestas"
+    },
+    "cta": {
+      "button": "Hablemos",
+      "note": "Más visitas confirmadas sin añadir otra plataforma a su equipo."
+    }
+  },
+  "cxLayer": {
+    "eyebrow": "Experiencia del cliente",
+    "titleA": "Cada interacción se convierte en",
+    "titleB": "inteligencia operativa.",
+    "subtitle": "LOQORA® no solo coordina citas, reservas y visitas. Captura de forma continua el feedback del cliente, señales de calidad de servicio e insights de experiencia tras cada interacción completada.",
+    "kicker": "De la operativa a la inteligencia de experiencia",
+    "step1": {
+      "step": "Paso 1",
+      "tag": "Completado",
+      "title": "Cita · Visita · Reserva",
+      "items": [
+        "Tratamiento clínico completado",
+        "Visita al restaurante completada",
+        "Visita al inmueble completada"
+      ]
+    },
+    "step2": {
+      "step": "Paso 2",
+      "tag": "WhatsApp",
+      "title": "Solicitud de feedback automática",
+      "body": "Gracias por su visita.\n¿Cómo ha sido su experiencia?",
+      "note": "Enviado automáticamente · 1 toque para responder"
+    },
+    "step3": {
+      "step": "Paso 3",
+      "tag": "Capturado",
+      "title": "Feedback del cliente capturado",
+      "quote": "Excelente comunicación y un servicio muy profesional."
+    },
+    "step4": {
+      "step": "Paso 4",
+      "tag": "Panel",
+      "title": "Inteligencia operativa",
+      "metrics": [
+        {
+          "v": "4,8/5",
+          "l": "Satisfacción del cliente"
+        },
+        {
+          "v": "87 %",
+          "l": "Tasa de respuesta"
+        },
+        {
+          "v": "+14 %",
+          "l": "Tendencia de calidad de servicio"
+        },
+        {
+          "v": "+22 %",
+          "l": "Intención de repetir"
+        }
+      ]
+    },
+    "final": {
+      "kicker": "Mejora continua",
+      "title": "La experiencia del cliente se vuelve medible.",
+      "body": "Cada cita, reserva y visita genera insight operativo que ayuda a los negocios a mejorar la calidad del servicio, la satisfacción del cliente y el crecimiento a largo plazo."
+    }
+  },
+  "howItWorksV2": {
+    "eyebrow": "Experiencia del cliente",
+    "title": "Cada interacción crea la siguiente oportunidad.",
+    "subtitle": "LOQORA® no se detiene cuando se confirma una cita. Coordina todo el recorrido del cliente — desde el primer contacto hasta la prestación del servicio, la recogida de feedback, la mejora de reputación y el negocio futuro.",
+    "journey": [
+      "Lead",
+      "Contacto",
+      "Cita",
+      "Servicio",
+      "Feedback",
+      "Reputación",
+      "Nuevo lead"
+    ],
+    "cards": [
+      {
+        "title": "Experiencias confirmadas",
+        "desc": "Las citas, reservas y visitas se producen con menos fricción y mayor fiabilidad."
+      },
+      {
+        "title": "Recogida de feedback automática",
+        "desc": "Tras la visita, el tratamiento o la reserva, los clientes pueden recibir automáticamente una breve solicitud de feedback."
+      },
+      {
+        "title": "Inteligencia operativa",
+        "desc": "Los comentarios y los datos de satisfacción ayudan a identificar mejoras de servicio y cuellos de botella operativos."
+      },
+      {
+        "title": "Reputación y crecimiento",
+        "desc": "Las experiencias positivas se convierten en reseñas, recomendaciones y futuras oportunidades de negocio."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "Clínicas",
+        "desc": "Tras la cita, el paciente recibe una solicitud de feedback profesional y un campo de comentario opcional."
+      },
+      {
+        "name": "Restaurantes",
+        "desc": "Tras la reserva, los clientes pueden valorar su experiencia y dejar observaciones para futuras visitas."
+      },
+      {
+        "name": "Inmobiliarias",
+        "desc": "Tras la visita al inmueble, los compradores pueden compartir impresiones y nivel de interés, ayudando al agente a priorizar el seguimiento."
+      }
+    ]
+  },
+  "caseStudiesV2": {
+    "eyebrow": "Casos operativos",
+    "title": "Una plataforma. Múltiples sectores.",
+    "subtitle": "Cada sector requiere un enfoque operativo distinto. LOQORA® está diseñado en consecuencia.",
+    "clinic": {
+      "industry": "Clínicas",
+      "title": "Recepción más tranquila, menos citas perdidas",
+      "improvements": [
+        "Menos ausencias en citas",
+        "Menos presión en recepción",
+        "Recordatorios automáticos",
+        "Agenda sincronizada"
+      ]
+    },
+    "restaurant": {
+      "industry": "Restaurantes",
+      "title": "Reservas más fluidas, mejor coordinación",
+      "improvements": [
+        "Reservas más fluidas",
+        "Mejor coordinación interna",
+        "Mejor experiencia del cliente",
+        "Recordatorios de reserva automáticos"
+      ]
+    },
+    "realEstate": {
+      "industry": "Inmobiliarias",
+      "title": "Respuesta más rápida a leads, más visitas confirmadas",
+      "improvements": [
+        "Respuesta rápida a leads",
+        "Más visitas confirmadas",
+        "Seguimiento estructurado",
+        "Agenda coordinada del agente"
+      ]
+    }
+  },
+  "roiV2": {
+    "eyebrow": "Transformación operativa",
+    "title": "De la fricción operativa a la claridad operativa",
+    "subtitle": "LOQORA® no añade otra herramienta. Conecta la comunicación, la agenda y las interacciones con el cliente en un único flujo operativo coordinado.",
+    "beforeLabel": "Antes",
+    "afterLabel": "Después",
+    "before": [
+      "Recordatorios manuales",
+      "Confirmaciones perdidas",
+      "Confusión en la agenda",
+      "Seguimiento inconsistente",
+      "Comunicación fragmentada"
+    ],
+    "after": [
+      "Coordinación automatizada",
+      "Agenda sincronizada",
+      "Visibilidad centralizada",
+      "Comunicación consistente",
+      "Claridad operativa"
+    ]
+  },
+  "contactV2": {
+    "eyebrow": "Revisión operativa privada",
+    "title": "Descubra cómo encaja LOQORA® en su negocio.",
+    "subtitle": "Una sesión dirigida por el fundador, diseñada para entender su operativa antes de proponer nada.",
+    "steps": [
+      {
+        "k": "Operaciones actuales",
+        "v": "Cómo funciona su negocio hoy."
+      },
+      {
+        "k": "Fricción operativa",
+        "v": "Los cuellos de botella silenciosos que le ralentizan."
+      },
+      {
+        "k": "Revisión operativa",
+        "v": "Brechas de coordinación y oportunidades perdidas."
+      },
+      {
+        "k": "Claridad",
+        "v": "Una imagen clara de lo que funciona y lo que no."
+      }
+    ],
+    "quote": "Toda implementación empieza por entender cómo funciona ya su negocio.",
+    "deliverablesTitle": "Qué recibirá",
+    "deliverables": [
+      "Revisión del flujo operativo",
+      "Evaluación de la comunicación",
+      "Identificación de cuellos de botella",
+      "Recomendaciones prácticas",
+      "Impacto operativo estimado",
+      "Hoja de ruta personalizada de próximos pasos"
+    ],
+    "trust": [
+      "Revisión dirigida por el fundador",
+      "Sin compromiso",
+      "Recomendaciones personalizadas",
+      "Conversación confidencial"
+    ],
+    "successTitle": "Solicitud recibida",
+    "successBody": "Le contactaremos en breve para agendar su Revisión Operativa Privada.",
+    "limited": "Con cita previa",
+    "formTitle": "Solicite su revisión operativa privada",
+    "formSubtitle": "Cuéntenos brevemente sobre su negocio para preparar una revisión operativa personalizada e identificar oportunidades de automatización, coordinación y crecimiento.",
+    "labels": {
+      "name": "Nombre",
+      "company": "Empresa",
+      "email": "Email",
+      "phone": "Teléfono",
+      "volume": "Actividad mensual del negocio"
+    },
+    "placeholders": {
+      "name": "Su nombre completo",
+      "company": "Su empresa",
+      "email": "tu@empresa.com",
+      "phone": "+34 …",
+      "volume": "Seleccione nivel de actividad"
+    },
+    "volumes": {
+      "a": "Menos de 50",
+      "b": "50 – 200",
+      "c": "200 – 500",
+      "d": "Más de 500"
+    },
+    "submit": "Hablemos",
+    "sending": "Enviando…",
+    "contactBtn": "Contáctenos",
+    "consent": "Al enviar, acepta ser contactado por email, WhatsApp o teléfono.",
+    "toastError": "Por favor, complete todos los campos correctamente.",
+    "toastSuccess": "Solicitud recibida. Le contactaremos en breve.",
+    "toastSendError": "No pudimos enviar tu solicitud. Inténtalo de nuevo."
+  },
+  "footerV2": {
+    "tagline": "Coordinación operativa",
+    "industriesLine": "Clínicas · Restaurantes · Inmobiliarias",
+    "contactTitle": "Contacto",
+    "location": "Barcelona · España",
+    "exploreTitle": "Explorar",
+    "exploreLinks": [
+      {
+        "label": "Inicio",
+        "href": "#top"
+      },
+      {
+        "label": "Clínicas",
+        "href": "#clinicas"
+      },
+      {
+        "label": "Restaurantes",
+        "href": "#restaurantes"
+      },
+      {
+        "label": "Inmobiliarias",
+        "href": "#inmobiliarias"
+      },
+      {
+        "label": "Revisión Operativa Privada",
+        "href": "#contact"
+      },
+      {
+        "label": "Preguntas frecuentes",
+        "href": "#faq"
+      }
+    ],
+    "legalTitle": "Legal",
+    "legalLinks": [
+      {
+        "label": "Aviso legal",
+        "href": "/legal-notice"
+      },
+      {
+        "label": "Política de privacidad",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Términos y condiciones",
+        "href": "/terms-and-conditions"
+      },
+      {
+        "label": "Política de cookies",
+        "href": "/cookie-policy"
+      }
+    ],
+    "followTitle": "Sigue a LOQORA®",
+    "rights": "Todos los derechos reservados",
+    "backToTop": "Volver arriba"
+  },
+  "legal": {
+    "back": "← Volver a LOQORA",
+    "updated": "Última actualización: junio de 2026",
+    "privacy": {
+      "title": "Política de Privacidad",
+      "intro": "Esta Política de Privacidad explica cómo LOQORA trata los datos personales de los usuarios que visitan nuestro sitio web o interactúan con nuestros servicios, de conformidad con el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica española 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Responsable del tratamiento",
+          "bodyHtml": "Nombre comercial: LOQORA<br/>Titular: Dennis Melvin Hensen<br/>Ubicación: Barcelona, España<br/>Correo electrónico: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Sitio web: loqora.es"
+        },
+        {
+          "h2": "2. Finalidad del tratamiento",
+          "bodyHtml": "Tratamos los datos personales con las siguientes finalidades:<br/>• Responder a los mensajes enviados a través de nuestros formularios de contacto<br/>• Coordinar y prestar las Revisiones Operativas Privadas<br/>• Gestionar solicitudes de demostración y cualificar oportunidades<br/>• Atender consultas comerciales y elaborar propuestas<br/>• Mantener la comunicación comercial habitual con clientes y posibles clientes"
+        },
+        {
+          "h2": "3. Base legal",
+          "bodyHtml": "Cada tratamiento se ampara en una de las siguientes bases jurídicas:<br/>• Consentimiento libremente prestado al enviar un formulario o suscribirse a una comunicación<br/>• Aplicación de medidas precontractuales solicitadas por el interesado<br/>• Ejecución de un contrato una vez formalizada la relación<br/>• Cumplimiento de obligaciones legales aplicables (contables, fiscales y mercantiles)<br/>• Interés legítimo en responder a consultas comerciales cualificadas y garantizar la seguridad de nuestros sistemas"
+        },
+        {
+          "h2": "4. Categorías de datos",
+          "bodyHtml": "Según la interacción podemos tratar:<br/>• Nombre<br/>• Empresa<br/>• Correo electrónico<br/>• Teléfono<br/>• Sector de actividad o volumen operativo estimado<br/>• Contenido del mensaje y cualquier dato que decida compartir<br/>• Datos técnicos de navegación, como dirección IP, navegador, dispositivo, idioma y páginas visitadas"
+        },
+        {
+          "h2": "5. Conservación de los datos",
+          "body": "Los datos personales se conservan únicamente durante el tiempo necesario para cumplir la finalidad para la que fueron recogidos y atender las obligaciones legales de conservación. Los datos derivados de consultas se conservan hasta 24 meses desde el último contacto relevante. Los datos contractuales y contables se conservan durante los plazos exigidos por la legislación mercantil y fiscal española. Transcurridos esos plazos los datos se suprimen o anonimizan de forma segura."
+        },
+        {
+          "h2": "6. Prestadores de servicios",
+          "body": "Para operar el sitio web y prestar nuestros servicios contamos con un conjunto limitado de proveedores de confianza que actúan como encargados del tratamiento, incluyendo alojamiento e infraestructura, envío de correo transaccional, analítica y herramientas de comunicación con clientes. Todos los encargados están vinculados mediante el correspondiente contrato y tratan los datos exclusivamente conforme a nuestras instrucciones."
+        },
+        {
+          "h2": "7. Transferencias internacionales",
+          "body": "Algunos proveedores pueden tratar datos fuera del Espacio Económico Europeo. En tal caso, las transferencias se realizan con las garantías adecuadas previstas por el RGPD, como las Cláusulas Contractuales Tipo aprobadas por la Comisión Europea o decisiones de adecuación del país de destino."
+        },
+        {
+          "h2": "8. Derechos del usuario",
+          "bodyHtml": "En cualquier momento puede ejercer los siguientes derechos:<br/>• Acceso a sus datos personales<br/>• Rectificación de datos inexactos<br/>• Supresión (\"derecho al olvido\")<br/>• Limitación del tratamiento<br/>• Oposición al tratamiento<br/>• Portabilidad de los datos<br/>• Retirada del consentimiento previamente prestado<br/>Para ejercerlos puede escribir a <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>. Asimismo, tiene derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (AEPD, www.aepd.es)."
+        },
+        {
+          "h2": "9. Medidas de seguridad",
+          "body": "LOQORA aplica medidas técnicas y organizativas apropiadas para proteger los datos personales frente a accesos no autorizados, pérdida, alteración o divulgación. Entre ellas se incluyen el cifrado en tránsito (HTTPS), el control de accesos, el principio de mínimo privilegio, el almacenamiento seguro de credenciales y la revisión periódica de nuestros proveedores y procesos."
+        },
+        {
+          "h2": "10. Cookies",
+          "bodyHtml": "El sitio web utiliza un conjunto mínimo de cookies estrictamente necesarias y, previa aceptación, cookies analíticas. La información detallada y la gestión de preferencias están disponibles en la <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Política de Cookies</a>."
+        },
+        {
+          "h2": "11. Cambios en esta Política",
+          "body": "Esta Política de Privacidad puede actualizarse para reflejar cambios en nuestros servicios, proveedores o en la legislación aplicable. La versión más reciente estará siempre disponible en esta página, con la correspondiente fecha de actualización."
+        },
+        {
+          "h2": "12. Contacto",
+          "bodyHtml": "Para cualquier cuestión relativa a esta Política de Privacidad o al tratamiento de sus datos personales, puede contactarnos en <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Términos y Condiciones",
+      "intro": "Estos Términos y Condiciones regulan el acceso y uso del sitio web de LOQORA® (loqora.es) y de los servicios aquí descritos. Al acceder o utilizar este sitio web, usted acepta quedar vinculado por estos términos en su totalidad. Si no está de acuerdo con alguna parte de estos términos, le rogamos que se abstenga de utilizar el sitio web.",
+      "sections": [
+        {
+          "h2": "1. Introducción",
+          "body": "El objeto de estos Términos y Condiciones es establecer las normas que rigen el acceso y uso del sitio web de LOQORA®, así como los derechos y obligaciones de los usuarios y de LOQORA. Estas condiciones tienen por finalidad garantizar un uso transparente, lícito y responsable del sitio web y de la información que proporciona."
+        },
+        {
+          "h2": "2. Ámbito de aplicación",
+          "body": "Estos Términos y Condiciones se aplican a todos los visitantes, usuarios y clientes que accedan o utilicen el sitio web de LOQORA®. Rigen toda interacción con el sitio, incluyendo la navegación, el envío de formularios, la descarga de contenidos y cualquier otra actividad realizada a través del dominio loqora.es."
+        },
+        {
+          "h2": "3. Servicios",
+          "bodyHtml": "LOQORA presta servicios profesionales en el ámbito de la consultoría operativa, la automatización de procesos empresariales, la integración de sistemas, la optimización de flujos de trabajo y las soluciones tecnológicas para empresas.<br/><br/>El alcance específico, los entregables, los plazos y las condiciones comerciales de cada proyecto se definen de forma individualizada con cada cliente mediante propuestas, contratos, planes de trabajo, presupuestos o acuerdos de servicio independientes. Ningún contenido de este sitio web constituye una oferta vinculante de prestación de servicios."
+        },
+        {
+          "h2": "4. Carácter meramente informativo del sitio web",
+          "body": "La información publicada en el sitio web de LOQORA® se proporciona únicamente con fines informativos y comerciales. No constituye asesoramiento profesional, una oferta contractual vinculante ni una garantía de resultados específicos. Los usuarios no deberían tomar decisiones empresariales exclusivamente sobre la base del contenido publicado en este sitio sin obtener asesoramiento profesional personalizado."
+        },
+        {
+          "h2": "5. Propuestas y acuerdos",
+          "body": "Cualquier prestación de servicios con LOQORA está sujeta a la firma de un acuerdo escrito independiente, propuesta, plan de trabajo o presupuesto que establece los términos específicos, precios, alcance y condiciones aplicables a dicha prestación. En caso de discrepancia entre estos Términos y Condiciones y un acuerdo escrito específico, prevalecerán las condiciones del acuerdo escrito específico."
+        },
+        {
+          "h2": "6. Obligaciones del usuario",
+          "bodyHtml": "Al utilizar este sitio web, el usuario se compromete a:<br/><br/>• Utilizar el sitio de forma lícita, responsable y de buena fe.<br/>• No intentar perturbar, dañar o interferir en el funcionamiento normal del sitio web o sus sistemas subyacentes.<br/>• No acceder a sistemas, datos o áreas del sitio web para los que no esté autorizado.<br/>• No utilizar el sitio web para transmitir material ilícito, dañino, amenazante, abusivo o de cualquier otra forma objetable.<br/>• No reproducir, duplicar, copiar, vender o explotar cualquier parte del sitio web con fines comerciales sin consentimiento previo por escrito.<br/>• Garantizar que cualquier información proporcionada a través de formularios de contacto u otros canales sea veraz y exacta."
+        },
+        {
+          "h2": "7. Propiedad intelectual e industrial",
+          "bodyHtml": "Todos los contenidos del sitio web de LOQORA® — incluyendo, sin carácter limitativo, textos, gráficos, logotipos, iconos, imágenes, material audiovisual, software, código fuente, diseños, maquetaciones y el nombre y marca LOQORA® — son propiedad exclusiva de Dennis Melvin Hensen (que opera bajo el nombre comercial LOQORA) o de terceros que han autorizado su uso.<br/><br/>Dichos contenidos están protegidos por la normativa española e internacional sobre propiedad intelectual e industrial. Queda prohibida cualquier reproducción, distribución, comunicación pública, transformación o cualquier otra forma de explotación, total o parcial, sin el consentimiento previo expreso y por escrito del titular."
+        },
+        {
+          "h2": "8. Limitación de responsabilidad",
+          "bodyHtml": "LOQORA no garantiza la disponibilidad continua, ininterrumpida o libre de errores del sitio web. El sitio se proporciona \"tal cual\" y \"según disponibilidad\".<br/><br/>En la medida máxima permitida por la legislación aplicable, LOQORA no será responsable de:<br/><br/>• Cualquier daño directo, indirecto, incidental, especial o consecuente derivado del uso o la imposibilidad de uso del sitio web.<br/>• Cualquier pérdida de beneficios, ingresos, datos, oportunidades de negocio o fondo de comercio derivada del uso o inactividad del sitio web.<br/>• Cualquier inexactitud, error u omisión en los contenidos publicados en el sitio web.<br/>• Cualquier decisión tomada por los usuarios sobre la base de la información proporcionada en el sitio web.<br/><br/>El usuario asume la plena responsabilidad de cualquier decisión adoptada sobre la base del contenido de este sitio web."
+        },
+        {
+          "h2": "9. Servicios de terceros",
+          "bodyHtml": "El sitio web de LOQORA® puede contener enlaces, referencias o integraciones a sitios web, plataformas o servicios de terceros. Estos se proporcionan únicamente por conveniencia y con fines informativos.<br/><br/>LOQORA no controla, respalda ni asume responsabilidad alguna por el contenido, las prácticas de privacidad, los términos de uso, la disponibilidad o la seguridad de dichos servicios de terceros. La inclusión de cualquier enlace no implica asociación, colaboración, patrocinio o aprobación por parte de LOQORA. Los usuarios acceden a los servicios de terceros bajo su propia responsabilidad y deberían revisar los términos y políticas aplicables de dichos servicios."
+        },
+        {
+          "h2": "10. Privacidad y protección de datos",
+          "bodyHtml": "LOQORA se compromete a proteger los datos personales de sus usuarios de conformidad con el Reglamento (UE) 2016/679 (RGPD), la Ley Orgánica 3/2018 (LOPDGDD) y demás legislación aplicable en materia de protección de datos.<br/><br/>Para obtener información detallada sobre cómo se recogen, tratan, conservan y protegen los datos personales, así como sobre los derechos de los usuarios y la forma de ejercerlos, consulte nuestra <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Política de Privacidad</a> y nuestra <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Política de Cookies</a>."
+        },
+        {
+          "h2": "11. Modificaciones",
+          "body": "LOQORA se reserva el derecho de actualizar, modificar o sustituir estos Términos y Condiciones en cualquier momento y sin previo aviso. Los cambios surtirán efecto inmediatamente después de su publicación en esta página. La fecha de la última actualización se indicará siempre al final de la página. El uso continuado del sitio web después de dichos cambios constituirá la aceptación de los términos revisados. Se recomienda a los usuarios revisar esta página periódicamente."
+        },
+        {
+          "h2": "12. Ley aplicable y jurisdicción",
+          "body": "Estos Términos y Condiciones se regirán e interpretarán de conformidad con la legislación española. Cualquier disputa, controversia o reclamación derivada de o relacionada con estos términos, o con el uso del sitio web de LOQORA®, se someterá a la jurisdicción exclusiva de los Juzgados y Tribunales de la ciudad de Barcelona, España, a los que las partes se someten expresamente, con renuncia a cualquier otro fuero que pudiera corresponderles, salvo cuando la normativa imperativa de protección de los consumidores disponga otra cosa."
+        },
+        {
+          "h2": "13. Contacto",
+          "bodyHtml": "Para cualquier consulta, solicitud o comunicación relacionada con estos Términos y Condiciones, puede dirigirse a:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, España<br/>Correo electrónico: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Sitio web: loqora.es"
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "intro": "Esta Política de Cookies explica cómo LOQORA® utiliza cookies y tecnologías similares en nuestro sitio web. Se proporciona en cumplimiento del Reglamento (UE) 2016/679 (RGPD), la Ley 34/2002 de Servicios de la Sociedad de la Información (LSSI-CE) y la Ley Orgánica 3/2018 de Protección de Datos (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Qué son las cookies",
+          "body": "Las cookies son pequeños archivos de texto que se almacenan en su dispositivo (ordenador, tablet, smartphone u otro) cuando visita un sitio web. Permiten que el sitio recuerde sus acciones y preferencias (como el idioma, la configuración de visualización y otras elecciones) durante un período de tiempo, de modo que no tenga que volver a introducirlas cada vez que regresa. Las cookies mejoran la funcionalidad, la seguridad y la experiencia de usuario del sitio web al habilitar funciones como la memoria del idioma, el equilibrio de carga y la gestión de sesiones."
+        },
+        {
+          "h2": "2. Responsable del tratamiento",
+          "bodyHtml": "Nombre comercial: LOQORA<br/>Titular: Dennis Melvin Hensen<br/>Ubicación: Barcelona, España<br/>Correo electrónico: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Sitio web: loqora.es"
+        },
+        {
+          "h2": "3. Tipos de cookies",
+          "bodyHtml": "LOQORA utiliza únicamente las cookies estrictamente necesarias para el correcto funcionamiento y la mejora continua del sitio web y sus servicios. Las categorías son:<br/><br/>• Cookies Estrictamente Necesarias — Esenciales para el funcionamiento del sitio web. Habilitan funciones principales como la memoria de la preferencia de idioma, los tokens de seguridad y la gestión de sesiones. El sitio no puede funcionar correctamente sin estas cookies.<br/>• Cookies Funcionales — Ayudan a proporcionar una funcionalidad y personalización mejoradas, como recordar sus preferencias y configuraciones entre visitas.<br/>• Cookies Analíticas — Permiten a LOQORA comprender cómo los visitantes interactúan con el sitio web, qué páginas son las más visitadas y cómo se puede mejorar la experiencia del usuario. Estas cookies se utilizan únicamente de forma opt-in.<br/>• Cookies de Rendimiento — Recopilan información sobre cómo los visitantes utilizan el sitio web, como informes de errores y tiempos de carga, para garantizar que el sitio funcione de manera eficiente."
+        },
+        {
+          "h2": "4. Cookies actualmente en uso",
+          "body": "Las cookies específicas que se colocan en su dispositivo pueden variar en función de los servicios, integraciones y herramientas activas del sitio web en cada momento. A medida que LOQORA añade o actualiza servicios — como mejoras de alojamiento, integraciones de CRM, plataformas de agenda, herramientas analíticas, plataformas de comunicación o sistemas de automatización — las cookies asociadas pueden cambiar en consecuencia. LOQORA mantendrá esta política actualizada para reflejar cualquier cambio material."
+        },
+        {
+          "h2": "5. Servicios de terceros",
+          "bodyHtml": "Algunos servicios y plataformas integrados que utiliza LOQORA pueden colocar cookies o utilizar tecnologías de seguimiento similares en su dispositivo. Estos proveedores operan bajo sus propias políticas de privacidad y cookies. Las categorías de servicios de terceros que pueden utilizar cookies incluyen:<br/><br/>• Proveedores de alojamiento<br/>• Sistemas CRM<br/>• Plataformas de agenda<br/>• Herramientas analíticas<br/>• Plataformas de comunicación<br/>• Plataformas de automatización<br/><br/>LOQORA selecciona proveedores que mantienen estándares apropiados de protección de datos, pero recomendamos revisar las políticas individuales de cada servicio para obtener información completa."
+        },
+        {
+          "h2": "6. Consentimiento de cookies",
+          "body": "Cuando visita el sitio web de LOQORA por primera vez, puede aparecer un banner de consentimiento de cookies que le permite aceptar, rechazar o personalizar sus preferencias de cookies. Puede cambiar sus preferencias en cualquier momento. Las cookies estrictamente necesarias no pueden desactivarse, ya que son necesarias para el funcionamiento básico del sitio."
+        },
+        {
+          "h2": "7. Gestión desde el navegador",
+          "bodyHtml": "Puede controlar, restringir, bloquear o eliminar las cookies en cualquier momento a través de la configuración de su navegador. El proceso varía según el navegador. Para obtener orientación, consulte la sección de ayuda de su navegador:<br/><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.google.com/chrome/answer/95647\" target=\"_blank\" rel=\"noopener noreferrer\">Google Chrome</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.mozilla.org/es/kb/proteccion-antirrastreo-mejorada-firefox-escritorio\" target=\"_blank\" rel=\"noopener noreferrer\">Mozilla Firefox</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.apple.com/es-es/guide/safari/sfri11471/mac\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Safari</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.microsoft.com/es-es/microsoft-edge/eliminar-cookies-en-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Edge</a><br/><br/>Tenga en cuenta que desactivar ciertas cookies puede afectar a la funcionalidad y la experiencia de usuario del sitio web."
+        },
+        {
+          "h2": "8. Transferencias internacionales",
+          "body": "Algunos proveedores de terceros pueden procesar datos, incluidos datos de cookies, fuera del Espacio Económico Europeo (EEE). En tales casos, LOQORA garantiza que se aplican las salvaguardias apropiadas de conformidad con los requisitos del RGPD, como las Cláusulas Contractuales Tipo (CCT) aprobadas por la Comisión Europea, o el recurso a decisiones de adecuación cuando sea aplicable."
+        },
+        {
+          "h2": "9. Actualizaciones de esta política",
+          "body": "LOQORA puede actualizar esta Política de Cookies periódicamente para reflejar cambios en los requisitos legales, la tecnología, las prácticas operativas o los servicios e integraciones utilizados en el sitio web. Se recomienda a los usuarios revisar esta página de forma periódica. Los cambios significativos se comunicarán cuando corresponda."
+        },
+        {
+          "h2": "10. Contacto",
+          "bodyHtml": "Si tiene alguna pregunta sobre esta Política de Cookies o sobre cómo se utilizan las cookies en el sitio web de LOQORA, póngase en contacto con nosotros:<br/><br/><a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    },
+    "notice": {
+      "title": "Aviso Legal",
+      "intro": "El presente Aviso Legal recoge la información general sobre la titularidad de este sitio web y las condiciones de uso del mismo, en cumplimiento de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 de Protección de Datos Personales y garantía de los derechos digitales (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Información del titular",
+          "bodyHtml": "En cumplimiento del artículo 10 de la Ley 34/2002 (LSSI-CE), el titular de este sitio web es:<br/><br/>Titular: Dennis Melvin Hensen<br/>NIE: X3731132A<br/>Nombre comercial: LOQORA<br/>Domicilio: Barcelona, España<br/>Correo electrónico: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Sitio web: loqora.es"
+        },
+        {
+          "h2": "2. Objeto del sitio web",
+          "body": "Este sitio web tiene por objeto presentar la actividad profesional de LOQORA, describir sus servicios y ofrecer un canal de contacto a clientes y colaboradores potenciales interesados en consultoría operativa, automatización de procesos empresariales, integración de sistemas, optimización de flujos de trabajo y soluciones tecnológicas para empresas."
+        },
+        {
+          "h2": "3. Condiciones de uso",
+          "body": "El acceso y la utilización de este sitio web atribuyen la condición de usuario e implican la aceptación plena de los términos recogidos en el presente Aviso Legal. El usuario se compromete a utilizar el sitio y sus contenidos de conformidad con la ley, el orden público y la buena fe, absteniéndose de cualquier conducta que pueda dañar el normal funcionamiento del sitio, los derechos de LOQORA o los de terceros."
+        },
+        {
+          "h2": "4. Propiedad intelectual e industrial",
+          "body": "Todos los contenidos de este sitio web — incluyendo, sin carácter limitativo, textos, gráficos, logotipos, iconos, imágenes, material audiovisual, software, código fuente y diseño — así como el nombre y la marca LOQORA, son propiedad de Dennis Melvin Hensen o, en su caso, de terceros que han autorizado su uso, y están protegidos por la normativa española e internacional sobre propiedad intelectual e industrial. Queda prohibida su reproducción, distribución, comunicación pública, transformación o cualquier otra forma de explotación sin el consentimiento expreso y por escrito del titular."
+        },
+        {
+          "h2": "5. Limitación de responsabilidad",
+          "body": "LOQORA no garantiza la disponibilidad continua ni la ausencia de errores o interrupciones del sitio web y no será responsable de los daños y perjuicios, directos o indirectos, derivados de su uso, de la imposibilidad de acceder al mismo o de la falta de veracidad, exactitud o actualización de la información. El usuario asume la exclusiva responsabilidad por las decisiones que adopte sobre la base del contenido del sitio web."
+        },
+        {
+          "h2": "6. Enlaces externos",
+          "body": "Este sitio web puede contener enlaces a sitios de terceros. LOQORA no controla ni se responsabiliza del contenido, las prácticas de privacidad o el funcionamiento de dichos sitios externos. La inclusión de tales enlaces no implica ningún tipo de aprobación o asociación con sus operadores."
+        },
+        {
+          "h2": "7. Protección de datos",
+          "bodyHtml": "El tratamiento de datos personales realizado a través de este sitio web cumple con el Reglamento (UE) 2016/679 (RGPD) y la Ley Orgánica 3/2018 (LOPDGDD). Para obtener información completa sobre cómo se recogen, utilizan, conservan y protegen los datos personales, así como sobre los derechos de los interesados y la forma de ejercerlos, consulte nuestra <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Política de Privacidad</a>."
+        },
+        {
+          "h2": "8. Servicios ofrecidos",
+          "body": "LOQORA presta servicios profesionales en el ámbito de la consultoría operativa, la automatización de procesos empresariales, la integración de sistemas, la optimización de flujos de trabajo y las soluciones tecnológicas para empresas. El alcance, los entregables y las condiciones concretas de cada proyecto se acuerdan de forma individualizada con cada cliente mediante un contrato escrito independiente."
+        },
+        {
+          "h2": "9. Legislación aplicable y jurisdicción",
+          "body": "El presente Aviso Legal se rige por la legislación española. Para la resolución de cualquier controversia derivada del acceso o uso de este sitio web, las partes se someten expresamente a los Juzgados y Tribunales de la ciudad de Barcelona, España, con renuncia a cualquier otro fuero que pudiera corresponderles, salvo cuando la normativa imperativa de protección de los consumidores disponga otra cosa."
+        },
+        {
+          "h2": "10. Contacto",
+          "bodyHtml": "Para cualquier consulta, solicitud o comunicación relativa al presente Aviso Legal, puede dirigirse al titular del sitio web a través de:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, España<br/>Correo electrónico: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    }
+  }
+}

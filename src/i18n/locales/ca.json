@@ -1,0 +1,3270 @@
+{
+  "nav": {
+    "clinics": "Clíniques",
+    "hospitality": "Restaurants",
+    "realEstate": "Immobiliàries",
+    "how": "Com funciona",
+    "pricing": "Revisió Operativa Privada",
+    "faq": "FAQ",
+    "seeLiveDemo": "Veure el sistema",
+    "bookStrategy": "Revisió Operativa Privada",
+    "contactUs": "Contacta'ns"
+  },
+  "midCta": {
+    "eyebrow": "Revisió operativa",
+    "title": "Si això ja reflecteix com opera, parlem-ne.",
+    "description": "Una conversa breu i consultiva sobre la seva coordinació actual — on l'estructura milloraria de manera natural. Sense presentació, sense pressió.",
+    "button": "Parlem"
+  },
+  "hero": {
+    "label": "La capa de coordinació",
+    "headline": "Claredat operativa per a clíniques, restaurants i immobiliàries.",
+    "subtitle": "LOQORA® connecta la comunicació, l'agenda i el flux de clients i visites en una única capa operativa coordinada — perquè el teu equip gestioni el dia, no la safata d'entrada.",
+    "benefits": [
+      "Comunicació sincronitzada",
+      "Agenda coordinada",
+      "Continuïtat operativa",
+      "Visibilitat de fluxos",
+      "Operacions diàries en calma"
+    ],
+    "ctaPrimary": "Parlem",
+    "ctaSecondary": "Veure com funciona",
+    "trusted": "Connectant persones, sistemes i operacions diàries.",
+    "panel": {
+      "title": "Avui · Operacions",
+      "live": "En viu",
+      "appointments": "Cites",
+      "confirmed": "confirmades",
+      "pending": "pendents",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "channel": "WhatsApp confirmat",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "channel": "Recordatori enviat · esperant resposta",
+          "status": "pending"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "channel": "Reprogramada automàticament",
+          "status": "reschedule"
+        },
+        {
+          "time": "16:30",
+          "name": "Marco Rossi",
+          "channel": "WhatsApp confirmat · CRM sincronitzat",
+          "status": "confirmed"
+        }
+      ],
+      "sync": "CRM sincronitzat",
+      "channels": "WhatsApp · Calendari · CRM"
+    },
+    "industries": "Per a clíniques · immobiliàries · hostaleria",
+    "intro": "Pensat per a",
+    "pillars": {
+      "clinics": {
+        "title": "Clíniques",
+        "desc": "Cites, recordatoris i comunicació amb pacients sincronitzats."
+      },
+      "restaurants": {
+        "title": "Restaurants",
+        "desc": "Reserves, confirmacions i flux de clients i visites sense soroll."
+      },
+      "realEstate": {
+        "title": "Immobiliàries",
+        "desc": "Leads, visites i seguiments coordinats en tots els canals."
+      }
+    },
+    "exploreCta": "Veure solució",
+    "impact": "Menys coordinació manual. Menys cites perdudes. Més temps per atendre els clients."
+  },
+  "flows": {
+    "eyebrow": "Sectors",
+    "title": "Dissenyat per a negocis basats en cites",
+    "subtitle": "Cada workflow de LOQORA® s'adapta a la realitat operativa del teu sector.",
+    "cards": {
+      "clinics": {
+        "title": "Clíniques i Salut",
+        "tags": [
+          "Confirmacions",
+          "Recordatoris",
+          "Reprogramació",
+          "Reducció d'absències",
+          "Fluxos de recepció",
+          "Comunicació amb pacients"
+        ],
+        "desc": "Redueix cites perdudes i millora la coordinació de pacients sense augmentar la càrrega administrativa."
+      },
+      "hospitality": {
+        "title": "Hostaleria i Gestió d'Hostes",
+        "tags": [
+          "Coordinació de reserves",
+          "Comunicació amb hostes",
+          "Confirmacions",
+          "Organització d'agenda",
+          "Experiència de l'hoste",
+          "Eficiència operativa"
+        ],
+        "desc": "Mantén reserves, comunicació amb hostes i coordinació operativa funcionant sense problemes."
+      },
+      "realEstate": {
+        "title": "Immobiliària i Visites a Propietats",
+        "tags": [
+          "Agenda de visites",
+          "Seguiment de leads",
+          "Confirmacions de comprador",
+          "Recordatoris automàtics",
+          "Coordinació de visites",
+          "Menys feina manual"
+        ],
+        "desc": "Automatitza la coordinació de visites a propietats i redueix oportunitats perdudes per seguiment manual."
+      }
+    }
+  },
+  "system": {
+    "title": "Un recorregut de client coordinat.",
+    "subtitle": "No eines desconnectades.",
+    "footer": "Des del primer contacte fins a relacions a llarg termini — connectat, automatitzat i mesurable.",
+    "steps": {
+      "Discovery": "Descobriment",
+      "Contact": "Contacte",
+      "Confirmation": "Confirmació",
+      "Visit": "Visita",
+      "Followup": "Seguiment",
+      "Retention": "Retenció"
+    }
+  },
+  "problem": {
+    "eyebrow": "El problema amagat",
+    "title": "El problema operatiu ocult",
+    "p1": "La majoria d'empreses no perden oportunitats per qualitat o preu. Les perden per escletxes de comunicació, fricció en l'agenda, respostes tardanes i fluxos de treball fragmentats.",
+    "p2": "Aquests punts de fricció invisibles erosionen ingressos, danyen la confiança del client i esgoten l'energia de l'equip — abans que ningú s'adoni de què va fallar.",
+    "p3": "LOQORA® elimina aquests buits operatius connectant comunicació, agenda, automatització i seguiment de clients en un únic sistema intel·ligent.",
+    "trust": "Una imatge professional genera confiança en els teus clients.",
+    "items": [
+      {
+        "title": "Cites perdudes i absències",
+        "desc": "Cada cita perduda significa temps perdut, ingressos perduts i ineficiència operativa."
+      },
+      {
+        "title": "Confirmacions manuals i comunicació repetitiva",
+        "desc": "El teu equip perd hores valuoses repetint les mateixes confirmacions, recordatoris i missatges de seguiment en lloc de centrar-se en clients i creixement."
+      },
+      {
+        "title": "Oportunitats qualificades que perden interès",
+        "desc": "Els clients potencials sovint desapareixen perquè les respostes, el seguiment o l'agenda no van ser prou ràpids."
+      },
+      {
+        "title": "Agendes desorganitzades i canvis d'última hora",
+        "desc": "Reserves duplicades, cancel·lacions i calendaris fragmentats generen estrès innecessari i redueixen el control operatiu."
+      },
+      {
+        "title": "Oportunitats perdudes per resposta lenta",
+        "desc": "Les empreses perden oportunitats valuoses simplement perquè una altra empresa va respondre més ràpid i de manera més consistent."
+      },
+      {
+        "title": "Comunicació i dades disperses entre plataformes",
+        "desc": "Formularis web, WhatsApp, email, xarxes socials i plataformes de reserves sovint funcionen per separat, creant confusió i una gestió de client desconnectada."
+      }
+    ]
+  },
+  "how": {
+    "eyebrow": "Flux operatiu",
+    "title": "Com funciona LOQORA®",
+    "subtitle": "De les sol·licituds entrants a les cites confirmades, els seguiments automàtics i la claredat operativa.",
+    "step": "PAS",
+    "steps": [
+      {
+        "title": "Sol·licitud entrant",
+        "desc": "Consultes des del web, WhatsApp, Instagram, email o telèfon entren al sistema."
+      },
+      {
+        "title": "Qualificació intel·ligent",
+        "desc": "LOQORA® organitza, prioritza i encamina cada sol·licitud automàticament."
+      },
+      {
+        "title": "Comunicació amb el client",
+        "desc": "Confirmacions, recordatoris i seguiments automàtics sense feina manual."
+      },
+      {
+        "title": "Sincronització d'agenda i equip",
+        "desc": "Cites, horaris i coordinació interna es mantenen sincronitzats."
+      },
+      {
+        "title": "Visibilitat operativa",
+        "desc": "El teu negoci funciona amb menys colls d'ampolla, menys no-shows i millor experiència del client."
+      }
+    ],
+    "kpis": [
+      {
+        "value": "−68%",
+        "label": "Coordinació manual"
+      },
+      {
+        "value": "3,4×",
+        "label": "Respostes més ràpides"
+      },
+      {
+        "value": "+27%",
+        "label": "Més cites confirmades"
+      }
+    ]
+  },
+  "demo": {
+    "eyebrow": "Demo en viu VisitFlow",
+    "title": "Dissenyat per a agents. Adoptat des del primer dia.",
+    "subtitle": "WhatsApp, trucades, mapes i CRM amb un sol toc. Pensat perquè qualsevol agent — júnior o sènior — el domini en minuts.",
+    "tabs": {
+      "today": "Visites d'avui",
+      "upcoming": "Properes",
+      "confirmed": "Confirmades",
+      "pending": "Pendents",
+      "reschedule": "Reprogramar",
+      "collaboration": "Col·laboració"
+    },
+    "status": {
+      "confirmed": "Confirmada",
+      "pending": "Pendent",
+      "reschedule": "Reprogramar",
+      "collaboration": "Col·laboració"
+    },
+    "empty": "Sense visites en aquesta vista.",
+    "connected": "Connectat:"
+  },
+  "workflow": {
+    "eyebrow": "Flux en viu",
+    "title": "Veu LOQORA® en acció",
+    "subtitle": "Fluxos operatius reals dissenyats per reduir cites perdudes, automatitzar la comunicació i simplificar la coordinació.",
+    "states": {
+      "pending": "Cita",
+      "reminder": "Recordatori",
+      "waiting": "En espera",
+      "confirmed": "Confirmada"
+    },
+    "dashboard": {
+      "today": "Avui · Operacions",
+      "title": "Cites",
+      "confirmed": "Confirmades",
+      "pending": "Pendents",
+      "activity": "Activitat",
+      "synced": "Sincronitzat",
+      "row1desc": "09:30 · Revisió · WhatsApp confirmat",
+      "row2desc": "11:00 · Consulta · esperant resposta",
+      "row3desc": "13:15 · Reprogramada automàticament",
+      "row4desc": "16:30 · CRM sincronitzat",
+      "live": "En directe"
+    },
+    "activity": {
+      "confirmation": "Confirmació enviada",
+      "reminder": "Recordatori enviat",
+      "calendar": "Calendari actualitzat",
+      "crm": "CRM sincronitzat"
+    },
+    "phone": {
+      "label": "Experiència del client · WhatsApp"
+    },
+    "micro": {
+      "confirmation": "Confirmació enviada",
+      "reminder": "Recordatori automàtic",
+      "sync": "Agenda sincronitzada",
+      "crm": "CRM actualitzat",
+      "confirmed": "Cita confirmada"
+    },
+    "badge": {
+      "live": "En directe",
+      "confirmed": "Confirmada",
+      "updating": "Actualitzant",
+      "reminderSent": "Recordatori enviat",
+      "pending": "Pendent",
+      "new": "Nou"
+    },
+    "feed": {
+      "reminder": "Recordatori enviat a Marta García",
+      "confirmed": "Marta García ha confirmat la cita",
+      "updated": "Estat de la cita actualitzat"
+    },
+    "chat": {
+      "today": "AVUI",
+      "encryption": "🔒 Els missatges estan xifrats d'extrem a extrem.",
+      "online": "en línia",
+      "botName": "Clínica Barcelona",
+      "greetingPre": "Hola Marta 👋 Et recordem la teva cita d'avui a les ",
+      "greetingPost": ".",
+      "replyHelp": "Respon a continuació per confirmar o reprogramar.",
+      "confirm": "Confirmar",
+      "reschedule": "Reprogramar",
+      "cancel": "Cancel·lar",
+      "userReply": "Confirmar ✅",
+      "confirmedTitle": "Cita confirmada",
+      "confirmedDesc": "T'esperem avui a les 09:30.",
+      "placeholder": "Missatge"
+    }
+  },
+  "stack": {
+    "eyebrow": "Stack d'automatització",
+    "title": "Sistemes intel·ligents. Construïts per a empreses modernes.",
+    "subtitle": "LOQORA® desenvolupa sistemes d'automatització orientats al futur, construïts sobre tecnologies modernes i plataformes digitals líders — en evolució contínua amb la manera com les empreses es comuniquen, s'organitzen i creixen.",
+    "items": {
+      "Database": "Base de dades",
+      "Automation": "Automatització",
+      "CRM": "CRM",
+      "Schedule": "Agenda",
+      "Messaging": "Missatgeria",
+      "AI": "IA"
+    }
+  },
+  "pricing": {
+    "eyebrow": "Nivells operatius",
+    "title": "Sistemes operatius dissenyats a mida del teu negoci",
+    "subtitle": "Cada implementació de LOQORA® s'adapta a la realitat operativa de la teva empresa.",
+    "mostChosen": "Més escollit",
+    "tiers": [
+      {
+        "name": "Operacions Essencials",
+        "audienceLabel": "Dissenyat per a",
+        "audience": "Equips petits i negocis en creixement",
+        "summary": "Aporta estructura i calma a les cites i la comunicació amb el client.",
+        "focus": [
+          "Automatització de cites",
+          "Confirmacions i recordatoris automàtics",
+          "Organització operativa",
+          "Menys coordinació manual"
+        ],
+        "cta": "Parlar d'aquest nivell"
+      },
+      {
+        "name": "Creixement Coordinat",
+        "audienceLabel": "Dissenyat per a",
+        "audience": "Negocis amb fluxos operatius més amplis",
+        "summary": "Coordina canals, equips i fluxos en una sola capa operativa.",
+        "focus": [
+          "Comunicació multicanal",
+          "Sincronització amb CRM",
+          "Coordinació interna de l'equip",
+          "Visibilitat del flux de treball",
+          "Organització estructurada de l'equip"
+        ],
+        "cta": "Parlar d'aquest nivell"
+      },
+      {
+        "name": "Capa Operativa Completa",
+        "audienceLabel": "Dissenyat per a",
+        "audience": "Clíniques premium, agències i negocis de serveis moderns",
+        "summary": "Un ecosistema operatiu totalment connectat, adaptat al teu negoci.",
+        "focus": [
+          "Ecosistema operatiu totalment connectat",
+          "Automatització avançada de fluxos",
+          "Analítica i visibilitat operativa",
+          "Infraestructura operativa escalable",
+          "Optimització operativa contínua"
+        ],
+        "cta": "Parlar amb l'equip"
+      }
+    ],
+    "comparison": {
+      "label": "Resultats operatius",
+      "items": [
+        "Respostes més ràpides",
+        "Menys no-shows",
+        "Menor càrrega de coordinació",
+        "Millor experiència del client",
+        "Visibilitat operativa",
+        "Fluxos escalables"
+      ]
+    },
+    "cta": {
+      "eyebrow": "Onboarding consultiu",
+      "title": "Parlem",
+      "subtitle": "Analitzem el teu flux operatiu actual i identifiquem on LOQORA® genera més impacte.",
+      "button": "Parlem",
+      "note": "Implementació a mida · Sense permanència"
+    }
+  },
+  "ecosystemTransition": {
+    "title": "Un flux operatiu. Múltiples sistemes connectats.",
+    "subtitle": "LOQORA® sincronitza la comunicació, l'agenda i la coordinació operativa entre les eines que el teu negoci ja utilitza."
+  },
+  "roi": {
+    "eyebrow": "Resultats operatius",
+    "title": "Eficiència operativa que els equips realment senten",
+    "subtitle": "LOQORA® està dissenyat per reduir la coordinació manual, millorar els fluxos de comunicació i recuperar temps operatiu en negocis basats en cites.",
+    "blocks": [
+      {
+        "title": "Recupera hores operatives",
+        "desc": "Redueix la coordinació manual repetitiva relacionada amb confirmacions, recordatoris i actualitzacions d'agenda.",
+        "impact": "Menys temps en coordinació repetitiva."
+      },
+      {
+        "title": "Redueix cites perdudes",
+        "desc": "Els recordatoris i confirmacions automatitzades ajuden les empreses a millorar la fiabilitat de les cites i la consistència de l'agenda.",
+        "impact": "Menys no-shows i agenda més fluida."
+      },
+      {
+        "title": "Millora l'experiència del client",
+        "desc": "Els clients reben comunicació, confirmacions i actualitzacions puntuals de forma automàtica.",
+        "impact": "Comunicació més professional i consistent."
+      },
+      {
+        "title": "Redueix l'estrès operatiu",
+        "desc": "LOQORA® ajuda els equips a gestionar cites, comunicació i fluxos d'agenda amb més visibilitat i menys fricció.",
+        "impact": "Més claredat en les operacions diàries."
+      }
+    ],
+    "compare": {
+      "title": "Abans i després de LOQORA®",
+      "subtitle": "Una visió més clara de com evolucionen els fluxos operatius.",
+      "withoutLabel": "Sense LOQORA®",
+      "withLabel": "Amb LOQORA®",
+      "without": [
+        "Recordatoris manuals",
+        "Confirmacions perdudes",
+        "Confusió a l'agenda",
+        "Seguiment inconsistent",
+        "Comunicació fragmentada"
+      ],
+      "with": [
+        "Coordinació automatitzada",
+        "Agenda sincronitzada",
+        "Visibilitat centralitzada",
+        "Comunicació més fluida",
+        "Claredat operativa"
+      ],
+      "footer": "Dissenyat entorn a fluxos reals de negoci — no promeses abstractes de programari."
+    }
+  },
+  "testimonials": {
+    "eyebrow": "Hi confien les millors agències",
+    "title": "L'elecció de les agències que no tenen temps a perdre.",
+    "subtitle": "Des de brokers boutique fins a grups multioficina — Visit Flow és l'avantatge silenciós darrere dels seus millors mesos.",
+    "items": [
+      {
+        "name": "Laura Fernández",
+        "role": "Fundadora · Casa Premium Barcelona",
+        "quote": "Vam reduir els no-shows a més de la meitat el primer mes. Per fi els nostres agents arriben a les visites preparats, puntuals i amb el client correcte."
+      },
+      {
+        "name": "Marco Bianchi",
+        "role": "Agent Sènior · Milano Living",
+        "quote": "És com tenir un assistent silenciós darrere de cada agent. El meu pipeline per fi està sota control i tanco més visites que mai."
+      },
+      {
+        "name": "Sophie Laurent",
+        "role": "Directora · Paris Real Estate Group",
+        "quote": "Visit Flow és el primer sistema que entén de veritat com treballa una agència. Vam deixar de perdre valoracions de venedor per seguiments lents."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Reserva la teva demo privada",
+    "title": "Veu exactament com Visit Flow encaixa a la teva agència.",
+    "subtitle": "Una sessió liderada pels fundadors, adaptada a la teva cartera, els teus portals i la manera com ja treballen els teus agents — sense discurs genèric.",
+    "bullets": [
+      "Sessió privada de 30 minuts amb el nostre equip",
+      "Demostració en viu adaptada a la teva agència",
+      "Projecció de ROI personalitzada per al teu volum de visites",
+      "Sense diapositives, sense pressió — només claredat"
+    ],
+    "integration": "Integració Calendly + Airtable + Make llesta — el teu enviament del formulari activa tot el flux de seguiment.",
+    "successTitle": "Estàs en bones mans.",
+    "successBody": "El nostre equip et contactarà personalment per WhatsApp i email en menys de 24 hores per agendar la teva demo privada.",
+    "fields": {
+      "name": "Nom",
+      "namePh": "El teu nom complet",
+      "agency": "Agència",
+      "agencyPh": "La teva agència",
+      "email": "Email",
+      "emailPh": "tu@agencia.com",
+      "phone": "Telèfon",
+      "phonePh": "+34 ...",
+      "volume": "Volum mensual de visites",
+      "volumePh": "Selecciona volum"
+    },
+    "volumes": {
+      "lt50": "Menys de 50 / mes",
+      "50_200": "50 – 200 / mes",
+      "200_500": "200 – 500 / mes",
+      "gt500": "500+ / mes"
+    },
+    "submit": "Reserva Demo",
+    "sending": "Enviant...",
+    "talkSales": "Parla amb Vendes",
+    "consent": "En enviar, acceptes ser contactat per email, WhatsApp o telèfon.",
+    "toastSuccess": "Gràcies — el nostre equip et contactarà en menys de 24h.",
+    "toastError": "Si us plau, revisa el formulari"
+  },
+  "finalCta": {
+    "eyebrow": "Coordinació operativa",
+    "title": "Cada empresa moderna depèn de la coordinació operativa",
+    "subtitle": "LOQORA® ajuda a estructurar la comunicació, l'agenda i els fluxos de treball en una única capa operativa connectada.",
+    "visualEyebrow": "Capa operativa connectada",
+    "visualSubtitle": "Comunicació · Agenda · Fluxos de treball",
+    "visualStatus": "Sincronitzat",
+    "liveStates": [
+      "Cita confirmada",
+      "Recordatori enviat",
+      "Flux de treball sincronitzat",
+      "Client ha respost",
+      "Agenda actualitzada"
+    ],
+    "ctaEyebrow": "Revisió Operativa Privada",
+    "ctaTitle": "Si això li resulta familiar, parlem-ne.",
+    "ctaBody": "Una conversa breu i consultiva sobre la seva operativa actual — i sobre on una millor coordinació podria generar millores immediates.",
+    "ctaPrimary": "Parlem",
+    "ctaSecondary": "Explorar escenaris operatius",
+    "ctaSmallLine": "Sense pressió. Sense venda agressiva.",
+    "trustTitle": "Què passa després de sol·licitar-la",
+    "trustSteps": [
+      {
+        "title": "Anàlisi operativa.",
+        "desc": "Mapejem la seva comunicació, agenda i punts de flux de treball actuals."
+      },
+      {
+        "title": "Avaluació de fluxos.",
+        "desc": "Identifiquem on es trenca la coordinació i on es perd temps."
+      },
+      {
+        "title": "Guia d'implementació.",
+        "desc": "Un pla estructurat adaptat a la seva operació — sense obligació."
+      }
+    ],
+    "trustFooter": "Consultiva · Confidencial · Sense pressió comercial",
+    "closing": "LOQORA® — la capa de coordinació operativa per a empreses de serveis modernes. Infraestructura silenciosa per a la comunicació, l'agenda i la continuïtat operativa."
+  },
+  "faq": {
+    "eyebrow": "Preguntes freqüents",
+    "title": "Preguntes que solen fer les empreses",
+    "subtitle": "LOQORA® està dissenyat per simplificar la coordinació operativa — no per afegir complexitat.",
+    "items": [
+      {
+        "q": "Com de difícil és implementar LOQORA®?",
+        "a": "LOQORA® està dissenyat per adaptar-se a les operacions existents. No demanem a les empreses que reconstrueixin la seva manera de treballar. En el seu lloc, LOQORA® crea ponts operatius entre la comunicació, l'agenda i els fluxos diaris, ajudant els equips a mantenir-se coordinats amb menys fricció i major claredat."
+      },
+      {
+        "q": "LOQORA® reemplaça les nostres eines actuals?",
+        "a": "Normalment no. LOQORA® connecta les eines que les empreses ja utilitzen i les ajuda a funcionar juntes de forma més efectiva. L'objectiu és una millor coordinació, no reemplaçar sistemes que ja funcionen."
+      },
+      {
+        "q": "Els clients poden comunicar-se pel seu canal preferit?",
+        "a": "Sí. LOQORA® ajuda les empreses a coordinar la comunicació entre canals com WhatsApp, SMS i email, mantenint la visibilitat operativa en un sol lloc."
+      },
+      {
+        "q": "Per a quines empreses està dissenyat LOQORA®?",
+        "a": "LOQORA® està dissenyat per a empreses on les cites, la comunicació i el seguiment impacten directament en l'experiència del client i el rendiment operatiu. Això inclou clíniques, restaurants, agències immobiliàries i altres negocis de serveis."
+      },
+      {
+        "q": "Això reduirà la coordinació manual del meu equip?",
+        "a": "Aquest és exactament l'objectiu. LOQORA® redueix el treball de coordinació repetitiu perquè els equips dediquin menys temps a perseguir confirmacions i més temps a centrar-se en els clients i les operacions diàries."
+      },
+      {
+        "q": "Amb quina rapidesa poden començar a funcionar els fluxos de treball?",
+        "a": "Cada empresa és diferent, però les millores operatives solen ser visibles ràpidament una vegada que els fluxos de comunicació, agenda i seguiment comencen a funcionar junts de forma coordinada."
+      },
+      {
+        "q": "Quins resultats solen notar primer les empreses?",
+        "a": "La majoria d'empreses observen primer temps de resposta més ràpids, menys cites perdudes, menys coordinació manual i una experiència de client més consistent. A mesura que la comunicació i l'agenda es coordina millor, els equips guanyen major claredat i control operatiu."
+      },
+      {
+        "q": "Per què no contractar simplement un altre empleat?",
+        "a": "Contractar més persones sovint incrementa la complexitat de la coordinació. LOQORA® ajuda els equips existents a operar de forma més eficient abans que sigui necessari personal addicional."
+      }
+    ],
+    "trust": {
+      "title": "Dissenyat per a reptes operatius reals",
+      "desc": "LOQORA® està dissenyat entorn als reptes operatius reals que enfronten les empreses modernes — reduint fricció, millorant la comunicació i ajudant els equips a treballar amb major claredat."
+    }
+  },
+  "footer": {
+    "statement": "La capa de coordinació operativa per a negocis de serveis moderns.",
+    "rights": "Tots els drets reservats.",
+    "tagline": "Coordinació operativa que millora silenciosament com operen els negocis moderns.",
+    "getStarted": "Comença ara",
+    "whatsapp": "Xateja per WhatsApp",
+    "contact": "Contacte",
+    "privacy": "Privacitat",
+    "terms": "Termes",
+    "col": {
+      "industriesTitle": "Sectors",
+      "platformTitle": "Plataforma",
+      "companyTitle": "Empresa"
+    }
+  },
+  "industrySwitch": {
+    "eyebrow": "Pensat per al teu sector",
+    "title": "Una plataforma. Adaptada a com opera realment el teu negoci.",
+    "subtitle": "Canvia entre sectors per veure com LOQORA® adapta panells, comunicació i agenda a fluxos operatius reals.",
+    "tabs": {
+      "clinics": "Clíniques",
+      "hospitality": "Hostaleria",
+      "realEstate": "Immobiliària"
+    },
+    "live": "En directe",
+    "synced": "Sincronitzat",
+    "viaWhatsapp": "Automatitzat · WhatsApp",
+    "delivered": "Entregat",
+    "routed": "Enviat a recepció",
+    "status": {
+      "confirmed": "Confirmat",
+      "pending": "Pendent",
+      "reschedule": "Reprogramat"
+    },
+    "clinics": {
+      "dashboardEyebrow": "Avui · Operativa de pacients",
+      "dashboardTitle": "Cites de pacients",
+      "phoneLabel": "Pacient · Anna Müller",
+      "rows": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "detail": "Revisió · confirmada per WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "10:15",
+          "name": "Pedro García",
+          "detail": "Seguiment · recordatori enviat",
+          "status": "pending"
+        },
+        {
+          "time": "11:45",
+          "name": "Sophie Laurent",
+          "detail": "Reprogramada a les 16:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "14:00",
+          "name": "Marco Rossi",
+          "detail": "Consulta · CRM sincronitzat",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hola Anna, et recordem la teva cita demà a les 09:30. Respon 1 per confirmar o 2 per reprogramar."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Confirmat. Et veiem demà a les 09:30. Gràcies."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−42%",
+          "label": "Absències",
+          "sub": "últims 30 dies"
+        },
+        {
+          "value": "6.2h",
+          "label": "Recuperades",
+          "sub": "per setmana"
+        },
+        {
+          "value": "98%",
+          "label": "Confirmades",
+          "sub": "recordatoris auto."
+        }
+      ]
+    },
+    "hospitality": {
+      "dashboardEyebrow": "Avui · Operativa d'hostes",
+      "dashboardTitle": "Reserves",
+      "phoneLabel": "Hoste · Laura Bianchi",
+      "rows": [
+        {
+          "time": "12:30",
+          "name": "Laura Bianchi · taula per a 4",
+          "detail": "Confirmada · franja d'arribada enviada",
+          "status": "confirmed"
+        },
+        {
+          "time": "13:15",
+          "name": "Henrik Olsen · check-in suite",
+          "detail": "Missatge de prèvia enviat",
+          "status": "pending"
+        },
+        {
+          "time": "19:00",
+          "name": "Carla Mendes · taula per a 2",
+          "detail": "Moguda a les 19:30 · hoste notificat",
+          "status": "reschedule"
+        },
+        {
+          "time": "20:45",
+          "name": "James Carter · taula per a 6",
+          "detail": "Confirmada · petició registrada",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hola Laura, la teva taula per a 4 està confirmada avui a les 12:30. Respon 1 per confirmar o 2 per canviar."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Gràcies. La teva taula està a punt. T'esperem."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−38%",
+          "label": "Absències",
+          "sub": "taules i suites"
+        },
+        {
+          "value": "4.8h",
+          "label": "Recuperades",
+          "sub": "per setmana"
+        },
+        {
+          "value": "95%",
+          "label": "Confirmades",
+          "sub": "abans de l'arribada"
+        }
+      ]
+    },
+    "realEstate": {
+      "dashboardEyebrow": "Avui · Visites",
+      "dashboardTitle": "Visites a immobles",
+      "phoneLabel": "Comprador · Daniel Martín",
+      "rows": [
+        {
+          "time": "10:00",
+          "name": "Daniel Martín · Carrer Aragó 280",
+          "detail": "Visita confirmada per WhatsApp",
+          "status": "confirmed"
+        },
+        {
+          "time": "11:30",
+          "name": "Emma Schneider · Av. Diagonal 411",
+          "detail": "Recordatori enviat · sense resposta",
+          "status": "pending"
+        },
+        {
+          "time": "13:00",
+          "name": "Luca Romano · Passeig de Gràcia 78",
+          "detail": "Reprogramada a dijous 17:00",
+          "status": "reschedule"
+        },
+        {
+          "time": "17:30",
+          "name": "Sara Johansson · Carrer Balmes 145",
+          "detail": "Visita confirmada · agent assignat",
+          "status": "confirmed"
+        }
+      ],
+      "bubbles": [
+        {
+          "from": "system",
+          "text": "Hola Daniel, la teva visita al Carrer Aragó 280 és avui a les 10:00. Respon 1 per confirmar o 2 per reprogramar."
+        },
+        {
+          "from": "client",
+          "text": "1"
+        },
+        {
+          "from": "system",
+          "text": "Confirmat. El teu agent Marc t'esperarà a l'entrada."
+        }
+      ],
+      "metrics": [
+        {
+          "value": "−45%",
+          "label": "Absències",
+          "sub": "en visites"
+        },
+        {
+          "value": "7.4h",
+          "label": "Recuperades",
+          "sub": "agent / setmana"
+        },
+        {
+          "value": "+31%",
+          "label": "Seguiment",
+          "sub": "taxa de tancament"
+        }
+      ]
+    }
+  },
+  "trust": {
+    "eyebrow": "Confiança",
+    "title": "Dissenyat entorn a reptes operatius reals",
+    "subtitle": "LOQORA® està dissenyat per simplificar la coordinació, reduir la fricció i donar suport a la realitat operativa diària de les empreses modernes.",
+    "principles": [
+      {
+        "title": "Dissenyat per a la claredat operativa",
+        "desc": "LOQORA® ajuda les empreses a organitzar confirmacions, recordatoris i fluxos de programació d'una manera més estructurada i visible."
+      },
+      {
+        "title": "Dissenyat per reduir la fricció",
+        "desc": "La comunicació automatitzada i la coordinació de fluxos de treball redueixen les tasques operatives repetitives i el seguiment manual innecessari."
+      },
+      {
+        "title": "Centrat en la usabilitat real",
+        "desc": "LOQORA® està dissenyat entorn a fluxos de treball operatius pràctics que les empreses ja entenen i utilitzen diàriament."
+      },
+      {
+        "title": "Automatització centrada en l'ésser humà",
+        "desc": "L'automatització ha de millorar la comunicació i la claredat operativa, no eliminar l'experiència humana."
+      }
+    ],
+    "microLabel": "La nostra filosofia",
+    "microText": "LOQORA® no està dissenyat com a programari futurista. Està dissenyat com una capa operativa pràctica que les empreses poden utilitzar realment cada dia."
+  },
+  "daily": {
+    "eyebrow": "Dins del dia operatiu",
+    "title": "Un dia operatiu més fluid",
+    "subtitle": "LOQORA® ajuda les empreses a coordinar cites, comunicació i fluxos d'agenda amb menys fricció i més claredat operativa.",
+    "footer": "Un dia més tranquil, organitzat al voltant del que realment importa — els teus clients i el teu equip.",
+    "moments": {
+      "morning": {
+        "label": "Matí",
+        "title": "Cites ja confirmades",
+        "desc": "Els clients reben automàticament confirmacions i recordatoris abans que comenci el dia.",
+        "feeling": "Un inici de dia organitzat."
+      },
+      "midday": {
+        "label": "Migdia",
+        "title": "La comunicació es manté coordinada",
+        "desc": "Actualitzacions d'agenda, recordatoris i comunicació de seguiment continuen automàticament durant el dia.",
+        "feeling": "Menys interrupcions i menys coordinació manual."
+      },
+      "afternoon": {
+        "label": "Tarda",
+        "title": "Menys colls d'ampolla operatius",
+        "desc": "Els equips dediquen menys temps a perseguir confirmacions i gestionar tasques d'agenda repetitives.",
+        "feeling": "Operacions més tranquil·les i millor continuïtat del flux."
+      },
+      "evening": {
+        "label": "Final del dia",
+        "title": "Més claredat a les operacions",
+        "desc": "Cites, comunicació i activitat del flux es mantenen visibles i organitzades des d'una sola vista operativa.",
+        "feeling": "Control, visibilitat i menys estrès."
+      }
+    },
+    "morning": {
+      "eyebrow": "Avui · Operacions",
+      "dashboardTitle": "Agenda del matí",
+      "confirmed": "confirmades",
+      "pending": "pendent",
+      "synced": "Calendari sincronitzat durant la nit",
+      "ready": "Llest per al dia",
+      "r1": "Revisió · WhatsApp confirmat",
+      "r2": "Consulta · recordatori lliurat",
+      "r3": "Seguiment · esperant resposta",
+      "r4": "Consulta · CRM sincronitzat"
+    },
+    "midday": {
+      "client": "Sophie Laurent",
+      "via": "Automatitzat · WhatsApp",
+      "activity": "Activitat en viu",
+      "b1": "Hola Sophie, la teva cita és avui a les 14:00. Respon 1 per confirmar o 2 per reprogramar.",
+      "b2": "2 — la podem moure a les 16:00?",
+      "b3": "Fet. Moguda a les 16:00 — fins llavors!",
+      "a1": "Confirmació lliurada",
+      "a2": "Agenda actualitzada · 16:00",
+      "a3": "Recordatori en cua · 1h abans"
+    },
+    "afternoon": {
+      "s1": "Completades",
+      "s1sub": "aquesta tarda",
+      "s2": "Pendents",
+      "s2sub": "esperant resposta",
+      "s3": "Confirmació",
+      "s3sub": "taxa d'avui",
+      "chart": "Tasques pendents · hora per hora",
+      "trend": "tendència a la baixa",
+      "note": "La coordinació repetitiva disminueix en silenci a mesura que avança el dia."
+    },
+    "evening": {
+      "title": "Final del dia · Resum operatiu",
+      "logs": "Activitat d'avui",
+      "k1": "Agendades",
+      "k2": "Completades",
+      "k3": "Confirmades",
+      "k4": "Recuperades",
+      "l1": "Totes les cites tancades",
+      "l2": "Calendari de demà sincronitzat",
+      "l3": "Missatges de seguiment en cua"
+    }
+  },
+  "transform": {
+    "eyebrow": "Transformació operativa",
+    "title": "Del caos operatiu al flux operatiu",
+    "subtitle": "LOQORA® ajuda les empreses a reduir la fricció en cites, comunicació i fluxos de programació.",
+    "before": {
+      "label": "Abans",
+      "tag": "Fragmentat",
+      "title": "Sense fluxos coordinats",
+      "description": "Les operacions depenen del seguiment manual, missatges dispersos i coordinació reactiva entre l'equip.",
+      "items": {
+        "b1": {
+          "title": "Recordatoris manuals",
+          "note": "Enviats un a un, sovint oblidats."
+        },
+        "b2": {
+          "title": "Confirmacions perdudes",
+          "note": "Sense un estat clar al calendari."
+        },
+        "b3": {
+          "title": "Comunicació fragmentada",
+          "note": "Fils repartits entre telèfon, correu i xat."
+        },
+        "b4": {
+          "title": "Seguiment repetitiu",
+          "note": "L'equip perseguint les mateixes respostes."
+        },
+        "b5": {
+          "title": "Interrupcions operatives",
+          "note": "Els canvis trenquen el flux de treball."
+        }
+      },
+      "stats": {
+        "pending": {
+          "value": "32%",
+          "label": "Accions pendents"
+        },
+        "missed": {
+          "value": "1 de 5",
+          "label": "Confirmacions perdudes"
+        },
+        "delays": {
+          "value": "+18m",
+          "label": "Coordinació diària"
+        }
+      }
+    },
+    "after": {
+      "label": "Amb LOQORA®",
+      "tag": "Sincronitzat",
+      "title": "Amb operacions coordinades",
+      "description": "Confirmacions, recordatoris i actualitzacions flueixen automàticament — el teu equip treballa amb claredat, sense pressió.",
+      "items": {
+        "a1": {
+          "title": "Confirmacions automàtiques",
+          "note": "Enviades a temps, tot en una vista."
+        },
+        "a2": {
+          "title": "Comunicació centralitzada",
+          "note": "Cada conversa en un únic fil operatiu."
+        },
+        "a3": {
+          "title": "Programació sincronitzada",
+          "note": "Calendaris i recordatoris sempre alineats."
+        },
+        "a4": {
+          "title": "Estat clar del flux",
+          "note": "Cada cita visible i actualitzada."
+        },
+        "a5": {
+          "title": "Coordinació més calmada",
+          "note": "Menys interrupcions, operacions fluides."
+        }
+      },
+      "stats": {
+        "confirmed": {
+          "value": "94%",
+          "label": "Confirmades a temps"
+        },
+        "saved": {
+          "value": "−7h",
+          "label": "Coordinació setmanal"
+        },
+        "clarity": {
+          "value": "100%",
+          "label": "Claredat operativa"
+        }
+      }
+    },
+    "moments": {
+      "m1": "Confirmació enviada automàticament a les 09:12",
+      "m2": "Cita actualitzada a tot l'equip a l'instant",
+      "m3": "Recordatori lliurat a temps — sense acció manual",
+      "m4": "Calendari sincronitzat — menys accions pendents"
+    }
+  },
+  "why": {
+    "eyebrow": "Per què LOQORA®",
+    "title": "Per què LOQORA® se sent diferent",
+    "subtitle": "Dissenyat al voltant de la claredat operativa, la coordinació fluida i els fluxos de treball reals del negoci.",
+    "principles": {
+      "operations": {
+        "eyebrow": "Realitat operativa",
+        "title": "Construït al voltant d'operacions reals",
+        "description": "LOQORA® està dissenyat al voltant dels reptes diaris de coordinació que les empreses realment afronten — cites, recordatoris, comunicació i continuïtat de l'agenda."
+      },
+      "clarity": {
+        "eyebrow": "Menys complexitat",
+        "title": "Claredat operativa sobre complexitat",
+        "description": "En lloc d'afegir més soroll de programari, LOQORA® ajuda les empreses a organitzar la comunicació i la coordinació de forma més simple i visible."
+      },
+      "human": {
+        "eyebrow": "To humà",
+        "title": "Automatització que se sent humana",
+        "description": "Els fluxos de comunicació es mantenen clars, naturals i propers al client, reduint la pressió operativa repetitiva als equips."
+      },
+      "longterm": {
+        "eyebrow": "Flux sostenible",
+        "title": "Dissenyat per al flux operatiu a llarg termini",
+        "description": "LOQORA® es centra en una coordinació operativa sostenible, no en automatització passatgera."
+      }
+    },
+    "micro": {
+      "eyebrow": "Menys soroll, més flux",
+      "statement": "LOQORA® està dissenyat per reduir el soroll operatiu perquè les empreses puguin centrar-se en la coordinació, el servei i la continuïtat diària del treball.",
+      "tags": {
+        "a": "Claredat operativa",
+        "b": "Coordinació fluida",
+        "c": "Continuïtat a llarg termini"
+      }
+    }
+  },
+  "os": {
+    "eyebrow": "Capa operativa",
+    "title": "La capa operativa darrere d'empreses més fluides",
+    "subtitle": "LOQORA® ajuda les empreses a coordinar cites, comunicació i fluxos operatius a través d'un únic sistema connectat.",
+    "hub": {
+      "label": "Nucli operatiu",
+      "status": "Sincronitzat"
+    },
+    "nodes": {
+      "appointments": "Cites",
+      "reminders": "Recordatoris",
+      "confirmations": "Confirmacions",
+      "whatsapp": "WhatsApp",
+      "crm": "Sincronització CRM",
+      "scheduling": "Agenda",
+      "visibility": "Visibilitat",
+      "team": "Equip"
+    },
+    "principles": {
+      "connected": {
+        "title": "Fluxos operatius connectats",
+        "description": "Les cites, la comunicació i els fluxos d'agenda es mantenen coordinats a través d'una estructura operativa única."
+      },
+      "fragmentation": {
+        "title": "Menys fragmentació operativa",
+        "description": "LOQORA® ajuda a reduir la comunicació dispersa i les tasques de coordinació repetitives."
+      },
+      "visibility": {
+        "title": "Visibilitat contínua del flux",
+        "description": "L'activitat operativa es manté visible i organitzada en cites, recordatoris i fluxos d'agenda."
+      },
+      "continuity": {
+        "title": "Dissenyat per a la continuïtat operativa",
+        "description": "LOQORA® dona suport a unes operacions diàries més fluides amb comunicació sincronitzada i coordinació de fluxos."
+      }
+    },
+    "micro": "LOQORA® està dissenyat per coordinar discretament els fluxos operatius perquè les empreses puguin centrar-se en el servei, la comunicació i les operacions diàries."
+  },
+  "regain": {
+    "eyebrow": "Beneficis operatius",
+    "title": "El que les empreses recuperen amb LOQORA®",
+    "subtitle": "Una millor coordinació crea operacions més calmades, fluxos més clars i un ritme de negoci més consistent.",
+    "blocks": {
+      "time": {
+        "title": "Temps operatiu recuperat",
+        "description": "Redueix les tasques repetitives de coordinació de confirmacions, recordatoris i canvis a l'agenda.",
+        "feeling": "Menys temps perdut en coordinació repetitiva."
+      },
+      "communication": {
+        "title": "Comunicació més clara",
+        "description": "Els clients es mantenen informats automàticament amb recordatoris, confirmacions i actualitzacions coordinades.",
+        "feeling": "Menys fricció en la comunicació."
+      },
+      "visibility": {
+        "title": "Més visibilitat operativa",
+        "description": "Cites, activitat del flux i comunicació es mantenen visibles en una única vista operativa.",
+        "feeling": "Més control i claredat."
+      },
+      "bottlenecks": {
+        "title": "Menys colls d'ampolla diaris",
+        "description": "LOQORA® ajuda a reduir interrupcions a l'agenda i la coordinació fragmentada.",
+        "feeling": "Menys pressió operativa."
+      },
+      "rhythm": {
+        "title": "Ritme de negoci més calmat",
+        "description": "Fluxos més coordinats creen operacions diàries més fluides per a equips, clients i agendes.",
+        "feeling": "Un dia operatiu més calmat i organitzat."
+      }
+    },
+    "micro": {
+      "eyebrow": "La sensació",
+      "statement": "Quan els fluxos operatius es tornen més clars, les empreses recuperen temps, visibilitat i calma operativa."
+    }
+  },
+  "hidden": {
+    "eyebrow": "Transformació operativa",
+    "title": "De la fricció operativa a la claredat operativa",
+    "subtitle": "LOQORA® no afegeix una altra eina.\nConnecta comunicació, agenda i interaccions amb els clients en un únic flux operatiu coordinat.",
+    "beforeLabel": "Abans",
+    "afterLabel": "Després",
+    "cards": {
+      "c1": {
+        "before": "Els equips dediquen hores a perseguir confirmacions.",
+        "after": "Confirmacions i recordatoris automàtics mantenen el client informat sense seguiment manual.",
+        "result": "Més temps per al client"
+      },
+      "c2": {
+        "before": "Els canvis d'última hora alteren el dia a dia.",
+        "after": "Actualitzacions i canvis d'agenda es comuniquen automàticament a les persones adequades.",
+        "result": "Menys estrès operatiu"
+      },
+      "c3": {
+        "before": "La informació del client està dispersa entre canals.",
+        "after": "Cites, missatges i interaccions amb el client queden connectades en un únic flux de treball.",
+        "result": "Millor experiència de client"
+      },
+      "c4": {
+        "before": "Els problemes es fan visibles massa tard.",
+        "after": "L'activitat operativa es fa visible mitjançant un sistema coordinat.",
+        "result": "Millor control operatiu"
+      }
+    }
+  },
+  "rhythm": {
+    "eyebrow": "Ritme operatiu",
+    "title": "Dissenyat per a un ritme de negoci més fluid",
+    "subtitle": "LOQORA® ajuda les empreses a crear un flux operatiu més coordinat mitjançant comunicació, agenda i continuïtat de treball sincronitzades.",
+    "flow": {
+      "label": "Flux operatiu",
+      "title": "Un dia coordinat, de principi a fi",
+      "live": "En directe"
+    },
+    "beats": {
+      "b1": "Cites obertes",
+      "b2": "Recordatoris enviats",
+      "b3": "Coordinació amb client",
+      "b4": "Confirmacions completades",
+      "b5": "Agenda actualitzada",
+      "b6": "Dia tancat amb claredat"
+    },
+    "stats": {
+      "synced": {
+        "label": "Sincronitzat",
+        "value": "100%"
+      },
+      "confirmed": {
+        "label": "Confirmades",
+        "value": "94%"
+      },
+      "pending": {
+        "label": "Pendents",
+        "value": "3"
+      },
+      "load": {
+        "label": "Càrrega operativa",
+        "value": "Calma"
+      }
+    },
+    "principles": {
+      "interruptions": {
+        "tag": "Menys fricció",
+        "title": "Menys interrupcions",
+        "description": "La coordinació automatitzada redueix interrupcions operatives repetitives en agenda i comunicació.",
+        "feeling": "Menys fricció diària."
+      },
+      "flow": {
+        "tag": "Més claredat",
+        "title": "Flux operatiu més clar",
+        "description": "Cites, confirmacions i actualitzacions es mantenen visibles i sincronitzades a les operacions.",
+        "feeling": "Més claredat i estructura."
+      },
+      "communication": {
+        "tag": "Coordinada",
+        "title": "Comunicació més coordinada",
+        "description": "Els clients reben recordatoris, confirmacions i actualitzacions a temps a través de fluxos de comunicació més fluids.",
+        "feeling": "Menys pressió de comunicació."
+      },
+      "tempo": {
+        "tag": "Tempo calmat",
+        "title": "Tempo operatiu més calmat",
+        "description": "LOQORA® ajuda a mantenir un ritme operatiu més fluid durant tot el dia.",
+        "feeling": "Menys estrès operatiu i millor ritme."
+      }
+    },
+    "micro": "Quan els fluxos operatius se sincronitzen, les empreses recuperen claredat, ritme i continuïtat."
+  },
+  "control": {
+    "eyebrow": "Vista operativa",
+    "title": "Una sola vista operativa",
+    "subtitle": "LOQORA® ajuda les empreses a coordinar cites, comunicació i processos operatius a través d'un sistema operatiu centralitzat.",
+    "chrome": {
+      "search": "Cerca cites, clients, fluxos…",
+      "live": "En directe"
+    },
+    "sidebar": {
+      "appointments": "Cites",
+      "messages": "Missatges",
+      "reminders": "Recordatoris",
+      "workflows": "Fluxos",
+      "sync": "Sincronització CRM"
+    },
+    "side": {
+      "confirmed": {
+        "label": "Confirmades",
+        "value": "47"
+      },
+      "pending": {
+        "label": "Pendents",
+        "value": "3"
+      },
+      "load": {
+        "label": "Càrrega",
+        "value": "Calma"
+      }
+    },
+    "kpi": {
+      "scheduled": {
+        "label": "Agendades avui",
+        "value": "52",
+        "delta": "+4"
+      },
+      "confirmed": {
+        "label": "Confirmades",
+        "value": "94%",
+        "delta": "+6%"
+      },
+      "reminders": {
+        "label": "Recordatoris",
+        "value": "128",
+        "delta": "auto"
+      },
+      "pending": {
+        "label": "Accions pendents",
+        "value": "3",
+        "delta": "−12"
+      }
+    },
+    "table": {
+      "title": "Cites d'avui",
+      "today": "Avui"
+    },
+    "status": {
+      "confirmed": "Confirmada",
+      "pending": "Pendent",
+      "reschedule": "Reprogramada"
+    },
+    "chat": {
+      "title": "Coordinació amb client",
+      "m1": "Hola Anna, confirmem la teva cita per al dijous a les 11:00.",
+      "m2": "Confirmat ✓",
+      "m3": "Gràcies — enviarem un recordatori el dia abans."
+    },
+    "activity": {
+      "title": "Activitat operativa",
+      "a1": "Confirmació completada — Anna Müller",
+      "a2": "Conversa actualitzada — Pedro García",
+      "a3": "Recordatori enviat — cita 14:00",
+      "a4": "Agenda sincronitzada amb el CRM",
+      "a5": "Reprogramació confirmada — Sophie Laurent"
+    },
+    "blocks": {
+      "visibility": {
+        "title": "Visibilitat operativa centralitzada",
+        "description": "Cites, recordatoris i comunicació es mantenen visibles a través d'una vista operativa coordinada."
+      },
+      "scheduling": {
+        "title": "Fluxos d'agenda sincronitzats",
+        "description": "Actualitzacions, confirmacions i reprogramacions es mantenen coordinades automàticament."
+      },
+      "realtime": {
+        "title": "Coordinació dels fluxos en temps real",
+        "description": "L'activitat operativa s'actualitza contínuament a través de comunicació i fluxos sincronitzats."
+      },
+      "fragmentation": {
+        "title": "Menys fragmentació operativa",
+        "description": "LOQORA® ajuda a reduir la comunicació desconnectada i la coordinació dispersa."
+      }
+    },
+    "micro": {
+      "eyebrow": "Control calmat",
+      "statement": "Quan els fluxos es mantenen coordinats i visibles, les empreses operen amb més calma, continuïtat i control."
+    }
+  },
+  "future": {
+    "eyebrow": "El futur de les operacions",
+    "title": "El futur d'unes operacions més fluides",
+    "subtitle": "Les empreses modernes depenen cada cop més de fluxos coordinats, comunicació sincronitzada i claredat operativa per reduir la fricció i millorar la continuïtat.",
+    "core": {
+      "label": "Nucli operatiu"
+    },
+    "layers": {
+      "l1": "Cites",
+      "l2": "Comunicació",
+      "l3": "Recordatoris",
+      "l4": "Confirmacions"
+    },
+    "caption": "Coordinat · Sincronitzat · Calmat",
+    "principles": {
+      "continuity": {
+        "title": "Continuïtat operativa",
+        "description": "Les empreses modernes depenen cada cop més d'una continuïtat més fluida en agenda, comunicació i cites."
+      },
+      "coordination": {
+        "title": "Coordinació més intel·ligent",
+        "description": "Una coordinació operativa més clara redueix interrupcions, seguiment repetitiu i comunicació fragmentada."
+      },
+      "calm": {
+        "title": "Entorns operatius més calmats",
+        "description": "Fluxos més organitzats creen un millor ritme per a equips, comunicació i coordinació amb clients."
+      },
+      "human": {
+        "title": "Sistemes operatius que donen suport a les persones",
+        "description": "La coordinació moderna ha de reduir la fricció i millorar l'experiència operativa d'equips i clients."
+      }
+    },
+    "vision": {
+      "eyebrow": "La nostra visió",
+      "line1": "El futur de les operacions de negoci no és més complexitat.",
+      "line2": "És coordinació més clara, comunicació més fluida i un ritme operatiu més calmat."
+    }
+  },
+  "teams": {
+    "eyebrow": "Pensat per a equips reals",
+    "title": "Dissenyat per donar suport a equips reals",
+    "subtitle": "LOQORA® ajuda a reduir la pressió operativa repetitiva perquè els equips es puguin centrar en la comunicació, el servei i la coordinació diària.",
+    "panel": {
+      "title": "Vista operativa de l'equip",
+      "subtitle": "Avui · coordinació en directe",
+      "status": "Tot sincronitzat",
+      "footer": {
+        "left": "Tasques repetitives reduïdes",
+        "right": "Coordinat per LOQORA®"
+      }
+    },
+    "members": {
+      "m1": {
+        "name": "Anna Reyes",
+        "activity": "Amb un client — consulta en curs",
+        "tag": "En sessió"
+      },
+      "m2": {
+        "name": "Marc Caldera",
+        "activity": "Responent missatges de clients",
+        "tag": "Comunicació"
+      },
+      "m3": {
+        "name": "Júlia Linden",
+        "activity": "Preparant les visites de la tarda",
+        "tag": "Recepció"
+      },
+      "m4": {
+        "name": "Sergi Pons",
+        "activity": "Fent seguiment a dos clients",
+        "tag": "Seguiment"
+      }
+    },
+    "side": {
+      "eyebrow": "Funcionant en segon pla",
+      "title": "Gestionat per LOQORA®",
+      "handled": "Auto",
+      "caption": "Perquè l'equip es centri en les persones",
+      "ops": {
+        "op1": {
+          "label": "Confirmacions de visites",
+          "detail": "Enviades a 12 clients aquest matí"
+        },
+        "op2": {
+          "label": "Encaminament de missatges",
+          "detail": "Organitzats entre canals"
+        },
+        "op3": {
+          "label": "Recordatoris i notificacions",
+          "detail": "Programats i lliurats"
+        },
+        "op4": {
+          "label": "Comprovacions de coordinació",
+          "detail": "Sincronitzades contínuament"
+        }
+      }
+    },
+    "principles": {
+      "less": {
+        "title": "Menys coordinació repetitiva",
+        "description": "Els equips dediquen menys temps a confirmar visites, perseguir actualitzacions i repetir comunicació operativa."
+      },
+      "focus": {
+        "title": "Més focus en les persones",
+        "description": "Quan la comunicació i l'agenda estan coordinades, els equips es poden centrar més en el servei i el client."
+      },
+      "clarity": {
+        "title": "Coordinació diària més clara",
+        "description": "Les visites, els recordatoris i l'activitat operativa es mantenen més visibles i organitzades durant el dia."
+      },
+      "continuity": {
+        "title": "Millor continuïtat operativa",
+        "description": "LOQORA® ajuda a reduir interrupcions i a mantenir una coordinació més fluida en els fluxos diaris."
+      }
+    },
+    "micro": {
+      "eyebrow": "Flux humà",
+      "line1": "Els bons sistemes operatius haurien de donar suport a les persones, no aclaparar-les.",
+      "line2": "LOQORA® gestiona silenciosament la coordinació repetitiva perquè el teu equip es centri en allò que realment importa: clients, servei i el costat humà del negoci."
+    }
+  },
+  "presence": {
+    "eyebrow": "Presència operativa",
+    "title": "La sensació d'unes operacions més fluides",
+    "subtitle": "LOQORA® ajuda les empreses a crear una coordinació més serena, una comunicació més clara i un ritme operatiu més estable durant tot el dia.",
+    "atmos": {
+      "title": "Atmosfera operativa",
+      "subtitle": "Pols diari de coordinació",
+      "metrics": {
+        "calm": "Flux serè",
+        "sync": "Sincronitzat",
+        "load": "Càrrega estable"
+      },
+      "footer": {
+        "left": "Estable durant tot el dia",
+        "right": "Coordinat per LOQORA®"
+      }
+    },
+    "day": {
+      "morning": {
+        "label": "Matí",
+        "note": "Ritme d'obertura"
+      },
+      "midday": {
+        "label": "Migdia",
+        "note": "Coordinació estable"
+      },
+      "afternoon": {
+        "label": "Tarda",
+        "note": "Relleu fluid"
+      },
+      "evening": {
+        "label": "Vespre",
+        "note": "Tancament serè"
+      }
+    },
+    "principles": {
+      "stress": {
+        "title": "Menys estrès operatiu invisible",
+        "description": "Els fluxos coordinats ajuden a reduir les petites interrupcions constants que generen pressió operativa al llarg del dia."
+      },
+      "rhythm": {
+        "title": "Un ritme de treball més natural",
+        "description": "Visites, recordatoris i comunicació es mantenen sincronitzats d'una manera fluida i operativament natural."
+      },
+      "coordination": {
+        "title": "Una coordinació de negoci més clara",
+        "description": "La visibilitat operativa millora quan els sistemes de comunicació i agenda romanen connectats i organitzats."
+      },
+      "continuity": {
+        "title": "Continuïtat operativa professional",
+        "description": "Els clients viuen confirmacions, recordatoris i comunicació més fluids al llarg de tot el recorregut operatiu."
+      }
+    },
+    "micro": {
+      "eyebrow": "L'atmosfera d'unes operacions serenes",
+      "line1": "Quan la coordinació operativa es torna més fluida, les empreses se senten més serenes, clares i amb més control.",
+      "line2": "No és només el que canvia dins el flux de treball, sinó l'atmosfera que crea al voltant de tot el negoci."
+    }
+  },
+  "confidence": {
+    "eyebrow": "Confiança operativa",
+    "title": "Confiança operativa a través d'una coordinació més clara",
+    "subtitle": "LOQORA® ajuda les empreses a crear un ritme operatiu més fiable mitjançant comunicació sincronitzada, agenda i continuïtat de fluxos.",
+    "core": {
+      "eyebrow": "Fiabilitat operativa",
+      "title": "Índex de coordinació",
+      "metric": "Fiabilitat",
+      "status": "Estable",
+      "caption": "Un senyal compost de fluxos sincronitzats, comunicació puntual i continuïtat operativa constant."
+    },
+    "metrics": {
+      "title": "Senyals operatius",
+      "subtitle": "Últimes 24 hores",
+      "footer": "Tot coordinat",
+      "uptime": {
+        "label": "Continuïtat del servei",
+        "note": "Estable durant el dia"
+      },
+      "sync": {
+        "label": "Sincronització de fluxos",
+        "note": "Coordinada contínuament"
+      },
+      "delivery": {
+        "label": "Entrega de recordatoris",
+        "note": "Enviats a temps"
+      },
+      "errors": {
+        "label": "Incidències de coordinació",
+        "note": "Sense interrupcions detectades"
+      }
+    },
+    "stability": {
+      "title": "Estabilitat durant la setmana",
+      "range": "Últims 5 dies",
+      "days": {
+        "d1": "Dl",
+        "d2": "Dt",
+        "d3": "Dc",
+        "d4": "Dj",
+        "d5": "Dv"
+      },
+      "footerLeft": "Continuïtat operativa verificada",
+      "footerRight": "Coordinat per LOQORA®"
+    },
+    "principles": {
+      "reliable": {
+        "title": "Continuïtat de flux fiable",
+        "description": "Visites, recordatoris i comunicació es mantenen coordinats al llarg de l'activitat operativa diària."
+      },
+      "visibility": {
+        "title": "Visibilitat operativa clara",
+        "description": "Els equips mantenen una visió més clara de l'agenda, l'activitat dels fluxos i la coordinació de la comunicació."
+      },
+      "communication": {
+        "title": "Comunicació més fiable",
+        "description": "Els clients reben confirmacions, recordatoris i actualitzacions d'agenda mitjançant una coordinació més fluida."
+      },
+      "structure": {
+        "title": "Estructura operativa més serena",
+        "description": "Els fluxos coordinats redueixen la fragmentació operativa i creen una continuïtat de negoci més suau."
+      }
+    },
+    "micro": {
+      "eyebrow": "Operar amb confiança",
+      "line1": "Quan els fluxos es tornen més coordinats, les empreses operen amb més claredat, continuïtat i confiança.",
+      "line2": "La fiabilitat no és una característica: és el resultat silenciós d'unes operacions coordinades de manera constant."
+    }
+  },
+  "infrastructure": {
+    "eyebrow": "Infraestructura operativa",
+    "title": "Construïda com a infraestructura operativa",
+    "subtitle": "LOQORA® ajuda les empreses a coordinar la comunicació, l'agenda i la continuïtat de fluxos a través d'una capa operativa connectada.",
+    "layer": {
+      "title": "Capa operativa",
+      "subtitle": "Sistemes connectats",
+      "core": "Capa operativa LOQORA®",
+      "status": "Sincronitzada",
+      "caption": "Coordinant fluxos contínuament",
+      "footerLeft": "Infraestructura funcionant en segon pla",
+      "footerRight": "Coordinat per LOQORA®",
+      "nodes": {
+        "appointments": "Cites",
+        "communication": "Comunicació",
+        "reminders": "Recordatoris",
+        "scheduling": "Agenda"
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Sistemes operatius connectats",
+        "description": "Les cites, recordatoris i fluxos de comunicació es mantenen coordinats a través d'una estructura operativa connectada."
+      },
+      "continuous": {
+        "title": "Coordinació contínua de fluxos",
+        "description": "Els fluxos operatius es mantenen sincronitzats durant tot el dia sense comunicació fragmentada ni agenda desconnectada."
+      },
+      "visibility": {
+        "title": "Visibilitat operativa fiable",
+        "description": "Els equips mantenen visibilitat sobre les cites, l'activitat dels fluxos i la coordinació de la comunicació des d'una vista operativa única."
+      },
+      "sustainable": {
+        "title": "Dissenyat per a operacions sostenibles",
+        "description": "LOQORA® dóna suport a la continuïtat operativa a llarg termini mitjançant una estructura de fluxos més serena i sistemes de comunicació coordinats."
+      }
+    },
+    "micro": {
+      "eyebrow": "Infraestructura que dóna suport",
+      "line1": "Els sistemes operatius més sòlids sovint són els que creen continuïtat en silenci en segon pla.",
+      "line2": "LOQORA® està dissenyat per sentir-se com una infraestructura estable: serè, coordinat i contínuament fiable."
+    }
+  },
+  "evolution": {
+    "eyebrow": "Evolució operativa",
+    "title": "Un nou estàndard per a la coordinació operativa",
+    "subtitle": "Les empreses modernes depenen cada cop més de la comunicació sincronitzada, una agenda més clara i fluxos connectats per reduir la fricció operativa.",
+    "standard": {
+      "title": "Estàndard operatiu",
+      "subtitle": "Evolució de la coordinació",
+      "status": {
+        "connected": "Connectat",
+        "coordinated": "Coordinat",
+        "continuous": "Continu"
+      },
+      "footerLeft": "Estàndard operatiu més fluid",
+      "footerRight": "Coordinat per LOQORA®",
+      "stages": {
+        "scheduling": {
+          "label": "Agenda",
+          "note": "Sincronitzada"
+        },
+        "reminders": {
+          "label": "Recordatoris",
+          "note": "Automatitzats"
+        },
+        "communication": {
+          "label": "Comunicació",
+          "note": "Coordinada"
+        },
+        "visibility": {
+          "label": "Visibilitat",
+          "note": "Unificada"
+        }
+      }
+    },
+    "principles": {
+      "connected": {
+        "title": "Fluxos operatius connectats",
+        "description": "Les cites, recordatoris i la comunicació operen cada cop més a través de sistemes de flux connectats i coordinats."
+      },
+      "communication": {
+        "title": "Coordinació de comunicació més clara",
+        "description": "Les empreses modernes depenen cada cop més d'una comunicació més fluida i actualitzacions operatives sincronitzades."
+      },
+      "visibility": {
+        "title": "Visibilitat operativa com a estàndard",
+        "description": "L'activitat d'agenda, les actualitzacions de fluxos i la coordinació operativa requereixen cada cop més una visibilitat centralitzada."
+      },
+      "rhythm": {
+        "title": "Ritme operatiu sostenible",
+        "description": "Els fluxos més coordinats ajuden les empreses a crear operacions diàries més serenes i sostenibles."
+      }
+    },
+    "micro": {
+      "eyebrow": "La direcció de les operacions",
+      "line1": "El futur de les operacions no és més complexitat, sinó una coordinació més fluida, una comunicació més clara i una continuïtat de fluxos més serena.",
+      "line2": "LOQORA® representa un estàndard operatiu més serè i connectat per a empreses modernes preparades per evolucionar."
+    }
+  },
+  "continuity": {
+    "eyebrow": "Continuïtat operativa",
+    "title": "Construït per a la continuïtat operativa",
+    "subtitle": "LOQORA® ajuda les empreses a mantenir una coordinació més fluida entre cites, comunicació i fluxos d'agenda cada dia.",
+    "loop": {
+      "title": "Cicle de continuïtat",
+      "subtitle": "Cicle operatiu diari",
+      "core": "Nucli Operatiu",
+      "coreStatus": "Continu",
+      "status": {
+        "stable": "Estable",
+        "continuous": "Continu",
+        "coordinated": "Coordinat"
+      },
+      "footerLeft": "Funcionant de manera fiable durant tot el dia",
+      "footerRight": "Coordinat per LOQORA®",
+      "nodes": {
+        "confirm": "Confirmar",
+        "remind": "Recordar",
+        "sync": "Sincronitzar",
+        "flow": "Fluir"
+      },
+      "timeline": {
+        "morning": "Matí",
+        "midday": "Migdia",
+        "afternoon": "Tarda",
+        "evening": "Vespre"
+      }
+    },
+    "principles": {
+      "consistent": {
+        "title": "Coordinació de fluxos consistent",
+        "description": "Les cites, recordatoris i la comunicació operativa es mantenen sincronitzats al llarg de les operacions diàries."
+      },
+      "timing": {
+        "title": "Comunicació amb timing fiable",
+        "description": "Els clients reben confirmacions, recordatoris i actualitzacions a través d'una coordinació de comunicació més fluida."
+      },
+      "visibility": {
+        "title": "Visibilitat operativa fiable",
+        "description": "L'activitat d'agenda i la coordinació de fluxos es mantenen visibles i organitzades a través de sistemes operatius centralitzats."
+      },
+      "continuity": {
+        "title": "Continuïtat de negoci més fluida",
+        "description": "Els fluxos més coordinats ajuden les empreses a mantenir un ritme operatiu més serè i sostenible."
+      }
+    },
+    "micro": {
+      "eyebrow": "L'efecte continuïtat",
+      "line1": "La continuïtat operativa es crea a través d'una coordinació més clara, una comunicació sincronitzada i una estructura de fluxos més fluida.",
+      "line2": "LOQORA® està dissenyat per ajudar les empreses a sentir-se més estables, més coordinades i més fiables — cada dia."
+    }
+  },
+  "simplicity": {
+    "eyebrow": "Simplicitat operativa",
+    "title": "Operacions complexes. Coordinació més senzilla.",
+    "subtitle": "LOQORA® ajuda les empreses a simplificar la comunicació, l'agenda i la coordinació de fluxos de treball a través de sistemes operatius connectats.",
+    "view": {
+      "title": "Vista de coordinació simplificada",
+      "subtitle": "Només operacions essencials",
+      "status": {
+        "organized": "Organitzat",
+        "coordinated": "Coordinat",
+        "clear": "Clar"
+      },
+      "hub": {
+        "label": "LOQORA®",
+        "status": "Simplificat"
+      },
+      "items": {
+        "appointments": {
+          "label": "Cites",
+          "note": "Organitzades i visibles"
+        },
+        "communication": {
+          "label": "Comunicació",
+          "note": "Connectada i clara"
+        },
+        "reminders": {
+          "label": "Recordatoris",
+          "note": "Automatitzats i calmats"
+        },
+        "scheduling": {
+          "label": "Agenda",
+          "note": "Sincronitzada i fluida"
+        }
+      },
+      "footerLeft": "Coordinació essencial, simplificada",
+      "footerRight": "Coordinat per LOQORA®"
+    },
+    "principles": {
+      "structure": {
+        "title": "Estructura de flux més clara",
+        "description": "Les cites, confirmacions i fluxos d'agenda romanen més organitzats i fàcils de coordinar."
+      },
+      "communication": {
+        "title": "Menys comunicació fragmentada",
+        "description": "Els recordatoris, actualitzacions i confirmacions romanen connectats a través de fluxos de comunicació operativa més fluids."
+      },
+      "understandable": {
+        "title": "Operacions més comprensibles",
+        "description": "La visibilitat operativa millora quan els fluxos de treball romanen centralitzats i coordinats."
+      },
+      "coordination": {
+        "title": "Sistemes de coordinació més calmos",
+        "description": "LOQORA® ajuda a reduir la fricció operativa innecessària perquè els fluxos diaris es sentin més fluids i fàcils de gestionar."
+      }
+    },
+    "micro": {
+      "eyebrow": "L'efecte simplicitat",
+      "line1": "Els millors sistemes operatius sovint fan que la coordinació complexa es senti més senzilla, més calmada i més natural.",
+      "line2": "LOQORA® està dissenyat per simplificar com es senten les operacions — no afegir complexitat a com funcionen."
+    }
+  },
+  "clientExperience": {
+    "eyebrow": "Experiència del client",
+    "title": "La diferència operativa que noten els clients",
+    "subtitle": "Una coordinació més clara crea una comunicació més fluida, una agenda més fiable i una experiència operativa més professional.",
+    "journey": {
+      "title": "Viatge de coordinació del client",
+      "subtitle": "El que experimenten els clients",
+      "status": {
+        "professional": "Professional",
+        "reliable": "Fiable",
+        "smooth": "Fluid"
+      },
+      "steps": {
+        "confirm": {
+          "label": "Confirmació",
+          "note": "Clara i puntual",
+          "timing": "Després de la reserva"
+        },
+        "remind": {
+          "label": "Recordatori",
+          "note": "Suau i útil",
+          "timing": "Dia abans"
+        },
+        "update": {
+          "label": "Actualització",
+          "note": "Oportuna i precisa",
+          "timing": "Quan cal"
+        },
+        "followup": {
+          "label": "Seguiment",
+          "note": "Càlid i coordinat",
+          "timing": "Després de la visita"
+        }
+      },
+      "footerLeft": "Cada contacte, coordinat fluidament",
+      "footerRight": "Experimentat per cada client"
+    },
+    "principles": {
+      "communication": {
+        "title": "Comunicació més fiable",
+        "description": "Els clients reben confirmacions, recordatoris i actualitzacions a través de fluxos de comunicació més fluids i coordinats."
+      },
+      "scheduling": {
+        "title": "Experiència d'agenda més fluida",
+        "description": "Les cites i actualitzacions d'agenda romanen més clares i organitzades al llarg de tot el recorregut operatiu."
+      },
+      "interactions": {
+        "title": "Interaccions operatives més calmes",
+        "description": "Els fluxos de treball més coordinats redueixen la fricció en la comunicació i la coordinació de cites."
+      },
+      "rhythm": {
+        "title": "Ritme operatiu més professional",
+        "description": "Una coordinació de fluxos més clara crea una experiència operativa més estructurada i fiable per als clients."
+      }
+    },
+    "micro": {
+      "eyebrow": "La sensació del client",
+      "line1": "Els clients potser mai no veuen els sistemes operatius darrere d'un negoci — però sempre noten la diferència quan la coordinació es fa més fluida.",
+      "line2": "LOQORA® està dissenyat per fer notar aquesta diferència a través d'experiències operatives més calmades, més fiables i més professionals."
+    }
+  },
+  "maturity": {
+    "eyebrow": "Maduresa operativa",
+    "title": "Dissenyat per a la maduresa operativa",
+    "subtitle": "LOQORA® ajuda les empreses a crear una coordinació de fluxos més estructurada a través de la comunicació sincronitzada, l'agenda i la visibilitat operativa.",
+    "stack": {
+      "title": "Pila de maduresa",
+      "subtitle": "Operacions estructurades",
+      "status": {
+        "structured": "Estructurat",
+        "coordinated": "Coordinat",
+        "mature": "Madur"
+      },
+      "layers": {
+        "visibility": {
+          "label": "Visibilitat operativa"
+        },
+        "coordination": {
+          "label": "Coordinació de fluxos"
+        },
+        "foundation": {
+          "label": "Sistemes connectats"
+        }
+      },
+      "footerLeft": "Evolucionant cap a operacions més calmes",
+      "footerRight": "Coordinat per LOQORA®"
+    },
+    "principles": {
+      "structured": {
+        "title": "Coordinació de fluxos estructurada",
+        "description": "Les cites, recordatoris i comunicació operativa romanen connectats a través de sistemes de flux més organitzats."
+      },
+      "consistent": {
+        "title": "Comunicació més consistent",
+        "description": "Els clients i equips experimenten una temporització de comunicació més fluida a través de fluxos operatius coordinats."
+      },
+      "oversight": {
+        "title": "Supervisió operativa més clara",
+        "description": "L'activitat d'agenda i la coordinació de fluxos es mantenen visibles i organitzades en les operacions diàries."
+      },
+      "calm": {
+        "title": "Sistemes operatius més calmos",
+        "description": "Una coordinació operativa més madura redueix la fricció i crea una continuïtat de negoci més fluida."
+      }
+    },
+    "micro": {
+      "eyebrow": "L'efecte maduresa",
+      "line1": "Les operacions madures no es defineixen per la complexitat — sinó per una coordinació més clara, una continuïtat més fluida i una estructura de fluxos més calmada.",
+      "line2": "LOQORA® està dissenyat per ajudar les empreses a evolucionar cap a sistemes operatius més calmats, més clars i més madurs."
+    }
+  },
+  "reliability": {
+    "eyebrow": "Fiabilitat operativa",
+    "title": "Fiabilitat integrada en les operacions diàries",
+    "subtitle": "LOQORA® ajuda les empreses a crear una comunicació més fluida, una agenda més fiable i una continuïtat de fluxos més clara en les operacions diàries.",
+    "signals": {
+      "title": "Senyals operatives",
+      "subtitle": "Resum diari de fiabilitat",
+      "status": {
+        "stable": "Estable",
+        "consistent": "Consistent",
+        "reliable": "Fiable"
+      },
+      "bars": {
+        "communication": {
+          "label": "Comunicació",
+          "status": "A temps"
+        },
+        "scheduling": {
+          "label": "Agenda",
+          "status": "Sincronitzada"
+        },
+        "visibility": {
+          "label": "Visibilitat",
+          "status": "Clara"
+        },
+        "continuity": {
+          "label": "Continuïtat",
+          "status": "Estable"
+        }
+      },
+      "footerLeft": "Cada senyal, coordinada amb fiabilitat",
+      "footerRight": "Sentida per cada client"
+    },
+    "principles": {
+      "timing": {
+        "title": "Temporització de comunicació consistent",
+        "description": "Els clients reben confirmacions, recordatoris i actualitzacions a través de fluxos de comunicació operativa coordinats."
+      },
+      "scheduling": {
+        "title": "Coordinació d'agenda fiable",
+        "description": "Les cites, actualitzacions i reprogramacions romanen connectades a través d'una continuïtat de fluxos més fluida."
+      },
+      "visibility": {
+        "title": "Visibilitat operativa clara",
+        "description": "L'activitat operativa roman visible i organitzada en l'agenda, la comunicació i la coordinació de fluxos."
+      },
+      "continuity": {
+        "title": "Continuïtat operativa professional",
+        "description": "Els fluxos coordinats ajuden les empreses a crear experiències operatives més fluidess i professionals cada dia."
+      }
+    },
+    "micro": {
+      "eyebrow": "L'efecte fiabilitat",
+      "line1": "La fiabilitat operativa sovint es crea a través dels petits moments que els clients mai no noten — però sempre senten.",
+      "line2": "LOQORA® està dissenyat per fer que la fiabilitat es senti natural, calmada i genuïnament professional — cada dia."
+    }
+  },
+  "beforeAfter": {
+    "eyebrow": "Abans / Després",
+    "title": "Del caos operatiu a la claredat operativa",
+    "subtitle": "LOQORA® substitueix la coordinació manual fragmentada per fluxos automatitzats i estructurats.",
+    "before": {
+      "label": "Abans de LOQORA®",
+      "tag": "Operacions fragmentades",
+      "inboxTitle": "Safata · sense llegir",
+      "agendaTitle": "Agenda d'avui",
+      "messages": [
+        {
+          "from": "Anna M.",
+          "text": "Hola, encara espero confirmació…",
+          "time": "2h"
+        },
+        {
+          "from": "Pedro G.",
+          "text": "Puc reprogramar la visita?",
+          "time": "4h"
+        },
+        {
+          "from": "Sophie L.",
+          "text": "Ahir ningú no va respondre.",
+          "time": "1d"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Sense confirmar"
+        },
+        {
+          "time": "09:30",
+          "name": "Pedro García",
+          "status": "Reserva doble"
+        },
+        {
+          "time": "11:00",
+          "name": "—",
+          "status": "Absència"
+        }
+      ],
+      "notes": [
+        "Nota: tornar trucada al Marc",
+        "WhatsApp pendent · 14 xats",
+        "\"Ja li escric més tard\""
+      ]
+    },
+    "after": {
+      "label": "Amb LOQORA®",
+      "tag": "Operacions coordinades",
+      "inboxTitle": "Línia de comunicació",
+      "agendaTitle": "Calendari sincronitzat",
+      "messages": [
+        {
+          "from": "Sistema",
+          "text": "Confirmació enviada a l'Anna · WhatsApp",
+          "time": "09:32"
+        },
+        {
+          "from": "Sistema",
+          "text": "Recordatori programat · 24h abans",
+          "time": "auto"
+        },
+        {
+          "from": "Sistema",
+          "text": "Seguiment lliurat al Pedro",
+          "time": "11:05"
+        }
+      ],
+      "slots": [
+        {
+          "time": "09:30",
+          "name": "Anna Müller",
+          "status": "Confirmada"
+        },
+        {
+          "time": "11:00",
+          "name": "Pedro García",
+          "status": "Confirmada"
+        },
+        {
+          "time": "13:15",
+          "name": "Sophie Laurent",
+          "status": "Reprogramada"
+        }
+      ],
+      "notes": [
+        "Tots els canals sincronitzats",
+        "0 recordatoris manuals avui",
+        "Visibilitat operativa · en directe"
+      ]
+    },
+    "metrics": [
+      "Menys no-shows",
+      "Respostes més ràpides",
+      "Menys estrès operatiu",
+      "Més cites confirmades"
+    ]
+  },
+  "liveEcosystem": {
+    "eyebrow": "Connected operations",
+    "title": "Un ecosistema operatiu. Cada interacció connectada.",
+    "subtitle": "LOQORA® connecta comunicació, agenda, fluxos de treball i coordinació en un únic ecosistema operatiu.",
+    "core": {
+      "label": "LOQORA® Core",
+      "status": "Capa operativa · en directe"
+    },
+    "nodes": [
+      {
+        "key": "whatsapp",
+        "label": "Comunicació WhatsApp",
+        "status": "Connectat"
+      },
+      {
+        "key": "web",
+        "label": "Sol·licituds web",
+        "status": "Escoltant"
+      },
+      {
+        "key": "scheduling",
+        "label": "Agenda de cites",
+        "status": "Sincronitzat"
+      },
+      {
+        "key": "team",
+        "label": "Coordinació d'equip",
+        "status": "Actiu"
+      },
+      {
+        "key": "crm",
+        "label": "CRM i gestió de leads",
+        "status": "Connectat"
+      },
+      {
+        "key": "reminders",
+        "label": "Recordatoris al client",
+        "status": "Auto"
+      },
+      {
+        "key": "notifications",
+        "label": "Notificacions internes",
+        "status": "En directe"
+      },
+      {
+        "key": "analytics",
+        "label": "Analítica i visibilitat",
+        "status": "Streaming"
+      }
+    ],
+    "events": [
+      {
+        "type": "appointment",
+        "text": "Cita entrant · Anna M."
+      },
+      {
+        "type": "reminder",
+        "text": "Recordatori enviat · 24h abans"
+      },
+      {
+        "type": "visit",
+        "text": "Visita confirmada · 16:30"
+      },
+      {
+        "type": "calendar",
+        "text": "Calendari sincronitzat · equip"
+      },
+      {
+        "type": "lead",
+        "text": "Lead assignat · Pedro G."
+      },
+      {
+        "type": "followup",
+        "text": "Seguiment completat · Sophie L."
+      }
+    ],
+    "footnote": "Dissenyat per a negocis on les cites, la coordinació i la comunicació amb el client impacten directament als ingressos.",
+    "feed": {
+      "title": "Flux operatiu en directe",
+      "synced": "sincronitzat",
+      "modules": "8 mòduls · 1 capa operativa",
+      "latency": "latència mitjana · 240 ms"
+    }
+  },
+  "scenarios": {
+    "eyebrow": "Escenaris reals",
+    "title": "Dissenyat per a fluxos de treball reals",
+    "subtitle": "LOQORA® s'adapta a com operen realment els negocis moderns.",
+    "scenarios": [
+      {
+        "key": "clinic",
+        "label": "Clínica privada",
+        "subtitle": "Coordinació de pacients · alleujament a recepció",
+        "description": "Des de la confirmació de la cita fins a recordatoris i reprogramacions — LOQORA® manté l'agenda del pacient calmada i sincronitzada entre recepció i metges.",
+        "pains": [
+          "Cites perdudes",
+          "Confirmacions manuals",
+          "Recepció saturada",
+          "Caos a l'agenda"
+        ],
+        "outcome": "Millor experiència del pacient amb menys pressió operativa.",
+        "ui": {
+          "title": "Avui · Recepció",
+          "doctorLabel": "Dr. Martín · Sincronitzat",
+          "slots": [
+            {
+              "time": "09:30",
+              "name": "Anna Müller",
+              "tag": "Confirmada",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "10:15",
+              "name": "Pedro García",
+              "tag": "Recordatori 24h",
+              "channel": "Auto"
+            },
+            {
+              "time": "11:00",
+              "name": "Sophie Laurent",
+              "tag": "Reprogramada",
+              "channel": "Pacient"
+            },
+            {
+              "time": "12:30",
+              "name": "Marc Vidal",
+              "tag": "Confirmada",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Confirmació enviada · 09:32"
+        }
+      },
+      {
+        "key": "realestate",
+        "label": "Agència immobiliària",
+        "subtitle": "Visites · leads · coordinació de brokers",
+        "description": "LOQORA® qualifica leads, programa visites i manté brokers, clients i CRM coordinats — sense perseguir seguiments manuals.",
+        "pains": [
+          "Leads perduts",
+          "Respostes tardanes",
+          "Seguiment manual",
+          "Comunicació fragmentada"
+        ],
+        "outcome": "Respostes més ràpides i més visites confirmades.",
+        "ui": {
+          "title": "Pipeline · Avui",
+          "doctorLabel": "Equip broker · 4 actius",
+          "slots": [
+            {
+              "time": "Nou",
+              "name": "Carrer Aragó 142",
+              "tag": "Qualificat",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "16:00",
+              "name": "Visita · Anna M.",
+              "tag": "Confirmada",
+              "channel": "Broker · L."
+            },
+            {
+              "time": "17:30",
+              "name": "Visita · Pedro G.",
+              "tag": "Recordatori",
+              "channel": "Auto"
+            },
+            {
+              "time": "19:00",
+              "name": "Seguiment · Sophie",
+              "tag": "Programat",
+              "channel": "CRM"
+            }
+          ],
+          "event": "Lead assignat · broker L."
+        }
+      },
+      {
+        "key": "hospitality",
+        "label": "Hostaleria i serveis",
+        "subtitle": "Reserves · flux de servei · equip",
+        "description": "Reserves, notificacions internes i coordinació de servei es mantenen alineades — la comunicació arriba a temps, sempre.",
+        "pains": [
+          "Coordinació fragmentada",
+          "Comunicació tardana",
+          "Colls d'ampolla operatius",
+          "Experiència de client inconsistent"
+        ],
+        "outcome": "Coordinació fluida a tot el flux de servei.",
+        "ui": {
+          "title": "Servei · Aquesta nit",
+          "doctorLabel": "Equip sala · sincronitzat",
+          "slots": [
+            {
+              "time": "19:30",
+              "name": "Reserva · Müller",
+              "tag": "Confirmada",
+              "channel": "Email"
+            },
+            {
+              "time": "20:00",
+              "name": "Reserva · García",
+              "tag": "Recordatori",
+              "channel": "WhatsApp"
+            },
+            {
+              "time": "20:30",
+              "name": "Servei · taula 12",
+              "tag": "Assignat",
+              "channel": "Equip"
+            },
+            {
+              "time": "21:15",
+              "name": "Reserva · Laurent",
+              "tag": "Confirmada",
+              "channel": "WhatsApp"
+            }
+          ],
+          "event": "Calendari sincronitzat · equip"
+        }
+      }
+    ],
+    "liveLabel": "Esdeveniments operatius en directe",
+    "events": [
+      "Confirmació enviada",
+      "Cita actualitzada",
+      "Recordatori lliurat",
+      "Client ha respost",
+      "Calendari sincronitzat"
+    ]
+  },
+  "clinics": {
+    "eyebrow": "Clíniques",
+    "titlePre": "Coordinació operativa",
+    "titlePost": "per a clíniques modernes.",
+    "subtitle": "WhatsApp, agenda, recordatoris i seguiment de pacients integrats en un únic sistema coordinat.",
+    "dash": {
+      "label": "Agenda d'avui",
+      "title": "Clínica Sant Martí · 12 cites programades",
+      "auto": "Auto",
+      "footer": "Recordatoris WhatsApp · Diàriament a les 08:00",
+      "rows": [
+        {
+          "name": "Laura Martínez",
+          "initials": "LM",
+          "time": "09:30",
+          "detail": "Revisió general",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "name": "Juan Rodríguez",
+          "initials": "JR",
+          "time": "10:15",
+          "detail": "Recordatori enviat · WhatsApp",
+          "status": "Pendent de confirmació",
+          "ok": false
+        },
+        {
+          "name": "Anna Puig",
+          "initials": "AP",
+          "time": "11:00",
+          "detail": "Primera visita",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "name": "Marc Esteve",
+          "initials": "ME",
+          "time": "12:30",
+          "detail": "Reprogramada · Sincronitzada",
+          "status": "Sincronitzada",
+          "ok": true
+        }
+      ]
+    },
+    "wa": {
+      "label": "Recordatori WhatsApp",
+      "delivered": "Lliurat",
+      "messagePre": "Hola Laura, et recordem que tens una cita demà a les ",
+      "messagePost": " a la Clínica Sant Martí.",
+      "confirm": "Confirmar",
+      "reschedule": "Reprogramar",
+      "responseTime": "Temps mitjà de resposta · 3 min",
+      "confirmationRate": "98% taxa de confirmació"
+    },
+    "metrics": {
+      "label": "Operativa · Últims 30 dies",
+      "items": [
+        {
+          "v": "−42%",
+          "l": "Absències"
+        },
+        {
+          "v": "+27%",
+          "l": "Confirmacions"
+        },
+        {
+          "v": "6.4h",
+          "l": "Hores administratives estalviades"
+        },
+        {
+          "v": "100%",
+          "l": "Sincronització"
+        }
+      ]
+    },
+    "before": {
+      "label": "Abans",
+      "note": "Operativa fragmentada",
+      "items": [
+        "Confirmacions manuals de cites",
+        "Pacients que obliden les seves visites",
+        "Recepció sobrecarregada",
+        "Seguiment irregular de pacients"
+      ]
+    },
+    "after": {
+      "label": "Després",
+      "note": "Coordinat amb LOQORA®",
+      "items": [
+        "Confirmacions automàtiques",
+        "Recordatoris sincronitzats",
+        "Agenda coordinada",
+        "Operativa diària consistent"
+      ]
+    },
+    "impact": {
+      "eyebrow": "Impacte en el negoci",
+      "items": [
+        "Menys absències",
+        "Menys treball manual",
+        "Més visibilitat operativa",
+        "Millor experiència del pacient",
+        "Operativa més fluida"
+      ]
+    },
+    "experience": {
+      "eyebrow": "Experiència del client",
+      "titlePre": "Millor coordinació.",
+      "titlePost": "Millor experiència per al pacient. Més control operatiu.",
+      "items": [
+        "Un procés de cita més fluid",
+        "Major confiança del pacient",
+        "Comunicació més clara",
+        "Feedback estructurat després de la visita"
+      ]
+    },
+    "feedback": {
+      "label": "Feedback post-visita",
+      "sent": "Enviat",
+      "question": "Com ha estat la teva experiència avui?",
+      "placeholder": "Comentari opcional",
+      "channel": "WhatsApp · 1 toc",
+      "rate": "94% taxa de resposta"
+    },
+    "cta": {
+      "button": "Parlem",
+      "note": "Millori la coordinació de la seva clínica sense canviar el seu sistema actual de gestió de cites."
+    }
+  },
+  "notAnother": {
+    "eyebrow": "Posicionament",
+    "titleSuffix": "no és una altra eina.",
+    "description": "Les empreses modernes no necessiten més programari desconnectat. Necessiten coordinació operativa.",
+    "left": {
+      "eyebrow": "Operació fragmentada",
+      "today": "Avui",
+      "title": "Eines desconnectades. Processos dispersos.",
+      "items": [
+        "Treball manual repetitiu",
+        "Processos desconnectats",
+        "Accessos múltiples",
+        "Més notificacions",
+        "Colls d'ampolla operatius"
+      ]
+    },
+    "transition": "LOQORA® Coordinat",
+    "right": {
+      "eyebrow": "Capa operativa LOQORA®",
+      "synced": "Sincronitzat",
+      "title": "Un ecosistema operatiu coordinat",
+      "items": [
+        "Ecosistema automatitzat",
+        "Coordinació operativa",
+        "Processos sincronitzats",
+        "Sistemes connectats",
+        "Menys fricció operativa"
+      ]
+    },
+    "bottom": "LOQORA® connecta la comunicació, l'agenda, els processos i la coordinació en un únic ecosistema operatiu.",
+    "bottomLabel": "Infraestructura operativa"
+  },
+  "opFriction": {
+    "eyebrow": "El cost de la fricció operativa",
+    "title": "Les petites friccions operatives que frenen silenciosament les empreses",
+    "subtitle": "La majoria de problemes operatius no són visibles. S'acumulen poc a poc a través de processos desconnectats i una coordinació fragmentada.",
+    "visuals": {
+      "delay": {
+        "received": "Sol·licitud rebuda",
+        "drafted": "Resposta preparada",
+        "fading": "Interès disminuint"
+      },
+      "manual": {
+        "tasks": [
+          "Confirmar cita Sr. Vidal",
+          "Recordar visita a la clínica",
+          "Reenviar formulari",
+          "Reprogramar trucada"
+        ],
+        "pending": "pendent",
+        "repeat": "repetir"
+      },
+      "channels": {
+        "whatsapp": "WhatsApp",
+        "email": "Correu",
+        "call": "Trucada",
+        "calendar": "Agenda"
+      },
+      "missed": {
+        "incoming": "Sol·licituds entrants",
+        "unanswered": "3 sense resposta"
+      },
+      "confusion": {
+        "overlap": "solapada",
+        "ok": "correcta"
+      }
+    },
+    "scenarios": [
+      {
+        "title": "Resposta tardana a una nova sol·licitud",
+        "text": "Quan arriba una resposta manual, l'interès del client ja està disminuint."
+      },
+      {
+        "title": "Confirmacions i recordatoris manuals",
+        "text": "Els equips perden hores valuoses repetint tasques operatives una i altra vegada."
+      },
+      {
+        "title": "Comunicació fragmentada",
+        "text": "WhatsApp, correu electrònic, trucades i agenda funcionen de manera desconnectada."
+      },
+      {
+        "title": "Sol·licituds sense seguiment",
+        "text": "Sense processos coordinats, les sol·licituds, cites i seguiments es poden perdre o endarrerir."
+      },
+      {
+        "title": "Confusió en la gestió d'agendes",
+        "text": "La pressió operativa augmenta a mesura que els processos es tornen més complexos."
+      },
+      {
+        "title": "Sense visibilitat operativa",
+        "text": "Sense una coordinació centralitzada, els colls d'ampolla queden ocults."
+      }
+    ],
+    "transitionEyebrow": "De la fricció a la claredat",
+    "transitionText": "LOQORA® redueix la fricció operativa connectant comunicació, agenda i processos en un sistema coordinat.",
+    "transitionLabel": "Coordinat"
+  },
+  "opEcosystem": {
+    "title": "Un ecosistema operatiu",
+    "subtitle": "Per a empreses on les cites, la comunicació i la coordinació impacten directament en els ingressos.",
+    "coreSublabel": "Capa de Coordinació",
+    "nodes": [
+      {
+        "title": "WhatsApp",
+        "subtitle": "Comunicació amb clients"
+      },
+      {
+        "title": "Google Calendar",
+        "subtitle": "Sincronització de cites"
+      },
+      {
+        "title": "Sistemes CRM",
+        "subtitle": "Dades i gestió de clients"
+      },
+      {
+        "title": "Panells",
+        "subtitle": "Visió operativa en temps real"
+      },
+      {
+        "title": "Email",
+        "subtitle": "Seguiment i comunicació"
+      },
+      {
+        "title": "Agenda",
+        "subtitle": "Temps, reserves i disponibilitat"
+      }
+    ],
+    "edit": "Editar"
+  },
+  "hosteleria": {
+    "eyebrow": "RESTAURANTS",
+    "titleA": "Coordinació operativa",
+    "titleB": "per a restaurants moderns.",
+    "subtitle": "Reserves, confirmacions, gestió de taules i comunicació amb el client funcionant juntes en un únic sistema coordinat.",
+    "dashboard": {
+      "today": "RESERVES D'AVUI",
+      "venue": "Maison Laurent · 12 reserves",
+      "sync": "Sinc.",
+      "footnote": "Confirmacions automàtiques · 24 hores abans de cada reserva",
+      "rows": [
+        {
+          "name": "Andersen · Taula per a 2",
+          "time": "13:30",
+          "detail": "Terrassa · Sense al·lèrgens",
+          "status": "CONFIRMADA",
+          "ok": true
+        },
+        {
+          "name": "Laurent · Taula per a 4",
+          "time": "20:00",
+          "detail": "Interior · Trona sol·licitada",
+          "status": "PENDENT DE RESPOSTA",
+          "ok": false
+        },
+        {
+          "name": "Moretti · Taula per a 2",
+          "time": "21:30",
+          "detail": "Accés sense esglaons",
+          "status": "SINCRONITZADA",
+          "ok": true
+        },
+        {
+          "name": "Petrova · Taula per a 6",
+          "time": "22:00",
+          "detail": "Reservat privat · Arribada 22:15",
+          "status": "CONFIRMADA",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "MISSATGE AL CLIENT",
+      "delivered": "Lliurat",
+      "bodyA": "Hola Sr. Andersen, la seva taula per a dos està confirmada avui a les",
+      "bodyB": ". Hem preparat la seva zona preferida.",
+      "confirm": "Confirmar",
+      "change": "Sol·licitar canvi",
+      "avg": "Temps mitjà de resposta · 4 min",
+      "rate": "96 % de confirmacions"
+    },
+    "metrics": {
+      "title": "OPERACIONS · ÚLTIMS 30 DIES",
+      "items": [
+        {
+          "v": "−38 %",
+          "l": "Cancel·lacions"
+        },
+        {
+          "v": "+31 %",
+          "l": "Confirmacions"
+        },
+        {
+          "v": "4 min",
+          "l": "Temps mitjà de resposta"
+        },
+        {
+          "v": "100 %",
+          "l": "Sincronització"
+        }
+      ]
+    },
+    "before": {
+      "label": "Abans",
+      "note": "Operativa fragmentada",
+      "items": [
+        "Taules buides per absències",
+        "Cancel·lacions d'última hora amb poc marge de reacció",
+        "Confirmacions de reserva manuals",
+        "Canvis d'horari complicats",
+        "Informació del client dispersa entre diversos canals"
+      ]
+    },
+    "after": {
+      "label": "Després",
+      "note": "Coordinat amb LOQORA®",
+      "items": [
+        "Confirmacions de reserva automàtiques",
+        "Menys cancel·lacions i menys absències",
+        "Visibilitat primerenca de canvis i retards",
+        "Preferències i històric del client centralitzats",
+        "Operativa diària més previsible"
+      ]
+    },
+    "benefitsTitle": "Impacte al negoci",
+    "benefits": [
+      "Menys absències",
+      "Menys gestió manual de reserves",
+      "Millor preparació per a cada arribada",
+      "Millor experiència del client",
+      "Flux de reserves més estable"
+    ],
+    "cx": {
+      "eyebrow": "Experiència del client",
+      "titleA": "Millor coordinació.",
+      "titleB": "Millor experiència del client. Millor visibilitat.",
+      "items": [
+        "Reserva més fluida",
+        "Millor comunicació amb cada client",
+        "Servei més consistent",
+        "Feedback que ajuda a millorar l'operativa"
+      ]
+    },
+    "feedback": {
+      "label": "VALORACIÓ POSTVISITA",
+      "sent": "Enviat",
+      "question": "Com ha estat la seva experiència amb nosaltres avui?",
+      "comment": "Comentari opcional",
+      "whatsapp": "WhatsApp · 1 toc",
+      "rate": "91 % de respostes"
+    },
+    "cta": {
+      "button": "Parlem",
+      "note": "Millori la coordinació del seu restaurant sense canviar el seu sistema actual de reserves."
+    }
+  },
+  "inmobiliarias": {
+    "eyebrow": "Immobiliàries",
+    "titleA": "Coordinació operativa",
+    "titleB": "per a agències immobiliàries modernes.",
+    "subtitle": "Leads, visites a immobles, confirmacions i seguiment funcionant junts en un únic sistema coordinat.",
+    "dashboard": {
+      "today": "Visites d'avui",
+      "venue": "Agència Eixample · 7 visites programades",
+      "crm": "CRM",
+      "footnote": "Recordatoris per WhatsApp · 2 hores abans de cada visita",
+      "rows": [
+        {
+          "initials": "AM",
+          "name": "Anna Müller · Valoració",
+          "time": "16:30",
+          "place": "C/ Mallorca 245",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "initials": "PG",
+          "name": "Pedro García · Comprador",
+          "time": "18:00",
+          "place": "C/ Provença 88",
+          "status": "Pendent de resposta",
+          "ok": false
+        },
+        {
+          "initials": "LB",
+          "name": "Laura Bonet · Segona visita",
+          "time": "19:15",
+          "place": "Av. Diagonal 412",
+          "status": "Confirmada",
+          "ok": true
+        },
+        {
+          "initials": "JR",
+          "name": "Jordi Roca · Inversor",
+          "time": "20:00",
+          "place": "C/ Aribau 156 · Reprogramada",
+          "status": "Sincronitzada",
+          "ok": true
+        }
+      ]
+    },
+    "message": {
+      "label": "WhatsApp · Confirmació de visita",
+      "delivered": "Lliurat",
+      "bodyA": "Hola Anna, la seva visita a",
+      "address": "C/ Mallorca 245",
+      "bodyB": "està confirmada avui a les 16:30. El seu agent Marc l'estarà esperant.",
+      "confirm": "Confirmar",
+      "reschedule": "Reprogramar",
+      "avg": "Resp. mitjana · 4 min",
+      "rate": "94 % de confirmacions"
+    },
+    "metrics": {
+      "title": "Operacions · Últims 30 dies",
+      "items": [
+        {
+          "v": "−47 %",
+          "l": "Visites perdudes"
+        },
+        {
+          "v": "+34 %",
+          "l": "Confirmacions"
+        },
+        {
+          "v": "3,1 min",
+          "l": "Temps mitjà de resposta"
+        },
+        {
+          "v": "100 %",
+          "l": "Sincronització amb CRM"
+        }
+      ]
+    },
+    "before": {
+      "label": "Abans",
+      "note": "Operativa fragmentada",
+      "items": [
+        "Seguiment de leads inconsistent",
+        "Visites perdudes",
+        "Missatges de confirmació manuals",
+        "Leads que es perden pel camí"
+      ]
+    },
+    "after": {
+      "label": "Després",
+      "note": "Coordinat amb LOQORA®",
+      "items": [
+        "Confirmacions de visita automatitzades",
+        "Visites coordinades",
+        "Seguiment de leads consistent",
+        "Operativa comercial més estable"
+      ]
+    },
+    "benefitsTitle": "Impacte al negoci",
+    "benefits": [
+      "Menys visites perdudes",
+      "Menys feina manual",
+      "Temps de resposta més ràpids",
+      "Més visibilitat del pipeline",
+      "Operativa més organitzada"
+    ],
+    "cx": {
+      "eyebrow": "Experiència del client",
+      "titleA": "Millor coordinació.",
+      "titleB": "Millor experiència del client. Millor visibilitat.",
+      "items": [
+        "Experiència de visita més fluida",
+        "Seguiment més professional",
+        "Comunicació més clara",
+        "Feedback postvisita estructurat"
+      ]
+    },
+    "feedback": {
+      "label": "Valoració postvisita",
+      "sent": "Enviat",
+      "question": "Com ha estat la seva visita a l'immoble?",
+      "comment": "Comentari opcional",
+      "whatsapp": "WhatsApp · 1 toc",
+      "rate": "89 % de respostes"
+    },
+    "cta": {
+      "button": "Parlem",
+      "note": "Més visites confirmades sense afegir una altra plataforma al seu equip."
+    }
+  },
+  "cxLayer": {
+    "eyebrow": "Experiència del client",
+    "titleA": "Cada interacció es converteix en",
+    "titleB": "intel·ligència operativa.",
+    "subtitle": "LOQORA® no només coordina cites, reserves i visites. Captura de forma contínua el feedback del client, senyals de qualitat de servei i insights d'experiència després de cada interacció completada.",
+    "kicker": "De l'operativa a la intel·ligència d'experiència",
+    "step1": {
+      "step": "Pas 1",
+      "tag": "Completat",
+      "title": "Cita · Visita · Reserva",
+      "items": [
+        "Tractament clínic completat",
+        "Visita al restaurant completada",
+        "Visita a l'immoble completada"
+      ]
+    },
+    "step2": {
+      "step": "Pas 2",
+      "tag": "WhatsApp",
+      "title": "Sol·licitud de feedback automàtica",
+      "body": "Gràcies per la seva visita.\nCom ha estat la seva experiència?",
+      "note": "Enviat automàticament · 1 toc per respondre"
+    },
+    "step3": {
+      "step": "Pas 3",
+      "tag": "Capturat",
+      "title": "Feedback del client capturat",
+      "quote": "Excel·lent comunicació i un servei molt professional."
+    },
+    "step4": {
+      "step": "Pas 4",
+      "tag": "Panell",
+      "title": "Intel·ligència operativa",
+      "metrics": [
+        {
+          "v": "4,8/5",
+          "l": "Satisfacció del client"
+        },
+        {
+          "v": "87 %",
+          "l": "Taxa de resposta"
+        },
+        {
+          "v": "+14 %",
+          "l": "Tendència de qualitat de servei"
+        },
+        {
+          "v": "+22 %",
+          "l": "Intenció de repetir"
+        }
+      ]
+    },
+    "final": {
+      "kicker": "Millora contínua",
+      "title": "L'experiència del client esdevé mesurable.",
+      "body": "Cada cita, reserva i visita genera insight operatiu que ajuda els negocis a millorar la qualitat del servei, la satisfacció del client i el creixement a llarg termini."
+    }
+  },
+  "howItWorksV2": {
+    "eyebrow": "Experiència del client",
+    "title": "Cada interacció crea la pròxima oportunitat.",
+    "subtitle": "LOQORA® no s'atura quan es confirma una cita. Coordina tot el recorregut del client — des del primer contacte fins a la prestació del servei, la recollida de feedback, la millora de reputació i el negoci futur.",
+    "journey": [
+      "Lead",
+      "Contacte",
+      "Cita",
+      "Servei",
+      "Feedback",
+      "Reputació",
+      "Nou lead"
+    ],
+    "cards": [
+      {
+        "title": "Experiències confirmades",
+        "desc": "Les cites, reserves i visites es produeixen amb menys fricció i més fiabilitat."
+      },
+      {
+        "title": "Recollida de feedback automàtica",
+        "desc": "Després de la visita, el tractament o la reserva, els clients poden rebre automàticament una breu sol·licitud de feedback."
+      },
+      {
+        "title": "Intel·ligència operativa",
+        "desc": "Els comentaris i les dades de satisfacció ajuden a identificar millores de servei i colls d'ampolla operatius."
+      },
+      {
+        "title": "Reputació i creixement",
+        "desc": "Les experiències positives es converteixen en ressenyes, recomanacions i futures oportunitats de negoci."
+      }
+    ],
+    "sectors": [
+      {
+        "name": "Clíniques",
+        "desc": "Després de la cita, el pacient rep una sol·licitud de feedback professional i un camp de comentari opcional."
+      },
+      {
+        "name": "Restaurants",
+        "desc": "Després de la reserva, els clients poden valorar la seva experiència i deixar observacions per a futures visites."
+      },
+      {
+        "name": "Immobiliàries",
+        "desc": "Després de la visita a l'immoble, els compradors poden compartir impressions i nivell d'interès, ajudant l'agent a prioritzar el seguiment."
+      }
+    ]
+  },
+  "caseStudiesV2": {
+    "eyebrow": "Casos operatius",
+    "title": "Una plataforma. Múltiples sectors.",
+    "subtitle": "Cada sector requereix un enfocament operatiu diferent. LOQORA® està dissenyat en conseqüència.",
+    "clinic": {
+      "industry": "Clíniques",
+      "title": "Recepció més tranquil·la, menys cites perdudes",
+      "improvements": [
+        "Menys absències en cites",
+        "Menys pressió a recepció",
+        "Recordatoris automàtics",
+        "Agenda sincronitzada"
+      ]
+    },
+    "restaurant": {
+      "industry": "Restaurants",
+      "title": "Reserves més fluides, millor coordinació",
+      "improvements": [
+        "Reserves més fluides",
+        "Millor coordinació interna",
+        "Millor experiència del client",
+        "Recordatoris de reserva automàtics"
+      ]
+    },
+    "realEstate": {
+      "industry": "Immobiliàries",
+      "title": "Resposta més ràpida a leads, més visites confirmades",
+      "improvements": [
+        "Resposta ràpida a leads",
+        "Més visites confirmades",
+        "Seguiment estructurat",
+        "Agenda coordinada de l'agent"
+      ]
+    }
+  },
+  "roiV2": {
+    "eyebrow": "Transformació operativa",
+    "title": "De la fricció operativa a la claredat operativa",
+    "subtitle": "LOQORA® no afegeix una altra eina. Connecta la comunicació, l'agenda i les interaccions amb el client en un únic flux operatiu coordinat.",
+    "beforeLabel": "Abans",
+    "afterLabel": "Després",
+    "before": [
+      "Recordatoris manuals",
+      "Confirmacions perdudes",
+      "Confusió a l'agenda",
+      "Seguiment inconsistent",
+      "Comunicació fragmentada"
+    ],
+    "after": [
+      "Coordinació automatitzada",
+      "Agenda sincronitzada",
+      "Visibilitat centralitzada",
+      "Comunicació consistent",
+      "Claredat operativa"
+    ]
+  },
+  "contactV2": {
+    "eyebrow": "Revisió operativa privada",
+    "title": "Descobreixi com encaixa LOQORA® al seu negoci.",
+    "subtitle": "Una sessió dirigida pel fundador, dissenyada per entendre la seva operativa abans de proposar res.",
+    "steps": [
+      {
+        "k": "Operacions actuals",
+        "v": "Com funciona el seu negoci avui."
+      },
+      {
+        "k": "Fricció operativa",
+        "v": "Els colls d'ampolla silenciosos que el frenen."
+      },
+      {
+        "k": "Revisió operativa",
+        "v": "Bretxes de coordinació i oportunitats perdudes."
+      },
+      {
+        "k": "Claredat",
+        "v": "Una imatge clara del que funciona i del que no."
+      }
+    ],
+    "quote": "Tota implementació comença per entendre com funciona ja el seu negoci.",
+    "deliverablesTitle": "Què rebrà",
+    "deliverables": [
+      "Revisió del flux operatiu",
+      "Avaluació de la comunicació",
+      "Identificació de colls d'ampolla",
+      "Recomanacions pràctiques",
+      "Impacte operatiu estimat",
+      "Full de ruta personalitzat de pròxims passos"
+    ],
+    "trust": [
+      "Revisió dirigida pel fundador",
+      "Sense compromís",
+      "Recomanacions personalitzades",
+      "Conversa confidencial"
+    ],
+    "successTitle": "Sol·licitud rebuda",
+    "successBody": "El contactarem en breu per agendar la seva Revisió Operativa Privada.",
+    "limited": "Amb cita prèvia",
+    "formTitle": "Sol·liciti la seva revisió operativa privada",
+    "formSubtitle": "Expliqui'ns breument sobre el seu negoci per preparar una revisió operativa personalitzada i identificar oportunitats d'automatització, coordinació i creixement.",
+    "labels": {
+      "name": "Nom",
+      "company": "Empresa",
+      "email": "Email",
+      "phone": "Telèfon",
+      "volume": "Activitat mensual del negoci"
+    },
+    "placeholders": {
+      "name": "El seu nom complet",
+      "company": "La seva empresa",
+      "email": "tu@empresa.com",
+      "phone": "+34 …",
+      "volume": "Seleccioni nivell d'activitat"
+    },
+    "volumes": {
+      "a": "Menys de 50",
+      "b": "50 – 200",
+      "c": "200 – 500",
+      "d": "Més de 500"
+    },
+    "submit": "Parlem",
+    "sending": "Enviant…",
+    "contactBtn": "Contacti'ns",
+    "consent": "En enviar, accepta ser contactat per email, WhatsApp o telèfon.",
+    "toastError": "Si us plau, completi tots els camps correctament.",
+    "toastSuccess": "Sol·licitud rebuda. El contactarem en breu.",
+    "toastSendError": "No hem pogut enviar la teva sol·licitud. Torna-ho a provar."
+  },
+  "footerV2": {
+    "tagline": "Coordinació operativa",
+    "industriesLine": "Clíniques · Restaurants · Immobiliàries",
+    "contactTitle": "Contacte",
+    "location": "Barcelona · Espanya",
+    "exploreTitle": "Explorar",
+    "exploreLinks": [
+      {
+        "label": "Inici",
+        "href": "#top"
+      },
+      {
+        "label": "Clíniques",
+        "href": "#clinicas"
+      },
+      {
+        "label": "Restaurants",
+        "href": "#restaurantes"
+      },
+      {
+        "label": "Immobiliàries",
+        "href": "#inmobiliarias"
+      },
+      {
+        "label": "Revisió Operativa Privada",
+        "href": "#contact"
+      },
+      {
+        "label": "Preguntes freqüents",
+        "href": "#faq"
+      }
+    ],
+    "legalTitle": "Legal",
+    "legalLinks": [
+      {
+        "label": "Avís legal",
+        "href": "/legal-notice"
+      },
+      {
+        "label": "Política de privacitat",
+        "href": "/privacy-policy"
+      },
+      {
+        "label": "Termes i condicions",
+        "href": "/terms-and-conditions"
+      },
+      {
+        "label": "Política de cookies",
+        "href": "/cookie-policy"
+      }
+    ],
+    "followTitle": "Segueix LOQORA®",
+    "rights": "Tots els drets reservats",
+    "backToTop": "Tornar amunt"
+  },
+  "legal": {
+    "back": "← Tornar a LOQORA",
+    "updated": "Última actualització: juny de 2026",
+    "privacy": {
+      "title": "Política de Privacitat",
+      "intro": "Aquesta Política de Privacitat explica com LOQORA tracta les dades personals dels usuaris que visiten el nostre lloc web o interactuen amb els nostres serveis, de conformitat amb el Reglament (UE) 2016/679 (RGPD) i la Llei Orgànica espanyola 3/2018 de Protecció de Dades Personals i garantia dels drets digitals (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Responsable del tractament",
+          "bodyHtml": "Nom comercial: LOQORA<br/>Titular: Dennis Melvin Hensen<br/>Ubicació: Barcelona, Espanya<br/>Correu electrònic: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Lloc web: loqora.es"
+        },
+        {
+          "h2": "2. Finalitat del tractament",
+          "bodyHtml": "Tractem les dades personals amb les següents finalitats:<br/>• Respondre els missatges enviats a través dels nostres formularis de contacte<br/>• Coordinar i prestar les Revisions Operatives Privades<br/>• Gestionar sol·licituds de demostració i qualificar oportunitats<br/>• Atendre consultes comercials i elaborar propostes<br/>• Mantenir la comunicació comercial habitual amb clients i possibles clients"
+        },
+        {
+          "h2": "3. Base legal",
+          "bodyHtml": "Cada tractament es basa en una de les següents bases jurídiques:<br/>• Consentiment lliurement prestat en enviar un formulari o subscriure's a una comunicació<br/>• Aplicació de mesures precontractuals sol·licitades per l'interessat<br/>• Execució d'un contracte un cop formalitzada la relació<br/>• Compliment d'obligacions legals aplicables (comptables, fiscals i mercantils)<br/>• Interès legítim a respondre consultes comercials qualificades i garantir la seguretat dels nostres sistemes"
+        },
+        {
+          "h2": "4. Categories de dades",
+          "bodyHtml": "Segons la interacció podem tractar:<br/>• Nom<br/>• Empresa<br/>• Correu electrònic<br/>• Telèfon<br/>• Sector d'activitat o volum operatiu estimat<br/>• Contingut del missatge i qualsevol dada que decidiu compartir<br/>• Dades tècniques de navegació, com adreça IP, navegador, dispositiu, idioma i pàgines visitades"
+        },
+        {
+          "h2": "5. Conservació de les dades",
+          "body": "Les dades personals es conserven únicament durant el temps necessari per complir la finalitat per a la qual van ser recollides i per atendre les obligacions legals de conservació. Les dades derivades de consultes es conserven fins a 24 mesos des de l'últim contacte rellevant. Les dades contractuals i comptables es conserven durant els terminis exigits per la legislació mercantil i fiscal espanyola. Transcorreguts aquests terminis les dades se suprimeixen o anonimitzen de manera segura."
+        },
+        {
+          "h2": "6. Prestadors de serveis",
+          "body": "Per operar el lloc web i prestar els nostres serveis comptem amb un conjunt limitat de proveïdors de confiança que actuen com a encarregats del tractament, incloent allotjament i infraestructura, enviament de correu transaccional, analítica i eines de comunicació amb clients. Tots els encarregats estan vinculats mitjançant el corresponent contracte i tracten les dades exclusivament d'acord amb les nostres instruccions."
+        },
+        {
+          "h2": "7. Transferències internacionals",
+          "body": "Alguns proveïdors poden tractar dades fora de l'Espai Econòmic Europeu. En aquest cas, les transferències es realitzen amb les garanties adequades previstes pel RGPD, com les Clàusules Contractuals Tipus aprovades per la Comissió Europea o decisions d'adequació del país de destinació."
+        },
+        {
+          "h2": "8. Drets de l'usuari",
+          "bodyHtml": "En qualsevol moment podeu exercir els següents drets:<br/>• Accés a les vostres dades personals<br/>• Rectificació de dades inexactes<br/>• Supressió (\"dret a l'oblit\")<br/>• Limitació del tractament<br/>• Oposició al tractament<br/>• Portabilitat de les dades<br/>• Retirada del consentiment prèviament prestat<br/>Per exercir-los podeu escriure a <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>. Així mateix, teniu dret a presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (AEPD, www.aepd.es)."
+        },
+        {
+          "h2": "9. Mesures de seguretat",
+          "body": "LOQORA aplica mesures tècniques i organitzatives apropiades per protegir les dades personals davant accessos no autoritzats, pèrdua, alteració o divulgació. Entre aquestes mesures s'inclouen el xifratge en trànsit (HTTPS), el control d'accessos, el principi de mínim privilegi, l'emmagatzematge segur de credencials i la revisió periòdica dels nostres proveïdors i processos."
+        },
+        {
+          "h2": "10. Galetes",
+          "bodyHtml": "El lloc web utilitza un conjunt mínim de galetes estrictament necessàries i, prèvia acceptació, galetes analítiques. La informació detallada i la gestió de preferències estan disponibles a la <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Política de Galetes</a>."
+        },
+        {
+          "h2": "11. Canvis en aquesta Política",
+          "body": "Aquesta Política de Privacitat es pot actualitzar per reflectir canvis als nostres serveis, proveïdors o a la legislació aplicable. La versió més recent estarà sempre disponible en aquesta pàgina, amb la corresponent data d'actualització."
+        },
+        {
+          "h2": "12. Contacte",
+          "bodyHtml": "Per a qualsevol qüestió relativa a aquesta Política de Privacitat o al tractament de les vostres dades personals, podeu contactar-nos a <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>."
+        }
+      ]
+    },
+    "terms": {
+      "title": "Termes i Condicions",
+      "intro": "Aquests Termes i Condicions regulen l'accés i l'ús del lloc web de LOQORA® (loqora.es) i dels serveis aquí descrits. En accedir o utilitzar aquest lloc web, accepteu quedar vinculats per aquests termes en la seva totalitat. Si no esteu d'acord amb cap part d'aquests termes, us preguem que us abstingueu d'utilitzar el lloc web.",
+      "sections": [
+        {
+          "h2": "1. Introducció",
+          "body": "L'objecte d'aquests Termes i Condicions és establir les normes que regeixen l'accés i l'ús del lloc web de LOQORA®, així com els drets i les obligacions dels usuaris i de LOQORA. Aquestes condicions tenen per finalitat garantir un ús transparent, lícit i responsable del lloc web i de la informació que proporciona."
+        },
+        {
+          "h2": "2. Àmbit d'aplicació",
+          "body": "Aquests Termes i Condicions s'apliquen a tots els visitants, usuaris i clients que accedeixin o utilitzin el lloc web de LOQORA®. Regeixen tota interacció amb el lloc, incloent-hi la navegació, l'enviament de formularis, la descàrrega de continguts i qualsevol altra activitat realitzada a través del domini loqora.es."
+        },
+        {
+          "h2": "3. Serveis",
+          "bodyHtml": "LOQORA presta serveis professionals en l'àmbit de la consultoria operativa, l'automatització de processos empresarials, la integració de sistemes, l'optimització de fluxos de treball i les solucions tecnològiques per a empreses.<br/><br/>L'abast específic, els lliurables, els terminis i les condicions comercials de cada projecte es defineixen de forma individualitzada amb cada client mitjançant propostes, contractes, plans de treball, pressupostos o acords de servei independents. Cap contingut d'aquest lloc web constitueix una oferta vinculant de prestació de serveis."
+        },
+        {
+          "h2": "4. Caràcter merament informatiu del lloc web",
+          "body": "La informació publicada al lloc web de LOQORA® es proporciona únicament amb finalitats informatives i comercials. No constitueix assessorament professional, una oferta contractual vinculant ni una garantia de resultats específics. Els usuaris no haurien de prendre decisions empresarials exclusivament sobre la base del contingut publicat en aquest lloc sense obtenir assessorament professional personalitzat."
+        },
+        {
+          "h2": "5. Propostes i acords",
+          "body": "Qualsevol prestació de serveis amb LOQORA està subjecta a la signatura d'un acord escrit independent, proposta, pla de treball o pressupost que estableix els termes específics, preus, abast i condicions aplicables a aquesta prestació. En cas de discrepància entre aquests Termes i Condicions i un acord escrit específic, prevaldran les condicions de l'acord escrit específic."
+        },
+        {
+          "h2": "6. Obligacions de l'usuari",
+          "bodyHtml": "En utilitzar aquest lloc web, l'usuari es compromet a:<br/><br/>• Utilitzar el lloc de forma lícita, responsable i de bona fe.<br/>• No intentar pertorbar, danyar o interferir en el funcionament normal del lloc web o els seus sistemes subjacents.<br/>• No accedir a sistemes, dades o àrees del lloc web per als quals no estigui autoritzat.<br/>• No utilitzar el lloc web per transmetre material il·lícit, perjudicial, amenaçador, abusiu o de qualsevol altra forma objetable.<br/>• No reproduir, duplicar, copiar, vendre o explotar cap part del lloc web amb fins comercials sense consentiment previ per escrit.<br/>• Garantir que qualsevol informació proporcionada a través de formularis de contacte o altres canals sigui veraç i exacta."
+        },
+        {
+          "h2": "7. Propietat intel·lectual i industrial",
+          "bodyHtml": "Tots els continguts del lloc web de LOQORA® — incloent-hi, sense caràcter limitatiu, textos, gràfics, logotips, icones, imatges, material audiovisual, programari, codi font, dissenys, maquetacions i el nom i la marca LOQORA® — són propietat exclusiva de Dennis Melvin Hensen (que opera sota el nom comercial LOQORA) o de tercers que n'han autoritzat l'ús.<br/><br/>Aquests continguts estan protegits per la normativa espanyola i internacional sobre propietat intel·lectual i industrial. Queda prohibida qualsevol reproducció, distribució, comunicació pública, transformació o qualsevol altra forma d'explotació, total o parcial, sense el consentiment previ exprés i per escrit del titular."
+        },
+        {
+          "h2": "8. Limitació de responsabilitat",
+          "bodyHtml": "LOQORA no garanteix la disponibilitat contínua, ininterrompuda o lliure d'errors del lloc web. El lloc es proporciona \"tal qual\" i \"segons disponibilitat\".<br/><br/>En la mesura màxima permesa per la legislació aplicable, LOQORA no serà responsable de:<br/><br/>• Cap dany directe, indirecte, incidental, especial o conseqüent derivat de l'ús o la impossibilitat d'ús del lloc web.<br/>• Cap pèrdua de beneficis, ingressos, dades, oportunitats de negoci o fons de comerç derivada de l'ús o la inactivitat del lloc web.<br/>• Cap inexactitud, error o omissió en els continguts publicats al lloc web.<br/>• Cap decisió presa pels usuaris sobre la base de la informació proporcionada al lloc web.<br/><br/>L'usuari assumeix la plena responsabilitat de qualsevol decisió adoptada sobre la base del contingut d'aquest lloc web."
+        },
+        {
+          "h2": "9. Serveis de tercers",
+          "bodyHtml": "El lloc web de LOQORA® pot contenir enllaços, referències o integracions a llocs web, plataformes o serveis de tercers. Aquests es proporcionen únicament per conveniència i amb finalitats informatives.<br/><br/>LOQORA no controla, avala ni assumeix cap responsabilitat pel contingut, les pràctiques de privacitat, els termes d'ús, la disponibilitat o la seguretat d'aquests serveis de tercers. La inclusió de qualsevol enllaç no implica associació, col·laboració, patrocini o aprovació per part de LOQORA. Els usuaris accedeixen als serveis de tercers sota la seva pròpia responsabilitat i haurien de revisar els termes i polítiques aplicables d'aquests serveis."
+        },
+        {
+          "h2": "10. Privacitat i protecció de dades",
+          "bodyHtml": "LOQORA es compromet a protegir les dades personals dels seus usuaris de conformitat amb el Reglament (UE) 2016/679 (RGPD), la Llei Orgànica 3/2018 (LOPDGDD) i la resta de legislació aplicable en matèria de protecció de dades.<br/><br/>Per obtenir informació detallada sobre com es recullen, tracten, conserven i protegeixen les dades personals, així com sobre els drets dels usuaris i la manera d'exercir-los, consulteu la nostra <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Política de Privacitat</a> i la nostra <a class=\"text-primary hover:underline\" href=\"/cookie-policy\">Política de Cookies</a>."
+        },
+        {
+          "h2": "11. Modificacions",
+          "body": "LOQORA es reserva el dret d'actualitzar, modificar o substituir aquests Termes i Condicions en qualsevol moment i sense previ avís. Els canvis tindran efecte immediatament després de la seva publicació en aquesta pàgina. La data de l'última actualització s'indicarà sempre al final de la pàgina. L'ús continuat del lloc web després d'aquests canvis constituirà l'acceptació dels termes revisats. Es recomana als usuaris revisar aquesta pàgina periòdicament."
+        },
+        {
+          "h2": "12. Legislació aplicable i jurisdicció",
+          "body": "Aquests Termes i Condicions es regiran i interpretaran de conformitat amb la legislació espanyola. Qualsevol disputa, controvèrsia o reclamació derivada d'o relacionada amb aquests termes, o amb l'ús del lloc web de LOQORA®, se sotmetrà a la jurisdicció exclusiva dels Jutjats i Tribunals de la ciutat de Barcelona, Espanya, als quals les parts se sotmeten expressament, amb renúncia a qualsevol altre fur que els pogués correspondre, excepte quan la normativa imperativa de protecció dels consumidors disposi una altra cosa."
+        },
+        {
+          "h2": "13. Contacte",
+          "bodyHtml": "Per a qualsevol consulta, sol·licitud o comunicació relacionada amb aquests Termes i Condicions, podeu adreçar-vos a:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, Espanya<br/>Correu electrònic: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Lloc web: loqora.es"
+        }
+      ]
+    },
+    "cookies": {
+      "title": "Política de Cookies",
+      "intro": "Aquesta Política de Cookies explica com LOQORA® utilitza cookies i tecnologies similars al nostre lloc web. Es proporciona en compliment del Reglament (UE) 2016/679 (RGPD), la Llei 34/2002 de Serveis de la Societat de la Informació (LSSI-CE) i la Llei Orgànica 3/2018 de Protecció de Dades (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Què són les cookies",
+          "body": "Les cookies són petits fitxers de text que s'emmagatzemen al vostre dispositiu (ordinador, tauleta, smartphone o altre) quan visiteu un lloc web. Permeten que el lloc recordi les vostres accions i preferències (com ara l'idioma, la configuració de visualització i altres eleccions) durant un període de temps, de manera que no haureu de tornar-les a introduir cada vegada que torneu. Les cookies milloren la funcionalitat, la seguretat i l'experiència d'usuari del lloc web al habilitar funcions com la memòria de l'idioma, l'equilibri de càrrega i la gestió de sessions."
+        },
+        {
+          "h2": "2. Responsable del tractament",
+          "bodyHtml": "Nom comercial: LOQORA<br/>Titular: Dennis Melvin Hensen<br/>Ubicació: Barcelona, Espanya<br/>Correu electrònic: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Lloc web: loqora.es"
+        },
+        {
+          "h2": "3. Tipus de cookies",
+          "bodyHtml": "LOQORA utilitza únicament les cookies estrictament necessàries per al correcte funcionament i la millora contínua del lloc web i els seus serveis. Les categories són:<br/><br/>• Cookies Estrictament Necessàries — Essencials per al funcionament del lloc web. Habiliten funcions principals com la memòria de la preferència d'idioma, els tokens de seguretat i la gestió de sessions. El lloc no pot funcionar correctament sense aquestes cookies.<br/>• Cookies Funcionals — Ajuden a proporcionar una funcionalitat i personalització millorades, com recordar les vostres preferències i configuracions entre visites.<br/>• Cookies Analítiques — Permeten a LOQORA comprendre com els visitants interactuen amb el lloc web, quines pàgines són les més visitades i com es pot millorar l'experiència d'usuari. Aquestes cookies s'utilitzen únicament de manera opt-in.<br/>• Cookies de Rendiment — Recopilen informació sobre com els visitants utilitzen el lloc web, com ara informes d'errors i temps de càrrega, per garantir que el lloc funcioni de manera eficient."
+        },
+        {
+          "h2": "4. Cookies actualment en ús",
+          "body": "Les cookies específiques que es col·loquen al vostre dispositiu poden variar en funció dels serveis, integracions i eines actives del lloc web en cada moment. A mesura que LOQORA afegeix o actualitza serveis — com ara millores d'allotjament, integracions de CRM, plataformes d'agenda, eines analítiques, plataformes de comunicació o sistemes d'automatització — les cookies associades poden canviar en conseqüència. LOQORA mantindrà aquesta política actualitzada per reflectir qualsevol canvi material."
+        },
+        {
+          "h2": "5. Serveis de tercers",
+          "bodyHtml": "Alguns serveis i plataformes integrats que utilitza LOQORA poden col·locar cookies o utilitzar tecnologies de seguiment similars al vostre dispositiu. Aquests proveïdors operen sota les seves pròpies polítiques de privacitat i cookies. Les categories de serveis de tercers que poden utilitzar cookies inclouen:<br/><br/>• Proveïdors d'allotjament<br/>• Sistemes CRM<br/>• Plataformes d'agenda<br/>• Eines analítiques<br/>• Plataformes de comunicació<br/>• Plataformes d'automatització<br/><br/>LOQORA selecciona proveïdors que mantenen estàndards apropiats de protecció de dades, però recomanem revisar les polítiques individuals de cada servei per obtenir informació completa."
+        },
+        {
+          "h2": "6. Consentiment de cookies",
+          "body": "Quan visiteu el lloc web de LOQORA per primera vegada, pot aparèixer un banner de consentiment de cookies que us permet acceptar, rebutjar o personalitzar les vostres preferències de cookies. Podeu canviar les vostres preferències en qualsevol moment. Les cookies estrictament necessàries no es poden desactivar, ja que són necessàries per al funcionament bàsic del lloc."
+        },
+        {
+          "h2": "7. Gestió des del navegador",
+          "bodyHtml": "Podeu controlar, restringir, bloquejar o eliminar les cookies en qualsevol moment a través de la configuració del vostre navegador. El procés varia segons el navegador. Per obtenir orientació, consulteu la secció d'ajuda del vostre navegador:<br/><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.google.com/chrome/answer/95647\" target=\"_blank\" rel=\"noopener noreferrer\">Google Chrome</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.mozilla.org/ca/kb/proteccio-anticontrol-firefox-escriptori\" target=\"_blank\" rel=\"noopener noreferrer\">Mozilla Firefox</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.apple.com/ca-es/guide/safari/sfri11471/mac\" target=\"_blank\" rel=\"noopener noreferrer\">Apple Safari</a><br/>• <a class=\"text-primary hover:underline\" href=\"https://support.microsoft.com/ca-es/microsoft-edge/eliminar-cookies-a-microsoft-edge-63947406-40ac-c3b8-57b9-2a946a29ae09\" target=\"_blank\" rel=\"noopener noreferrer\">Microsoft Edge</a><br/><br/>Tingueu en compte que desactivar determinades cookies pot afectar la funcionalitat i l'experiència d'usuari del lloc web."
+        },
+        {
+          "h2": "8. Transferències internacionals",
+          "body": "Alguns proveïdors de tercers poden processar dades, inclosos dades de cookies, fora de l'Espai Econòmic Europeu (EEE). En aquests casos, LOQORA garanteix que s'apliquen les salvaguardes apropiades de conformitat amb els requisits del RGPD, com ara les Clàusules Contractuals Tipus (CCT) aprovades per la Comissió Europea, o el recurs a decisions d'adequació quan sigui aplicable."
+        },
+        {
+          "h2": "9. Actualitzacions d'aquesta política",
+          "body": "LOQORA pot actualitzar aquesta Política de Cookies periòdicament per reflectir canvis en els requisits legals, la tecnologia, les pràctiques operatives o els serveis i integracions utilitzats al lloc web. Es recomana als usuaris revisar aquesta pàgina de forma periòdica. Els canvis significatius es comunicaran quan correspongui."
+        },
+        {
+          "h2": "10. Contacte",
+          "bodyHtml": "Si teniu qualsevol pregunta sobre aquesta Política de Cookies o sobre com s'utilitzen les cookies al lloc web de LOQORA, poseu-vos en contacte amb nosaltres:<br/><br/><a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    },
+    "notice": {
+      "title": "Avís Legal",
+      "intro": "Aquest Avís Legal recull la informació general sobre la titularitat d'aquest lloc web i les condicions del seu ús, en compliment de la Llei 34/2002, d'11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSI-CE), el Reglament (UE) 2016/679 (RGPD) i la Llei Orgànica 3/2018 de Protecció de Dades Personals i garantia dels drets digitals (LOPDGDD).",
+      "sections": [
+        {
+          "h2": "1. Informació del titular",
+          "bodyHtml": "En compliment de l'article 10 de la Llei 34/2002 (LSSI-CE), el titular d'aquest lloc web és:<br/><br/>Titular: Dennis Melvin Hensen<br/>NIE: X3731132A<br/>Nom comercial: LOQORA<br/>Domicili: Barcelona, Espanya<br/>Correu electrònic: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a><br/>Lloc web: loqora.es"
+        },
+        {
+          "h2": "2. Objecte del lloc web",
+          "body": "Aquest lloc web té per objecte presentar l'activitat professional de LOQORA, descriure els seus serveis i oferir un canal de contacte a clients i col·laboradors potencials interessats en consultoria operativa, automatització de processos empresarials, integració de sistemes, optimització de fluxos de treball i solucions tecnològiques per a empreses."
+        },
+        {
+          "h2": "3. Condicions d'ús",
+          "body": "L'accés i la utilització d'aquest lloc web atribueixen la condició d'usuari i impliquen l'acceptació plena dels termes recollits en aquest Avís Legal. L'usuari es compromet a utilitzar el lloc i els seus continguts de conformitat amb la llei, l'ordre públic i la bona fe, i s'abstindrà de qualsevol conducta que pugui malmetre el funcionament normal del lloc, els drets de LOQORA o els de tercers."
+        },
+        {
+          "h2": "4. Propietat intel·lectual i industrial",
+          "body": "Tots els continguts d'aquest lloc web — incloent-hi, sense caràcter limitatiu, textos, gràfics, logotips, icones, imatges, material audiovisual, programari, codi font i disseny — així com el nom i la marca LOQORA, són propietat de Dennis Melvin Hensen o, si escau, de tercers que n'han autoritzat l'ús, i estan protegits per la normativa espanyola i internacional sobre propietat intel·lectual i industrial. Queda prohibida la seva reproducció, distribució, comunicació pública, transformació o qualsevol altra forma d'explotació sense el consentiment exprés i per escrit del titular."
+        },
+        {
+          "h2": "5. Limitació de responsabilitat",
+          "body": "LOQORA no garanteix la disponibilitat contínua ni l'absència d'errors o interrupcions del lloc web i no es farà responsable dels danys i perjudicis, directes o indirectes, derivats del seu ús, de la impossibilitat d'accedir-hi o de la manca de veracitat, exactitud o actualització de la informació. L'usuari assumeix l'exclusiva responsabilitat per les decisions que adopti sobre la base del contingut del lloc web."
+        },
+        {
+          "h2": "6. Enllaços externs",
+          "body": "Aquest lloc web pot contenir enllaços a llocs de tercers. LOQORA no controla ni es responsabilitza del contingut, les pràctiques de privacitat o el funcionament d'aquests llocs externs. La inclusió d'aquests enllaços no implica cap mena d'aprovació ni d'associació amb els seus operadors."
+        },
+        {
+          "h2": "7. Protecció de dades",
+          "bodyHtml": "El tractament de dades personals realitzat a través d'aquest lloc web compleix amb el Reglament (UE) 2016/679 (RGPD) i la Llei Orgànica 3/2018 (LOPDGDD). Per obtenir informació completa sobre com es recullen, utilitzen, conserven i protegeixen les dades personals, així com sobre els drets de les persones interessades i la manera d'exercir-los, consulteu la nostra <a class=\"text-primary hover:underline\" href=\"/privacy-policy\">Política de Privacitat</a>."
+        },
+        {
+          "h2": "8. Serveis oferts",
+          "body": "LOQORA presta serveis professionals en l'àmbit de la consultoria operativa, l'automatització de processos empresarials, la integració de sistemes, l'optimització de fluxos de treball i les solucions tecnològiques per a empreses. L'abast, els lliurables i les condicions concretes de cada projecte s'acorden de forma individualitzada amb cada client mitjançant un contracte escrit independent."
+        },
+        {
+          "h2": "9. Legislació aplicable i jurisdicció",
+          "body": "Aquest Avís Legal es regeix per la legislació espanyola. Per a la resolució de qualsevol controvèrsia derivada de l'accés o ús d'aquest lloc web, les parts se sotmeten expressament als Jutjats i Tribunals de la ciutat de Barcelona, Espanya, amb renúncia a qualsevol altre fur que els pogués correspondre, excepte quan la normativa imperativa de protecció dels consumidors disposi una altra cosa."
+        },
+        {
+          "h2": "10. Contacte",
+          "bodyHtml": "Per a qualsevol consulta, sol·licitud o comunicació relativa a aquest Avís Legal, podeu adreçar-vos al titular del lloc web a través de:<br/><br/>Dennis Melvin Hensen — LOQORA<br/>Barcelona, Espanya<br/>Correu electrònic: <a class=\"text-primary hover:underline\" href=\"mailto:info@loqora.es\">info@loqora.es</a>"
+        }
+      ]
+    }
+  }
+}

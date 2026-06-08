@@ -1,0 +1,15 @@
+# LOQORA
+
+> LOQORA is an operational coordination platform for clinics, restaurants and real estate businesses.
+
+LOQORA helps businesses reduce manual coordination by connecting communication, scheduling, reminders, customer follow-up and operational workflows into one coordinated operational layer. The platform focuses on reducing no-shows, improving customer experience, automating repetitive tasks and helping teams spend less time managing operations and more time serving customers.
+
+LOQORA offers intelligent automation flows — including VisitFlow, LeadFlow, ChatFlow, ClinicFlow and FullFlow — designed to help modern businesses capture leads, manage appointments, reduce manual work and maintain consistent customer communication across every touchpoint.
+
+## Pages
+
+- [/](/): LOQORA homepage — overview of operational coordination platform, automation flows, pricing and contact
+- [/cookie-policy](/cookie-policy): Cookie usage and tracking policy
+- [/legal-notice](/legal-notice): Legal notice and company information
+- [/privacy-policy](/privacy-policy): Privacy policy and data protection
+- [/terms-and-conditions](/terms-and-conditions): Terms of service and usage conditions
